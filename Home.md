@@ -2,6 +2,6 @@ Definitely not the right place, but the page title made me start this here...
 
 I'm curious where you people are from and what you are doing in your free time - besides geocaching.
 Might be that there is an interest in a c:geo developer and/or user meeting?
-If you like the idea, pleas add an entry to the list. If you don't like it at all: feel free to delete the page. ;-)
+If you like the idea, please add an entry to the list. If you don't like it at all: feel free to delete the page. ;-)
 
 - **deebug** *Real name:* Florian, *Occupation:* software developer, *Hobbies:* Geocaching and Gliding, *GC nickname:* B.F.K.C., *Family:* married with children, *Home:* northern Germany
