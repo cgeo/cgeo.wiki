@@ -4,4 +4,6 @@ I'm curious where you people are from and what you are doing in your free time -
 Might be that there is an interest in a c:geo developer and/or user meeting?
 If you like the idea, please add an entry to the list. If you don't like it at all: feel free to delete the page. ;-)
 
-- **deebug** *Real name:* Florian, *Occupation:* software developer, *Hobbies:* Geocaching and Gliding, *GC nickname:* B.F.K.C., *Family:* married with children, *Home:* northern Germany
+- **deebug** *Real name:* Florian, *Occupation:* software developer, *Hobbies:* Geocaching and Gliding, *GC nickname:* B.F.K.C., *Family:* married with children, *Home:* northern Germany (N53.8417,E10.5)
+
+![](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=53.8417,10.5)
