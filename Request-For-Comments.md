@@ -12,6 +12,8 @@ Different version numbering schemes have been suggested. Latest market release i
 
 It was suggested to use tags to mark those versions that go to the market.
 
+----------
+
 If you don't mind, pleas take your time and give a *brief* comment on the followin request for comments. Pleas add your comments inline on this page. If there is a need for more discussion on a specifit topic, we can do that on a separate wiki page.
 
 ----------
