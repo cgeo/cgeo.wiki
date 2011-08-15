@@ -1,0 +1,9 @@
+I'm curious where you people are from and what you are doing in your free time - besides geocaching.
+Might be that there is an interest in a c:geo developer and/or user meeting?
+If you like the idea, please add an entry to the list. If you don't like it at all: feel free to delete the page. ;-)
+
+- **deebug** *Real name:* Florian, *Occupation:* software developer, *Hobbies:* Geocaching and Gliding, *GC nickname:* B.F.K.C., *Family:* married with children, *Home:* near Lübeck, northern Germany (N53° 50' 29.87", E10° 29' 59.93")
+
+- **SammysHP** *Real name:* Sven, *Occupation:* student of informatics :D, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/
+
+![Goole Map](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=53.8417,10.5000&markers=52.6183,10.0904)
