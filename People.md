@@ -6,4 +6,4 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **SammysHP** *Real name:* Sven, *Occupation:* student of informatics :D, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/
 
-![Goole Map](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=53.8417,10.5000&markers=52.6183,10.0904&markers=size:small|52.36153,9.75815)
+![Goole Map](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=53.8417,10.5000&markers=52.6183,10.0904&markers=size:small|52.36153,9.75815&markers=size:small|46.38195,14.21752)
