@@ -8,6 +8,6 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **Mucek4** *Real name:* Tomaž, *Occupation:* software tester, *Hobbies:* Geocaching (obvious), programming, electronics, construction, RC planes, cars, hellicopters, *GC nickname:* mucek4, *Home:* Tržič, Slovenia
 
-- **igeo**: *Occupation* software engineer, *Hobbies:* Geocaching (obvious): *Home:* San Francisco, CA, USA 
+- **igeo**: *Occupation：* software engineer (C++), *Hobbies:* Geocaching (obvious): *Home:* San Francisco, CA, USA 
 
 ![Goole Map](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=53.8417,10.5000&markers=52.6183,10.0904&markers=size:small|52.36153,9.75815&markers=46.3318,14.319167&markers=size:small|50.07906,14.40484&markers=size:small|37.512719,-122.260245)
