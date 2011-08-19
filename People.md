@@ -8,7 +8,7 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **Mucek4** *Real name:* Tomaž, *Occupation:* software tester, *Hobbies:* Geocaching (obvious), programming, electronics, construction, RC planes, cars, hellicopters, *GC nickname:* mucek4, *Home:* Tržič, Slovenia
 
-- **igeo**: *Occupation：* software engineer (C++), *Hobbies:* Geocaching (obvious): *Home:* San Francisco, CA, USA 
+- **igeo**: *Occupation：* software engineer (I am not a c:geo contributor as of today :P), *Hobbies:* Geocaching (obvious): *Home:* San Francisco, CA, USA 
 
 - **rsudev**: *Occupation:* software developer, *Hobbies:* Software development, Geocaching, Archery, Living History *Home:* Near Darmstadt, Germany
 
