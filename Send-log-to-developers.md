@@ -1,0 +1,5 @@
+When **c:geo** crashed, is good idea to send a log to developer. Log often contains important information about reason of that crash. And then it can be fixed so it won't crash any more.
+
+What to do when you want to help? Install to you phone application **[Log Collector](http://www.appbrain.com/app/com.xtralogic.android.logcollector)** or **[aLogcat](http://www.appbrain.com/app/org.jtb.alogcat)**. Both are for free on Android Market. Log Collector is easier to use. Keep this application in menu and when **c:geo** crashes, run log application as soon as possible and use it to send a log to e-mail **support [at] cgeo.org**. If you want and have some free time, you can add to prepared e-mail also description what you did and what you expected.
+
+note: *Logs you sent to developer will not be archived, published, redistributed... or anything else. Just read by developer and then erased.*
