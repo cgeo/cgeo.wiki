@@ -12,7 +12,7 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **rsudev**: *Occupation:* software developer, *Hobbies:* Software development, Geocaching, Archery, Living History *Home:* Near Darmstadt, Germany
 
-- **Eisbehr** *Real name:* Daniel, *Occupation:* software developer, administrator, designer, *Hobbies:* Geocaching, every kind of sourcecode, technical things, movies, *Home:* Niedersachsen, Germany
+- **Eisbehr** *Real name:* Daniel, *Occupation:* software developer, administrator, designer, *Hobbies:* Geocaching, every kind of sourcecode, technical things, movies, photographie, *Home:* Niedersachsen, Germany
 
 
 
