@@ -2,17 +2,17 @@ I'm curious where you people are from and what you are doing in your free time -
 Might be that there is an interest in a c:geo developer and/or user meeting?
 If you like the idea, please add an entry to the list. If you don't like it at all: feel free to delete the page. ;-)
 
-- **BFKC** *Real name:* Florian (the "F." of "B.F.K.C."), *Occupation:* software developer, *Hobbies:* Geocaching and Gliding, *GC nickname:* [BFKC](http://coord.info/PR1KC57), *Family:* married with children (the rest of "B.F.K.C."), *Home:* near Lübeck, northern Germany (N53° 50' 29.87", E10° 29' 59.93")
+- **BFKC**: *Real name:* Florian (the "F." of "B.F.K.C."), *Occupation:* software developer, *Hobbies:* Geocaching and Gliding, *GC nickname:* [BFKC](http://coord.info/PR1KC57), *Family:* married with children (the rest of "B.F.K.C."), *Home:* near Lübeck, northern Germany (N53° 50' 29.87", E10° 29' 59.93")
 
-- **SammysHP** *Real name:* Sven, *Occupation:* student of informatics :D, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/
+- **SammysHP**: *Real name:* Sven, *Occupation:* student of informatics :D, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/
 
-- **Mucek4** *Real name:* Tomaž, *Occupation:* software tester, *Hobbies:* Geocaching (obvious), programming, electronics, construction, RC planes, cars, hellicopters, *GC nickname:* mucek4, *Home:* Tržič, Slovenia
+- **Mucek4**: *Real name:* Tomaž, *Occupation:* software tester, *Hobbies:* Geocaching (obvious), programming, electronics, construction, RC planes, cars, hellicopters, *GC nickname:* mucek4, *Home:* Tržič, Slovenia
 
 - **igeo**: *Occupation：* software engineer (I am not a c:geo contributor as of today :P), *Hobbies:* Geocaching (obvious): *Home:* San Francisco, CA, USA 
 
 - **rsudev**: *Occupation:* software developer, *Hobbies:* Software development, Geocaching, Archery, Living History *Home:* Near Darmstadt, Germany
 
-- **Eisbehr** *Real name:* Daniel, *Occupation:* software developer, administrator, designer, *Hobbies:* Geocaching, every kind of sourcecode, technical things, movies, photographie, *Home:* Niedersachsen, Germany
+- **Eisbehr**: *Real name:* Daniel, *Occupation:* software developer, administrator, designer, *Hobbies:* Geocaching, every kind of sourcecode, technical things, movies, photographie, *Home:* Niedersachsen, Germany
 
 
 
