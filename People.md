@@ -12,4 +12,6 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **rsudev**: *Occupation:* software developer, *Hobbies:* Software development, Geocaching, Archery, Living History *Home:* Near Darmstadt, Germany
 
-![Goole Map](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=53.8417,10.5000&markers=52.6183,10.0904&markers=size:small|52.36153,9.75815&markers=46.3318,14.319167&markers=size:small|50.07906,14.40484&markers=size:tiny|color:purple|37.512719,-122.260245&markers=size:small|49.868972,8.651504)
+- **Eisbehr** *Real name:* Daniel, *Occupation:* software developer, administrator, designer, *Hobbies:* Geocaching, every kind of sourcecode, technical things, movies, *Home:* Niedersachsen, Germany
+
+![Goole Map](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=size:small|53.8417,10.5000&markers=size:small|52.6183,10.0904&markers=size:small|52.36153,9.75815&markers=size:small|46.3318,14.319167&markers=size:small|50.07906,14.40484&markers=size:tiny|color:purple|37.512719,-122.260245&markers=size:small|49.868972,8.651504)
