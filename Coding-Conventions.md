@@ -11,3 +11,6 @@ long answer: We should definately have coding conventions. I hate too long lines
 
 **SammysHP:**
 I think the Android-coding-conventions are ok. But we should allow several indent-styles (I prefer Allman-style). What I don't like: Their naming-conventions. Normal CamelCase with beginning lowercase for methods and variables, beginning uppercase for classes. Identifier for private/public/... are not necessary. They are defined by keywords and if you use an IDE it will show you this at every occurence.
+
+**blafoo**
+What's the prefix for c:geo classes - cg or cgeo ? What about JavaDoc ? I haven't found any JavaDoc for classes yet.
