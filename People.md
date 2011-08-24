@@ -16,4 +16,6 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **rahu**: *Real name:* Ralf, *Occupation:* software developer - embedded systems *Hobbies:* Geocaching, mountain-biking, climbing *Home:* Sachsen, Germany
 
+- **koem**: *Real name:* Karsten, *Occupation:* software developer / project management *Android Devices* Samsung Galaxy I7500 gaosp v2.2, LG Optimus 2x CM7 2.3.4 *Hobbies:* Geocaching, coding, beer drinking *Home:* Hannover, Germany
+
 ![Goole Map](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=size:small|53.8417,10.5000&markers=size:small|52.6183,10.0904&markers=size:small|52.36153,9.75815&markers=size:small|46.3318,14.319167&markers=size:small|50.07906,14.40484&markers=size:tiny|color:purple|37.512719,-122.260245&markers=size:small|49.868972,8.651504&markers=size:small|52.425768,7.06933)
