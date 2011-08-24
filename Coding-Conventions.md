@@ -8,3 +8,6 @@ I would like to ask you to have a look at the Android [Code Style Guidelines for
 short answer: let's stick to these conventions. 
 
 long answer: We should definately have coding conventions. I hate too long lines, wrong indendation, tabs etc. I don't like all the rules stated in the Android Code Style Guidelines, but what the heck. And we should not be too hard when reviewing other's code.
+
+**SammysHP:**
+I think the Android-coding-conventions are ok. But we should allow several indent-styles (I prefer Allman-style). What I don't like: Their naming-conventions. Normal CamelCase with beginning lowercase for methods and variables, beginning uppercase for classes. Identifier for private/public/... are not necessary. They are defined by keywords and if you use an IDE it will show you this at every occurence.
