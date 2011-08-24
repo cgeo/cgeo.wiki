@@ -4,8 +4,7 @@ I would like to ask you to have a look at the Android [Code Style Guidelines for
 
 *What do you think?*
 
-**koem** 
-
+**koem**:
 short answer: let's stick to these conventions. 
 
 long answer: We should definately have coding conventions. I hate too long lines, wrong indendation, tabs etc. I don't like all the rules stated in the Android Code Style Guidelines, but what the heck. And we should not be too hard when reviewing other's code.
