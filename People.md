@@ -10,7 +10,7 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **igeo**: *Occupation：* software engineer (I am not a c:geo contributor as of today :P), *Hobbies:* Geocaching (obvious): *Home:* San Francisco, CA, USA 
 
-- **rsudev**: *Occupation:* software developer, *Hobbies:* Software development, Geocaching, Archery, Living History *Home:* Near Darmstadt, Germany
+- **rsudev**: *Occupation:* software developer, *Android devices:* Samsung I5700 SpicaGen BETA2 2.2.2, *Hobbies:* Software development, Geocaching, Archery, Living History *Home:* Near Darmstadt, Germany
 
 - **Eisbehr**: *Real name:* Daniel, *Occupation:* software developer, administrator, designer, *Hobbies:* Geocaching, every kind of sourcecode, technical things, movies, photographie, *Home:* Niedersachsen, Germany
 
