@@ -18,5 +18,4 @@ What's the prefix for c:geo classes - cg or cgeo ? What about JavaDoc ? I haven'
 **SammysHP:** The class-prefixes are deprecated and new classes don't have it already. JavaDoc is used in a few new classes, but not yet added for old ones (will be added step for step during refactoring).
 
 **blafoo**
-
 Ok, no prefix at all. What about getters and setters for members ? Most of the members are declared as public and I've found barely getters or setters...
