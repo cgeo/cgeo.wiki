@@ -2,7 +2,9 @@
 * refresh the code on your computer with the newest developments:
  * `git fetch upstream`
  * `git merge upstream/master`
- * if you get a merge error: normally it is sufficient to do a `git commit -a`
+ * If you already have local changes preventing the merge, there are mainly two options:  
+    Either: Commit your changes (normally it is sufficient to do a `git commit -a`) and merge again  
+    Or: Stash away your changes (`git stash`) merge again and then re-apply the changes (`git stash --apply`)
 * upload your developmet:
  * `git commit -a` - give a comment in the opened file
  * `git push`
