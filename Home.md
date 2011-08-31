@@ -5,3 +5,5 @@ Some information about a few of the contributors to c:geo can be fond on the [[P
 Please have a look at the [[Request-For-Comments]] page and leave your comments there.
 
 Please have a look at my proposal for common [[Coding Conventions]].
+
+For git and github beginners, you can find a how-to to the most important task here: [[Git Beginners]]
