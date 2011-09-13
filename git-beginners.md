@@ -23,4 +23,4 @@
 Show differences:
 
 * check what a `git commit` would upload / what did you do since your last commit: `git diff`
-* check what a `git merge upstream/master` would do with the code on your computer: `????` (don't know yet... anyone?)
+* check what a `git merge upstream/master` would do with the code on your computer: `git diff ...upstream/master` (taken from http://stackoverflow.com/questions/5817579/how-can-i-preview-a-merge-in-git)
