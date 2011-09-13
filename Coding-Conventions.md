@@ -21,3 +21,5 @@ What's the prefix for c:geo classes - cg or cgeo ? What about JavaDoc ? I haven'
 Ok, no prefix at all. What about getters and setters for members ? Most of the members are declared as public and I've found barely getters or setters...
 
 **rsudev:** In the newer stuff you will find getters and setters. I do not know why e.g. the settings are all public and IMHO we should move to private members and getters/setters during refactoring.
+
+**[poll]** http://developer.cgeo.org/viewtopic.php?f=9&t=45
