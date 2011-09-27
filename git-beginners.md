@@ -1,7 +1,6 @@
 * start with this two pages: [github set up](http://help.github.com/win-set-up-git/) and [fork a repo](http://help.github.com/fork-a-repo/) 
  * set up: Attention: you don't have to remove your .ssh directory, you can use your existing keys
  * forking: when you do `git remote add upstream` then replace `octocat` with your username
-* if you want to develop code yourself then don't forget to fork c-geo-tests also
 * refresh the code on your computer with the newest developments:
  * `git fetch upstream`
  * `git merge upstream/master`
