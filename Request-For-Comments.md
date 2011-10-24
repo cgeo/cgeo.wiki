@@ -35,6 +35,8 @@ It was suggested to use tags to mark those versions that go to the market.
 
 **rsudev** Agreed. We should have a set of operations that define the core functionality and that we want to test before giving a version to market. The non-interactive parts (e.g. cache-download) should be automatable.
 
+**mintbridge** What about setting up a hudson/jenkins ci server that can monitor the build and test status of the branches, that can be triggered on commit?
+
 ### RFC: version numbering
 
 **BFKC** I would have preferred "simple" version numbers like "2.1" for market releases, because people would have had a chance to realize that a change from 1.1 to 1.1.2 would probably contain just a small bugfix while for 3.0 he would expect new features. With the new scheme, it is more or less impossible to estimate the "size" of the change by just looking at the version numbers.
