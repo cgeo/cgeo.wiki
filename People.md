@@ -26,5 +26,6 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **Portree Kid**: *Real name:* Keith Paterson, *Occupation:* Software engineer *Android Device:* Xperia Mini Pro *Hobbies:* Geocaching, Programming *Home:* Leipzig, Germany
 
+- **marco-jacob**: *Real name:* Marco, *Occupation:* software developer / software architect / project manager *Android Devices:* Samsung Galaxy S2 *Hobbies:* Swimming, running, geocaching, coding *Home:* Hannover, Germany
 
 ![Map Europe](http://maps.google.com/maps/api/staticmap?size=512x512&maptype=terrain&sensor=false&markers=size:small|53.8417,10.5000&markers=size:small|52.6183,10.0904&markers=size:small|52.36153,9.75815&markers=size:small|46.3318,14.319167&markers=size:small|50.07906,14.40484&markers=size:small|49.868972,8.651504&markers=size:small|52.425768,7.06933&markers=size:small|52.41375,9.6&markers=size:small|51.35391,12.29666&markers=size:small|48.82239,2.34210&markers=size:small|52.26008,6.1648389)
