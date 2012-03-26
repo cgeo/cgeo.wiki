@@ -8,4 +8,6 @@ Please have a look at my proposal for common [[Coding Conventions]].
 
 For git and github beginners, you can find a how-to to the most important tasks here: [[Git Beginners]]
 
+If you would like to join c:geo's development or test team read: [[Join the team]]
+
 Some major ideas that will take some time to implement and therefore fall out of the catogory 'issue' are recoderded here as [[Future Ideas]].
