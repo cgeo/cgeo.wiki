@@ -4,6 +4,8 @@ Some offline maps are downloadable on the [mapsforge](http://ftp.mapsforge.org/m
 
 The basic idea is to download an OSM map and to convert it with [Osmosis](http://wiki.openstreetmap.org/wiki/Osmosis) and the [mapsforge](http://code.google.com/p/mapsforge/) plugin to a mapsforge map.
 
+We'll use the country of guinea, because [you'll definately want to go caching there](http://www.geocaching.com/seek/nearest.aspx?country_id=255&as=1&ex=0&cFilter=9a79e6ce-3344-409c-bbe9-496530baf758&children=n].
+
 Here is how it is done in detail. It looks complicated, but if you follow this guide step by step it should be no problem at all. And if you have done it once, you will never want to do anything else :-)
 
 ## Installation of tools in Windows
@@ -26,7 +28,7 @@ Tested with Ubuntu 12, OpenJDK 1.6, perl v5.14.2, Osmosis 0.40.1, mapsforge map 
 
 ## Download osm map
 
-Download a map file (.osm.bz2) from [cloudmade](http://downloads.cloudmade.com/) and unpack it. Windows: 7-zip is able to unpack .bz2 files. Linux: use bunzip2 to unpack.
+Download a map file (.osm.bz2) from [cloudmade](http://downloads.cloudmade.com/africa/western_africa/guinea#downloads_breadcrumbs) and unpack it. Windows: 7-zip is able to unpack .bz2 files. Linux: use bunzip2 to unpack.
 
 Check [this list](http://wiki.openstreetmap.org/wiki/Planet.osm#Downloading) for other download sites.
 
@@ -36,7 +38,7 @@ This is the annoying part. For some reason the mapsforge plugin _always_ needs a
 
 The bounding box defines the rectangle to cut out of the OSM map. It is specified within the conversion command. You'll need the values in this order, comma seperated and without any spaces: minimum latitude, minumum longitude, maximum latitude, maximum longitude. Or, easier to remember: max. south, west, north, east.
 
-For example, the bounding box for bangladesh in whole is: _20.741111,88.010567,26.634391,92.673661_
+For example, the bounding box for guinea in whole is: _7.193553,-15.076250,12.676221,-7.641071_
 
 You can also cut out any city or area you like.
 
@@ -49,7 +51,7 @@ You need a running version of pearl.
 * download [poly2bb.pl](https://trac.openstreetmap.org/browser/applications/utils/osm-extract/polygons/poly2bb.pl?format=txt)
 * change the last command (_printf_) of poly2bb.pl to _printf "%f,%f,%f,%f", $miny, $minx, $maxy, $maxx;_
 * download the .poly file from [cloudmade](http://downloads.cloudmade.com/).
-* run this: poly2bb.pl bangladesh.poly
+* run this: poly2bb.pl guinea.poly
 
 ### Via Google Maps
 
@@ -61,7 +63,7 @@ You don't have to be too perfect with this. Just get the rough coordinates.
 
 * unpack the .osm file
 * open a terminal window. In Windows press Windows-R, type "cmd", hit enter)
-* convert with: path\to\osmosis-0.40.1\bin\osmosis --read-xml file=bangladesh.osm --mapfile-writer file=bangladesh.map bbox="your bounding box"
+* convert with: path\to\osmosis-0.40.1\bin\osmosis --read-xml file=guinea.osm --mapfile-writer file=guinea.map bbox="your bounding box"
 
 ## Use the map with c:geo
 
