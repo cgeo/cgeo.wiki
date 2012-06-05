@@ -1,0 +1,17 @@
+After a release, we often have a ton of new bugs coming in. Many more people use the release compared to the release candidates, so this is to be expected. This is why we often issue "maintenance releases", that is a release from the same "release" branch with only bug fixes.
+
+In order to easily integrate a bug fix into the next maintenance release, it is easier if the bug fix is developed against the `release` branch. However, some bug fixes might be disruptive, and we would like to test them first against the `master` branch before putting them in the `release` branch.
+
+We can develop the bug fix against `master`, test it, make some adjustments, then cherry-pick the changes into `release`. This is error-prone as `master` may contain some new developments that are absent in `release`.
+
+The safest way to proceed is to:
+
+- create a new branch (in our repository) forked off the `release` branch, called, e.g., `issue-1722`
+- develop the fix in this branch
+- when the fix is ready, merge it into `master` -- this should be an easy operation as `release`, from which the branch has been forked, is systematically merged into `master`, so `master` is a descendant of the branch point of `issue-1722`
+- if the fix needs some adjustments, put them in the branch (`issue-1722`) and merge again against `master`, git will know what has been merged already and what needs further action
+- repeat until the fix is satisfactory
+
+At this stage, we have a branch fixing an issue which has been quite well tested and which is still based against the `release` branch. If we want to merge it into the `release` branch, we can do it easily, without ever cherry-picking a change (and thus letting git control the whole graph).
+
+Note: this procedure also let us decide what to put into the maintenance release once a fix has been tested. If we deem a fix too dangerous or not suitable for the maintenance release, we can just not merge it, and it will still be in `master`.
