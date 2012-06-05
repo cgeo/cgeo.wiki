@@ -1,10 +1,10 @@
 c:geo supports mapsforge maps of version 0.3.0.
 
-Some offline maps are downloadable on [mapsforge](http://ftp.mapsforge.org/maps/) website. If you would like to have different maps here is a how-to. The how-to is written for systems with Java already installed.
+Some offline maps are downloadable on the [mapsforge](http://ftp.mapsforge.org/maps/) website. If you would like to have different maps here is a how-to. The how-to is written for systems with Java already installed.
 
 The basic idea is to download an OSM map and to convert it with [Osmosis](http://wiki.openstreetmap.org/wiki/Osmosis) and the [mapsforge](http://code.google.com/p/mapsforge/) plugin to a mapsforge map.
 
-Here is how it is done in detail. It looks complicated, but if you follow this guide step by step it should be no problem at all.
+Here is how it is done in detail. It looks complicated, but if you follow this guide step by step it should be no problem at all. And if you have done it once, you will never want to do anything else :-)
 
 ## Installation of tools in Windows
 
@@ -12,7 +12,7 @@ Tested with Windows XP SP3, Java 7, Osmosis 0.40.1, mapsforge map writer 0.3.0
 
 * Download [the latest version of Osmosis](http://bretth.dev.openstreetmap.org/osmosis-build/osmosis-latest.zip)
 * Unpack it anywhere you like. In the newly created folder there is a folder named _bin_ where you will find the Osmosis executable _osmosis.bat_
-* create this folder structure: C:\Documents and Settings\(your Username)\Application Data\Openstreetmap\Osmosis\Plugins\ ("Application Data" can be named otherwise, in German Windows it is called "Anwendungdaten" for example)
+* create this folder structure: C:\Documents and Settings\\(your Username)\Application Data\Openstreetmap\Osmosis\Plugins\ ("Application Data" can be named otherwise, in German Windows it is called "Anwendungsdaten" for example)
 * download the [mapsforge-map-writer jar](http://code.google.com/p/mapsforge/downloads/list) and put it in the Plugins folder you just created
 
 ## Installation of tools in Linux
@@ -24,17 +24,17 @@ Tested with Ubuntu 12, OpenJDK 1.6, perl v5.14.2, Osmosis 0.40.1, mapsforge map 
 * create this folder: _~/.openstreetmap/osmosis/plugins/_
 * download the [mapsforge-map-writer jar](http://code.google.com/p/mapsforge/downloads/list) and put it in the plugins folder you just created
 
-## download osm map
+## Download osm map
 
-Download a map file (.osm.bz2) from [cloudmade](http://downloads.cloudmade.com/) and unpack it. 7-zip is able to unpack bz2 files.
+Download a map file (.osm.bz2) from [cloudmade](http://downloads.cloudmade.com/) and unpack it. Windows: 7-zip is able to unpack .bz2 files. Linux: use bunzip2 to unpack.
 
 Check [this list](http://wiki.openstreetmap.org/wiki/Planet.osm#Downloading) for other download sites.
 
-## determine the bounding box
+## Determine the bounding box
 
 This is the annoying part. For some reason the mapsforge plugin _always_ needs a bounding box. It cannot determine it itself, even if you want the whole OSM map converted.
 
-The bounding box defines the rectangle to cut out of the OSM map. It is specified within the conversion command. You'll need the values in this format without any spaces: minimum latitude, minumum longitude, maximum latitude, maximum longitude. Or, easier to remember: max. south, west, north, east.
+The bounding box defines the rectangle to cut out of the OSM map. It is specified within the conversion command. You'll need the values in this order, comma seperated and without any spaces: minimum latitude, minumum longitude, maximum latitude, maximum longitude. Or, easier to remember: max. south, west, north, east.
 
 For example, the bounding box for bangladesh in whole is: _20.741111,88.010567,26.634391,92.673661_
 
@@ -42,7 +42,7 @@ You can also cut out any city or area you like.
 
 There are several ways to get the values. Here are two of them:
 
-### via .poly file
+### Via .poly file
 
 You need a running version of pearl.
 
@@ -51,19 +51,19 @@ You need a running version of pearl.
 * download the .poly file from [cloudmade](http://downloads.cloudmade.com/).
 * run this: poly2bb.pl bangladesh.poly
 
-### via Google Maps
+### Via Google Maps
 
 Right click on the map and choose "what's here?". The latitude and longitude of the point you clicked on is displayed in the search box. Note down the four needed values (max. south, west, north, east).
 
 You don't have to be too perfect with this. Just get the rough coordinates.
 
-## convert
+## Convert it!
 
 * unpack the .osm file
 * open a terminal window. In Windows press Windows-R, type "cmd", hit enter)
 * convert with: path\to\osmosis-0.40.1\bin\osmosis --read-xml file=bangladesh.osm --mapfile-writer file=bangladesh.map bbox="your bounding box"
 
-## use the map in c:geo
+## Use the map with c:geo
 
 Now copy the .map file to your Android device into one of these directories:
 
@@ -73,7 +73,7 @@ Now copy the .map file to your Android device into one of these directories:
 
 Open c:geo, go to the prefences, scroll down to the maps section, hit the button with the three dots and select your map. Voilà!
 
-## troubleshooting
+## Troubleshooting
 
 * out of memory: you can tell the mapsforge plugin to use the hard disk instead of the RAM by adding _type=hd_ after the _bbox_ parameter in the conversion command used above.
 
