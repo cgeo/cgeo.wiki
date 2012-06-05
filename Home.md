@@ -10,4 +10,6 @@ For git and github beginners, you can find a how-to to the most important tasks 
 
 If you would like to join c:geo's development or test team read: [[Join the team]]
 
+Here is a small guide on [[how to get a bug fix into the release]]
+
 Some major ideas that will take some time to implement and therefore fall out of the catogory 'issue' are recoderded here as [[Future Ideas]].
