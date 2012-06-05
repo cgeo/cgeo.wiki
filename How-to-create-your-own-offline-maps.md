@@ -10,6 +10,8 @@ Here is how it is done in detail:
 
 Tested with Windows XP SP3, Java 7, Osmosis 0.40.1, mapsforge map writer 0.3.0
 
+... more to come ...
+
 ## Installation of tools on Linux
 
 Tested with Ubuntu 12, OpenJDK 1.6, perl v5.14.2, Osmosis 0.40.1, mapsforge map writer 0.3.0
@@ -27,11 +29,15 @@ Check [this list](http://wiki.openstreetmap.org/wiki/Planet.osm#Downloading) for
 
 ## determine the bounding box
 
-This is the annoying part. For some reason the mapsforge plugin always needs a bounding box. It cannot determine it itself. The bounding box defines the rectangle to cut out of the OSM map. It is specified with the conversion command. You'll need the values of the box of the map you wish in this format without any spaces: minimum latitude, minumum longitude, maximum latitude, maximum longitude. Or more easier to remind: max. south, west, north, east.
+This is the annoying part. For some reason the mapsforge plugin _always_ needs a bounding box. It cannot determine it itself. 
 
-For example, the bounding box for bangladesh in whole is: 20.741111,88.010567,26.634391,92.673661
+The bounding box defines the rectangle to cut out of the OSM map. It is specified with the conversion command. You'll need the values of the box of the map you wish in this format without any spaces: minimum latitude, minumum longitude, maximum latitude, maximum longitude. Or more easier to remember: max. south, west, north, east.
 
-There are two ways to get the values:
+For example, the bounding box for bangladesh in whole is: _20.741111,88.010567,26.634391,92.673661_
+
+You can also cut out any city or area you like.
+
+There are several ways to get the values. Here are two of them:
 
 ### via .poly file
 
