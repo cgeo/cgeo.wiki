@@ -14,4 +14,6 @@ The safest way to proceed is to:
 
 At this stage, we have a branch fixing an issue which has been quite well tested and which is still based against the `release` branch. If we want to merge it into the `release` branch, we can do it easily, without ever cherry-picking a change (and thus letting git control the whole graph).
 
-Note: this procedure also let us decide what to put into the maintenance release once a fix has been tested. If we deem a fix too dangerous or not suitable for the maintenance release, we can just not merge it, and it will still be in `master`.
+People who cannot write to the repository, or people wanting to use GitHub pull requests, can do that by creating their branch off the `release` branch, and submit their pull request against `master`. This way, we can always later merge the tip of their branch (even if they have deleted it) into `release` because the fixes have been developed against the `release` branch in the first place.
+
+*Note*: this procedure also let us decide what to put into the maintenance release once a fix has been tested. If we deem a fix too dangerous or not suitable for the maintenance release, we can just not merge it, and it will still be in `master`.
