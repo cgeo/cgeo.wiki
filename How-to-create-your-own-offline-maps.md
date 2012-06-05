@@ -4,7 +4,7 @@ Some offline maps are downloadable on the [mapsforge](http://ftp.mapsforge.org/m
 
 The basic idea is to download an OSM map and to convert it with [Osmosis](http://wiki.openstreetmap.org/wiki/Osmosis) and the [mapsforge](http://code.google.com/p/mapsforge/) plugin to a mapsforge map.
 
-We'll use the country of guinea, because [you'll definately want to go caching there](http://www.geocaching.com/seek/nearest.aspx?country_id=255&as=1&ex=0&cFilter=9a79e6ce-3344-409c-bbe9-496530baf758&children=n).
+For examples we'll use the country of guinea, because [you'll definately want to go caching there](http://www.geocaching.com/seek/nearest.aspx?country_id=255&as=1&ex=0&cFilter=9a79e6ce-3344-409c-bbe9-496530baf758&children=n) :-)
 
 Here is how it is done in detail. It looks complicated, but if you follow this guide step by step it should be no problem at all. And if you have done it once, you will never want to do anything else :-)
 
@@ -63,7 +63,7 @@ You don't have to be too perfect with this. Just get the rough coordinates.
 
 * unpack the .osm file
 * open a terminal window. In Windows press Windows-R, type "cmd", hit enter)
-* convert with: path\to\osmosis-0.40.1\bin\osmosis --read-xml file=guinea.osm --mapfile-writer file=guinea.map bbox="your bounding box"
+* convert with: path\to\osmosis-0.40.1\bin\osmosis --read-xml file=guinea.osm --mapfile-writer file=guinea.map bbox=7.193553,-15.076250,12.676221,-7.641071
 
 ## Use the map with c:geo
 
