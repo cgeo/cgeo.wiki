@@ -34,7 +34,7 @@ Check [this list](http://wiki.openstreetmap.org/wiki/Planet.osm#Downloading) for
 
 ## Determine the bounding box
 
-This is the annoying part. For some reason the mapsforge plugin _always_ needs a bounding box. It cannot determine it itself, even if you want the whole OSM map converted.
+For some reason the mapsforge plugin _always_ needs a bounding box. It cannot determine it itself, even if you want the whole OSM map converted.
 
 The bounding box defines the rectangle to cut out of the OSM map. It is specified within the conversion command. You'll need the values in this order, comma seperated and without any spaces: minimum latitude, minumum longitude, maximum latitude, maximum longitude. Or, easier to remember: max. south, west, north, east.
 
@@ -42,7 +42,7 @@ For example, the bounding box for guinea in whole is: _7.193553,-15.076250,12.67
 
 You can also cut out any city or area you like.
 
-There are several ways to get the values. Here are two of them:
+There are several ways to get the values. Here are three of them:
 
 ### Via .poly file
 
@@ -52,6 +52,17 @@ You need a running version of pearl.
 * change the last command (_printf_) of poly2bb.pl to _printf "%f,%f,%f,%f", $miny, $minx, $maxy, $maxx;_
 * download the .poly file from [cloudmade](http://downloads.cloudmade.com/).
 * run this: poly2bb.pl guinea.poly
+
+### Via OpenStreetMaps
+
+This is the best visual way to determine the bounding box.
+
+* go to openstreetmaps.org
+* navigate to where your bounding box is on the map
+* hit "Export"
+* klick on the link under the four values for lat- and longitude, it says "choose manually" or the like.
+* draw a rectangle for _your_ bounding box
+* note the values in this order: fourth, second, first, third
 
 ### Via Google Maps
 
