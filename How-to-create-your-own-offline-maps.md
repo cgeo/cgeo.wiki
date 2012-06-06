@@ -4,7 +4,7 @@ Some offline maps are downloadable on the [mapsforge](http://ftp.mapsforge.org/m
 
 The basic idea is to download an OSM map and to convert it with [Osmosis](http://wiki.openstreetmap.org/wiki/Osmosis) and the [mapsforge](http://code.google.com/p/mapsforge/) plugin to a mapsforge map.
 
-For examples we'll use the country of guinea, because [you'll definately want to go caching there](http://www.geocaching.com/seek/nearest.aspx?country_id=255&as=1&ex=0&cFilter=9a79e6ce-3344-409c-bbe9-496530baf758&children=n)!
+For examples we'll use the country of Guinea, because [you'll definitely want to go caching there](http://www.geocaching.com/seek/nearest.aspx?country_id=255&as=1&ex=0&cFilter=9a79e6ce-3344-409c-bbe9-496530baf758&children=n)!
 
 Here is how it is done in detail. It looks complicated, but if you follow this guide step by step it should be no problem at all. And if you have done it once, you will never want to do anything else :-)
 
@@ -14,17 +14,17 @@ Tested with Windows XP SP3, Java 7, Osmosis 0.40.1, mapsforge map writer 0.3.0
 
 * Download [the latest version of Osmosis](http://bretth.dev.openstreetmap.org/osmosis-build/osmosis-latest.zip)
 * Unpack it anywhere you like. In the newly created folder there is a folder named _bin_ where you will find the Osmosis executable _osmosis.bat_
-* create this folder structure: C:\Documents and Settings\\(your Username)\Application Data\Openstreetmap\Osmosis\Plugins\ ("Application Data" can be named otherwise, in German Windows it is called "Anwendungsdaten" for example)
-* download the [mapsforge-map-writer jar](http://code.google.com/p/mapsforge/downloads/list) and put it in the Plugins folder you just created
+* Create this folder structure: C:\Documents and Settings\\(your Username)\Application Data\Openstreetmap\Osmosis\Plugins\ ("Application Data" can be named otherwise, in German Windows it is called "Anwendungsdaten" for example)
+* Download the [mapsforge-map-writer jar](http://code.google.com/p/mapsforge/downloads/list) and put it in the Plugins folder you just created
 
 ## Installation of tools in Linux
 
 Tested with Ubuntu 12, OpenJDK 1.6, perl v5.14.2, Osmosis 0.40.1, mapsforge map writer 0.3.0
 
 * Download [the latest version of Osmosis](http://bretth.dev.openstreetmap.org/osmosis-build/osmosis-latest.zip)
-* Unpack it anywhere you like. In the newly created folder there is a folder named _bin_ where you will find the Osmosis executable.
-* create this folder: _~/.openstreetmap/osmosis/plugins/_
-* download the [mapsforge-map-writer jar](http://code.google.com/p/mapsforge/downloads/list) and put it in the plugins folder you just created
+* Unpack it anywhere you like. In the newly created folder there is a folder named _bin_ where you will find the Osmosis executable
+* Create this folder: _~/.openstreetmap/osmosis/plugins/_
+* Download the [mapsforge-map-writer jar](http://code.google.com/p/mapsforge/downloads/list) and put it in the plugins folder you just created
 
 ## Download osm map
 
@@ -36,7 +36,7 @@ Check [this list](http://wiki.openstreetmap.org/wiki/Planet.osm#Downloading) for
 
 For some reason the mapsforge plugin _always_ needs a bounding box. It cannot determine it itself, even if you want the whole OSM map converted.
 
-The bounding box defines the rectangle to cut out of the OSM map. It is specified within the conversion command. You'll need the values in this order, comma seperated and without any spaces: minimum latitude, minumum longitude, maximum latitude, maximum longitude. Or, easier to remember: max. south, west, north, east.
+The bounding box defines the rectangle to cut out of the OSM map. It is specified within the conversion command. You'll need the values in this order, comma separated and without any spaces: minimum latitude, minumum longitude, maximum latitude, maximum longitude. Or, easier to remember: max. south, west, north, east.
 
 For example, the bounding box for guinea in whole is: _7.193553,-15.076250,12.676221,-7.641071_
 
@@ -46,35 +46,35 @@ There are several ways to get the values. Here are three of them:
 
 ### Via .poly file
 
-You need a running version of pearl.
+You need a running version of Perl.
 
-* download [poly2bb.pl](https://trac.openstreetmap.org/browser/applications/utils/osm-extract/polygons/poly2bb.pl?format=txt)
-* change the last command (_printf_) of poly2bb.pl to _printf "%f,%f,%f,%f", $miny, $minx, $maxy, $maxx;_
-* download the .poly file from [cloudmade](http://downloads.cloudmade.com/).
-* run this: poly2bb.pl guinea.poly
+* Download [poly2bb.pl](https://trac.openstreetmap.org/browser/applications/utils/osm-extract/polygons/poly2bb.pl?format=txt)
+* Change the last command (_printf_) of poly2bb.pl to _printf "%f,%f,%f,%f", $miny, $minx, $maxy, $maxx;_
+* Download the .poly file from [cloudmade](http://downloads.cloudmade.com/)
+* Run this: poly2bb.pl guinea.poly
 
 ### Via OpenStreetMaps
 
 This is the best visual way to determine the bounding box.
 
-* go to openstreetmaps.org
-* navigate to where your bounding box is on the map
-* hit "Export"
-* klick on the link under the four values for lat- and longitude, it says "choose manually" or the like.
-* draw a rectangle for _your_ bounding box
-* note the values in this order: fourth, second, first, third
+* Go to openstreetmaps.org
+* Navigate to where your bounding box is on the map
+* Hit "Export"
+* Click on the link under the four values for lat- and longitude, it says "choose manually" or the like.
+* Draw a rectangle for _your_ bounding box
+* Note the values in this order: fourth, second, first, third
 
 ### Via Google Maps
 
-Right click on the map and choose "what's here?". The latitude and longitude of the point you clicked on is displayed in the search box. Note down the four needed values (max. south, west, north, east).
+Right click on the map and choose "What's here?". The latitude and longitude of the point you clicked on is displayed in the search box. Note the four needed values (max. south, west, north, east).
 
 You don't have to be too perfect with this. Just get the rough coordinates.
 
 ## Convert it!
 
-* unpack the .osm file
-* open a terminal window. In Windows press Windows-R, type "cmd", hit enter)
-* convert with: path\to\osmosis-0.40.1\bin\osmosis --read-xml file=guinea.osm --mapfile-writer file=guinea.map bbox=7.193553,-15.076250,12.676221,-7.641071
+* Unpack the .osm file
+* Open a terminal window. In Windows press Windows-R, type "cmd", hit enter
+* Convert with: path\to\osmosis-0.40.1\bin\osmosis --read-xml file=guinea.osm --mapfile-writer file=guinea.map bbox=7.193553,-15.076250,12.676221,-7.641071
 
 ## Use the map with c:geo
 
@@ -84,14 +84,14 @@ Now copy the .map file to your Android device into one of these directories:
 * /sdcard/Locus/mapsVector/ - this way you can share it with Locus
 * /sdcard/mfmaps/
 
-Open c:geo, go to the prefences, scroll down to the maps section, hit the button with the three dots and select your map. Voilà!
+Open c:geo, go to the Settings, scroll down to the maps section, hit the button with the three dots and select your map. Voilà!
 
 ## Troubleshooting
 
 * OutOfMemory: tell Osmosis to use more memory by running _set JAVACMD_OPTIONS="-Xmx2000m"_ on Windows or _export JAVACMD_OPTIONS="-Xmx2000m"_ on Linux
 * OutOfMemory again: you can tell the mapsforge plugin to use the hard disk instead of the RAM by adding _type=hd_ after the _bbox_ parameter in the conversion command used above. Drawback: this will slow down things.
 
-## further reading
+## Further Reading
 
 * Osmosis Wiki: http://wiki.openstreetmap.org/wiki/Osmosis
 * mapsforge: http://code.google.com/p/mapsforge/
