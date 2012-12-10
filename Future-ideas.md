@@ -6,4 +6,4 @@
 * Support ActionBar instead of own implementation
 * Making theme smaller and support holo theme
 * divide settings into several tabs
-* Static maps backgroud download service with status page
+* Static maps background download service with status page
