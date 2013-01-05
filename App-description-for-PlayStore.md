@@ -4,26 +4,48 @@ This page contains the description text we use in PlayStore to describe c:geo.
 For the beginning I copied the current description onto this page.
 
 ## English:
-c:geo ~ let's find some geocache
 
-Coments on application cannot be answered. If you need help, contact our support.
+### New proposal (05.01.2013):
+c:geo ~ Let's find some geocaches !
 
-READ RECENT CHANGES, FAQ, and ABOUT in c:geo!
+c:geo is a full featured always ready-to-go client for geocaching.com (unofficial) and offers basic support for other geocaching platforms as well.
+It does not need browser or exports, just download it and start right away.
 
-Simple and always ready-to-go client for Geocaching.com (unofficial). Search for caches by different criteria, search for them on Live Map, save them in your device. Find them. Enjoy geocaching!
+Main features:
+- Live map of caches
+- Support of GoogleMaps and OpenStreetMaps
+- Search for caches by various criteria 
+- Online logging of your finds
+- Store cache information on your device
+- Create and manage waypoints
+- Navigate using compass or map 
+- Hand over navigation to other apps 
+- Import/Export GPX files 
+- Full Trackable support
+- Offline caching functionalities including offline map support
 
-Frequent problems & solutions:
 
-P: Caches in list are not sorted by distance.
-S: It's limitation of Basic Membership of geocaching.com, with Premium Membership it works well.
+c:geo is a simple to use but powerful geocaching client with a lot of additional features. All you need to get started is an account on geocaching.com.
+Find caches using the live map or by using the multiple search functions implemented in c:geo.
 
-P: Cache locations on map are not accurate and are changing.
-S: Check you login. Or try it again later. geocaching.com sometimes behaved as you're not logged in and is fuzzying cache locations to keep them hidden.
+Navigate to a cache or a waypoint of a cache with the build-in compass function, the map or hand over the coordinates to various external apps (e.g. Radar, GoogleNav, StreetView, Locus, Navigon, Sygic and many more).
 
-P: My location on map is a way off.
-S: Check if you have enabled and fixed GPS, good reception - icon in Android's upper panel is not blinking. This is mostly problem with GPS signal or device's hardware.
+Store cache information to your device directly from geocaching.com as well as via GPX file import to have it available whenever you want. 
+You can manage your stored caches in different lists and can sort and filter them according to your needs.
+Stored caches together with offline map files or static maps can also be used to find caches without the need of having an internet connection (e.g. when roaming).
+Your logs can be posted online as well as stored offline for later submission or export via field notes.
 
-Are you curious about requested permissions? Check www.cgeo.org website for explanation.
+Search and discover trackables and manage your trackable visits and drops while posting a cache log.
+
+
+Comments in PlayStore can not be answered!
+In case you have problems installing or using c:geo please first have a look at our FAQ: 
+http://faq.cgeo.org
+If there are still problems please contact our support via email.
+
+
+If you want to know why c:geo needs permissions requested for your device, please check our website http://www.cgeo.org for an explanation.
+
 
 ## French:
 
