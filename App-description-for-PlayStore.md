@@ -50,4 +50,22 @@ S: Vérifiez que votre GPS est activé et calé (en général, l'icône du GPS d
 Si vous voulez avoir des précisions sur les permissions demandées, consultez notre site web www.cgeo.org pour les explications.
 
 ## German:
-tbc
+c:geo ~ Lass uns einen Geocache finden!
+
+(Kommentare in den Bewertungen können nicht beantwortet werden. Deshalb kontaktiere bei Problemen bitte unseren Support. Bitte auch die letzten Änderungen und FAQ lesen.)
+
+Einfache Geocaching-Anwendung für geocaching.com mit Live-Karte und Offline-Unterstützung. Suche nach Caches mit verschiedenen Kriterien, oder schau sie direkt auf der Live-Karte an. Speichere sie für später auf deinem Gerät. Finde die Caches und habe Spaß!
+
+
+Häufige Fragen und Antworten:
+
+F: Caches in der Liste sind nicht nach Entfernung sortiert.
+A: Das ist eine Limitierung der Basismitgliedschaft auf geocaching.com, mit einer Premium-Mitgliedschaft sind die Entfernungen korrekt.
+
+F: Die Positionen auf der Karte sind nicht genau und ändern sich sogar.
+A: Bitte überprüfe deinen Login. Oder versuche es später nochmal. Manchmal verhält sich geocaching.com als wenn man nicht eingeloggt ist und manipuliert dann die Cache-Positionen um den genauen Ort geheim zu halten.
+
+F: Meine eigene Position auf der Karte stimmt überhaupt nicht.
+A: Prüfe, ob du das GPS aktiviert hast und einen guten Empfang hast - das Icon in der Statusleiste sollte nicht blinken. In nahezu allen Fällen ist dies ein Problem mit dem GPS-Empfang oder deinem Gerät.
+
+Wozu braucht die App die geforderten Berechtigungen? Auf unserer Webseite www.cgeo.org gibt es die genaue Erklärung für jede einzelne Berechtigung.
