@@ -39,7 +39,7 @@ Search and discover trackables and manage your trackable visits and drops while 
 
 
 Comments in PlayStore can not be answered!
-In case you have problems installing or using c:geo please first have a look at our FAQ: 
+In case you have problems installing or using c:geo please first have a look at our FAQ:
 http://faq.cgeo.org
 If there are still problems please contact our support via email.
 
