@@ -5,14 +5,13 @@ For the beginning I copied the current description onto this page.
 
 ## English:
 
-### New proposal (05.01.2013):
 c:geo ~ Let's find some geocaches !
 
-c:geo is an open source, full-featured, always ready-to-go client for geocaching.com (unofficial) and offers basic support for other geocaching platforms.
+c:geo is an open source, full-featured, always ready-to-go client for geocaching.com (unofficial) and offers basic support for other geocaching platforms (like Opencaching).
 It does not require a web browser or exports - just download and start right away.
 
 Main features:
-- Live map of caches
+- View caches on a Live Map 
 - Use Google Maps or OpenStreet Maps
 - Search for caches by various criteria 
 - Log your finds online or offline
@@ -34,7 +33,7 @@ You can manage your stored caches in different lists and can sort and filter the
 Stored caches together with offline map files or static maps can be used to find caches without an internet connection (e.g. when roaming).
 Logs can be posted online or stored offline for later submission or exported via field notes.
 
-Search and discover trackables and manage your trackable visits and drops while posting a cache log.
+Search and discover trackables, manage your trackable inventory and drop a Trackable while posting a cache log.
 
 
 Comments in PlayStore can not be answered!
@@ -71,22 +70,43 @@ S: Vérifiez que votre GPS est activé et calé (en général, l'icône du GPS d
 Si vous voulez avoir des précisions sur les permissions demandées, consultez notre site web www.cgeo.org pour les explications.
 
 ## German:
-c:geo ~ Lass uns einen Geocache finden!
+### Translation of english version as of 07.01.2013
 
-(Kommentare in den Bewertungen können nicht beantwortet werden. Deshalb kontaktiere bei Problemen bitte unseren Support. Bitte auch die letzten Änderungen und FAQ lesen.)
+c:geo ~ Lasst uns Geocaches finden!
 
-Einfache Geocaching-Anwendung für geocaching.com mit Live-Karte und Offline-Unterstützung. Suche nach Caches mit verschiedenen Kriterien, oder schau sie direkt auf der Live-Karte an. Speichere sie für später auf deinem Gerät. Finde die Caches und habe Spaß!
+c:geo ist eine voll umfängliche, immer einsatzbereite Geocaching-Anwendung für geocaching.com (inoffiziell) und enthält auch einen grundlegenen Support für andere Geocaching Plattformen (z.B. Opencaching).
+Es benötigt keinen Browser oder Exporte - einfach herunterladen und direkt starten.
+
+Hauptmerkmale:
+- Live-Karte für Caches
+- Nutze Google Maps oder OpenStreet Maps
+- Suche nach Caches anhand diverser Kriterien
+- Logge deine Funde online oder offline 
+- Speichere Caches auf deinem Gerät
+- Erstelle und verwalte Wegpunkte
+- Navigiere mit Kompass, Karte oder externen Apps
+- Import/Export von GPX-Dateien 
+- Volle Unterstützung von Trackables
+- Offlince Cahing Funktionen inklusive Offline-Karten
+
+c:geo ist eine einfache aber leistungsstarke Geocaching-Anwendung mit vielen zusätzlichen Funktionen. Alles was du benötigst ist ein Account auf geocaching.com.
+Finde Caches mit der Live-Karte oder mit den vielfältigen Suchfunktionen.
+
+Navigiere zu einem Cache oder Wegpunkt eines Caches mit der eingebauten Kompass-Funktion, der Karte oder übergib die Koordination an diverse externe Anwendungen (z.B. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic und viele weitere).
+
+Speichere Cache-Informationen auf deinem Gerät direkt von geocaching.com oder durch Import einer GPX-Datei um sie immer verfügbar zu haben.
+Du kannst deine gespeicherten Caches auf mehreren Listen ganz nach deinen Wünschen verwalten, sortieren und filtern.
+Gespeicherte Caches ermöglichen zusammen mit Offline-Karten oder statischen Karten das Suchen nach Caches ohne mit dem Internet verbunden zu sein (z.B. im Roamingfall).
+
+Logs können direkt online übertragen oder offline gespeichert werden um sie später zu übertragen oder als Field-Note zu exportieren.
+
+Suche Trackables und verwalte dein Trackables-Inventar direkt beim Schreiben eines Cache-Log.
 
 
-Häufige Fragen und Antworten:
+Kommentare im PlayStore können leider nicht beantwortet werden!
+Wenn du Probleme bei der Installation oder Nutzung von c:geo hast, lies zuerst unsere FAQ:
+http://faq.cgeo.org
+Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
 
-F: Caches in der Liste sind nicht nach Entfernung sortiert.
-A: Das ist eine Limitierung der Basismitgliedschaft auf geocaching.com, mit einer Premium-Mitgliedschaft sind die Entfernungen korrekt.
 
-F: Die Positionen auf der Karte sind nicht genau und ändern sich sogar.
-A: Bitte überprüfe deinen Login. Oder versuche es später nochmal. Manchmal verhält sich geocaching.com als wenn man nicht eingeloggt ist und manipuliert dann die Cache-Positionen um den genauen Ort geheim zu halten.
-
-F: Meine eigene Position auf der Karte stimmt überhaupt nicht.
-A: Prüfe, ob du das GPS aktiviert hast und einen guten Empfang hast - das Icon in der Statusleiste sollte nicht blinken. In nahezu allen Fällen ist dies ein Problem mit dem GPS-Empfang oder deinem Gerät.
-
-Wozu braucht die App die geforderten Berechtigungen? Auf unserer Webseite www.cgeo.org gibt es die genaue Erklärung für jede einzelne Berechtigung.
+Wenn du wissen möchtest, warum c:geo die angeforderten Berechtigungen benötigt, schau auf http://www.cgeo.org für eine Erklärung.
