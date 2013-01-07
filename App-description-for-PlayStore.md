@@ -5,7 +5,7 @@ For the beginning I copied the current description onto this page.
 
 ## English:
 
-c:geo ~ Let's find some geocaches !
+c:geo ~ Let's find some geocaches!
 
 c:geo is an open source, full-featured, always ready-to-go client for geocaching.com (unofficial) and offers basic support for other geocaching platforms (like Opencaching).
 It does not require a web browser or exports - just download and start right away.
