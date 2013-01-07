@@ -111,3 +111,36 @@ Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
 
 
 Wenn du wissen möchtest, warum c:geo die angeforderten Berechtigungen benötigt, findest du auf http://www.cgeo.org eine Erklärung.
+
+
+## Swedish:
+### Translation of english version as of 07.01.2013 23:00 
+
+c:geo ~ Alltid redo för geocaching!
+
+c:geo är baserat på öppen källkod och är en fullvärdig (inofficiell) app för geocaching.com och som också erbjuder grundläggande stöd för andra geocaching varianter (såsom Opencaching). Appen är fristående och har inget beroende till webbläsare eller GPX-filer - installera och stick ut och geocacha direkt.
+
+Viktiga funktioner:
+
+- Visa cacher på live karta
+- Använd Google Maps eller OpenStreet Maps
+- Sök efter cacher baserat på många olika kriterier
+- Logga dina fynd online eller offline
+- Spara cache info i din telefon
+- Skapa och hantera waypoints
+- Navigera med kompass, karta eller andra appar
+- Importera/exportera GPX filer
+- Fullt stöd för TB/trackables
+- Offline caching med offline kartor
+
+c:geo är en enkel men kraftfull geocaching-app med många extra funktioner. Allt du behöver för att komma igång är ett konto på geocaching.com. Hitta cacher med live kartan eller med någon av de många sökalternativen.
+
+Navigera till en cache eller waypoint med den inbyggda kompassen, med kartan eller låt någon extern app ta hand om koordinaterna (Radar, Google Navigation, StreetView, Locus, Navigon, Sygic m.fl.).
+
+Spara information om en cache direkt från geocaching.com eller via importering av en GPX-fil, båda ger dig sedan full tillgång till informationen. Du kan hantera dina sparade cacher i olika listor och sortera/filtrera dem utifrån dina behov. Sparade cacher gör det möjligt att, tillsammans med offline kartor (eller statiska kartor), geocacha utan internet uppkoppling (t.ex. utomlands). Loggar kan laddas upp direkt eller sparas offline för att senare laddas upp eller exporteras som Field notes.
+
+Sök och upptäck TB/trackables, hantera din samling eller lämna av en TB när du loggar en cache.
+
+Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: http://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
+
+Läs på http://www.cgeo.org om du undrar varför c:geo behöver de rättigheter som efterfrågas.
