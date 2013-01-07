@@ -26,7 +26,7 @@ If you would like to know why this c:geo plugin needs the permissions requested,
 
 ### German:
 
-Dies ist ein Kalender Plugin für c:geo.
+Dies ist ein Kalender-Plugin für c:geo.
 Das Plugin funktioniert nur, wenn c:geo installiert ist und ermöglicht es einen Event-Cache zu eurem persönlichen Kalendar hinzuzufügen.
 
 Funktionsweise:
