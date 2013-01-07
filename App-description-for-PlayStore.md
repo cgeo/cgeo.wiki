@@ -115,6 +115,7 @@ Wenn du wissen möchtest, warum c:geo die angeforderten Berechtigungen benötigt
 
 ## Swedish:
 ### Translation of english version as of 07.01.2013 23:00 
+### Published 07.01.2013 23:50
 
 c:geo ~ Alltid redo för geocaching!
 
