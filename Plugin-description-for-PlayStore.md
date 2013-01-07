@@ -42,3 +42,4 @@ Wenn du Probleme bei der Installation oder Nutzung von c:geo hast, lies zuerst u
 Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
 
 Wenn du wissen möchtest, warum dieses c:geo Plugin die angeforderten Berechtigungen benötigt, findest du auf http://www.cgeo.org eine Erklärung.
+
