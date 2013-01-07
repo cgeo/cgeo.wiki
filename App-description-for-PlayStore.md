@@ -1,7 +1,6 @@
 # App description for PlayStore
 
 This page contains the description text we use in PlayStore to describe c:geo.
-For the beginning I copied the current description onto this page.
 
 ## English:
 
