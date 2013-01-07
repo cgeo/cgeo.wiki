@@ -74,29 +74,29 @@ Si vous voulez avoir des précisions sur les permissions demandées, consultez n
 
 c:geo ~ Lasst uns Geocaches finden!
 
-c:geo ist eine voll umfängliche, immer einsatzbereite Geocaching-Anwendung für geocaching.com (inoffiziell) und enthält auch einen grundlegenen Support für andere Geocaching Plattformen (z.B. Opencaching).
-Es benötigt keinen Browser oder Exporte - einfach herunterladen und direkt starten.
+c:geo ist eine umfangreiche, jederzeit einsatzbereite Geocaching-Anwendung für geocaching.com (inoffiziell) und enthält auch grundlegenen Support für andere Geocaching-Plattformen (z.B. Opencaching).
+Sie benötigt keinen Browser oder Exporte - einfach herunterladen und direkt starten.
 
 Hauptmerkmale:
 - Suche nach Caches auf einer Live-Karte
-- Nutze Google Maps oder OpenStreet Maps
+- Karten von Google Maps oder OpenStreetMap
 - Suche nach Caches anhand diverser Kriterien
-- Logge deine Funde Online oder Offline 
+- Logge deine Funde online oder offline 
 - Speichere Caches auf deinem Gerät
-- Erstelle und verwalte Wegpunkte
+- Erstelle und verwalte zusätzliche Wegpunkte
 - Navigiere mit Kompass, Karte oder externen Apps
 - Import/Export von GPX-Dateien 
 - Volle Unterstützung von Trackables
-- Offlince Caching Funktionen inklusive Offline-Karten
+- Offline-Caching-Funktionen inklusive Offline-Karten
 
 c:geo ist eine einfache aber leistungsstarke Geocaching-Anwendung mit vielen zusätzlichen Funktionen. Alles was du benötigst ist ein Account auf geocaching.com.
 Finde Caches mit der Live-Karte oder den vielfältigen Suchfunktionen.
 
-Navigiere zu einem Cache oder Wegpunkt eines Caches mit der eingebauten Kompass-Funktion, der Karte oder übergib die Koordination an diverse externe Anwendungen (z.B. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic und viele weitere).
+Navigiere zu einem Cache oder Wegpunkt eines Caches mit der eingebauten Kompass-Funktion, der Karte oder übergib die Koordinaten an diverse externe Anwendungen (z.B. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic und viele weitere).
 
 Speichere Cache-Informationen auf deinem Gerät direkt von geocaching.com oder durch Import einer GPX-Datei um sie immer verfügbar zu haben.
-Du kannst deine gespeicherten Caches auf mehreren Listen ganz nach deinen Wünschen verwalten, sortieren und filtern.
-Gespeicherte Caches ermöglichen zusammen mit Offline-Karten oder statischen Karten das Suchen nach Caches auch ohne mit dem Internet verbunden zu sein(z.B. im Roamingfall).
+Du kannst die gespeicherten Caches auf Listen ganz nach deinen Wünschen verwalten, sortieren und filtern.
+Gespeicherte Caches ermöglichen zusammen mit Offline-Karten oder statischen Karten das Suchen nach Caches ganz ohne Internetverbindung (z.B. im Ausland).
 
 Logs können direkt online übertragen oder offline gespeichert werden um sie später zu übertragen oder als Field-Note zu exportieren.
 
