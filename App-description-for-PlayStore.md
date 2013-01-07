@@ -8,43 +8,42 @@ For the beginning I copied the current description onto this page.
 ### New proposal (05.01.2013):
 c:geo ~ Let's find some geocaches !
 
-c:geo is a full featured always ready-to-go client for geocaching.com (unofficial) and offers basic support for other geocaching platforms as well.
-It does not need browser or exports, just download it and start right away.
+c:geo is an open source, full-featured, always ready-to-go client for geocaching.com (unofficial) and offers basic support for other geocaching platforms.
+It does not require a web browser or exports - just download and start right away.
 
 Main features:
 - Live map of caches
-- Support of GoogleMaps and OpenStreetMaps
+- Use Google Maps or OpenStreet Maps
 - Search for caches by various criteria 
-- Online logging of your finds
+- Log your finds online or offline
 - Store cache information on your device
 - Create and manage waypoints
-- Navigate using compass or map 
-- Hand over navigation to other apps 
+- Navigate using compass, map, or other apps
 - Import/Export GPX files 
-- Full Trackable support
-- Offline caching functionalities including offline map support
+- Full support for trackables
+- Offline caching functions including offline maps
 
 
 c:geo is a simple to use but powerful geocaching client with a lot of additional features. All you need to get started is an account on geocaching.com.
-Find caches using the live map or by using the multiple search functions implemented in c:geo.
+Find caches using the live map or by using one of the many search functions.
 
-Navigate to a cache or a waypoint of a cache with the build-in compass function, the map or hand over the coordinates to various external apps (e.g. Radar, GoogleNav, StreetView, Locus, Navigon, Sygic and many more).
+Navigate to a cache or a waypoint of a cache with the built-in compass function, the map or hand over the coordinates to various external apps (e.g. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic and many more).
 
 Store cache information to your device directly from geocaching.com as well as via GPX file import to have it available whenever you want. 
 You can manage your stored caches in different lists and can sort and filter them according to your needs.
-Stored caches together with offline map files or static maps can also be used to find caches without the need of having an internet connection (e.g. when roaming).
-Your logs can be posted online as well as stored offline for later submission or export via field notes.
+Stored caches together with offline map files or static maps can be used to find caches without an internet connection (e.g. when roaming).
+Logs can be posted online or stored offline for later submission or exported via field notes.
 
 Search and discover trackables and manage your trackable visits and drops while posting a cache log.
 
 
 Comments in PlayStore can not be answered!
-In case you have problems installing or using c:geo please first have a look at our FAQ:
+If you have problems installing or using c:geo please first have a look at our FAQ:
 http://faq.cgeo.org
-If there are still problems please contact our support via email.
+If there are still problems, contact support via email.
 
 
-If you want to know why c:geo needs permissions requested for your device, please check our website http://www.cgeo.org for an explanation.
+If you would like to know why c:geo needs the permissions requested, please check http://www.cgeo.org for an explanation.
 
 
 ## French:
