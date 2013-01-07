@@ -17,3 +17,9 @@ Some major ideas that will take some time to implement and therefore fall out of
 ---
 Common work wiki pages:
 [[App-description-for-PlayStore]]
+This is the text we use on PlayStore to describe c:geo.
+It should be translated into as many languages as possible. Contributions are welcome.
+
+[[Plugin-description-for-PlayStore]]
+This is the text we use on PlayStore to describe the c:geo plugins.
+It should be translated into as many languages as possible. Contributions are welcome.
