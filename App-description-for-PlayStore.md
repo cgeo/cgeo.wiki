@@ -109,4 +109,4 @@ http://faq.cgeo.org
 Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
 
 
-Wenn du wissen möchtest, warum c:geo die angeforderten Berechtigungen benötigt, schau auf http://www.cgeo.org für eine Erklärung.
+Wenn du wissen möchtest, warum c:geo die angeforderten Berechtigungen benötigt, findest du auf http://www.cgeo.org eine Erklärung.
