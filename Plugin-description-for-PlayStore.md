@@ -23,3 +23,22 @@ http://faq.cgeo.org
 If there are still problems, contact support via email.
 
 If you would like to know why this c:geo plugin needs the permissions requested, please check http://www.cgeo.org for an explanation.
+
+### German:
+
+Dies ist ein Kalender Plugin für c:geo.
+Das Plugin funktiniert nur, wenn c:geo installiert ist und ermöglicht es einen Event-Cache zu eurem persönlichen Kalendar hinzuzufügen.
+
+Funktionsweise:
+Wenn ein Event-Cache geöffnet ist die Menü-Taste drücken und "Zum Kalender hinzufügen" wählen.
+Ein neuer Termin für das Event-Datum (und Uhrzeit) wird in deinem Kalender erstellt.
+
+Bemerkung:
+Dieses Plugin funktioniert mit einigen Samsung-Geräten mit Android 4.0+ nicht. Dies liegt an einem Samsung spezifischen Problem in der Kalender-Implementierung.
+
+
+Kommentare im PlayStore können leider nicht beantwortet werden! 
+Wenn du Probleme bei der Installation oder Nutzung von c:geo hast, lies zuerst unsere FAQ: http://faq.cgeo.org 
+Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
+
+Wenn du wissen möchtest, warum dieses c:geo Plugin die angeforderten Berechtigungen benötigt, findest du auf http://www.cgeo.org eine Erklärung.
