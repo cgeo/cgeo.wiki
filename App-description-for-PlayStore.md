@@ -74,7 +74,7 @@ Si vous voulez avoir des précisions sur les permissions demandées, consultez n
 
 c:geo ~ Lasst uns Geocaches finden!
 
-c:geo ist eine umfangreiche, jederzeit einsatzbereite Geocaching-Anwendung für geocaching.com (inoffiziell) und enthält auch grundlegenen Support für andere Geocaching-Plattformen (z.B. Opencaching).
+c:geo ist eine umfangreiche, jederzeit einsatzbereite open-source Geocaching-Anwendung für geocaching.com (inoffiziell) und enthält auch grundlegenen Support für andere Geocaching-Plattformen (z.B. Opencaching).
 Sie benötigt keinen Browser oder Exporte - einfach herunterladen und direkt starten.
 
 Hauptmerkmale:
