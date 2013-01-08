@@ -43,3 +43,21 @@ Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
 
 Wenn du wissen möchtest, warum dieses c:geo Plugin die angeforderten Berechtigungen benötigt, findest du auf http://www.cgeo.org eine Erklärung.
 
+### Italian:
+
+Questo plugin per calendario è utilizzato con c:geo, un'applicazione open source per effettuare geocaching.
+Funziona solo con c:geo installato e consente di aggiungere cache eventi al calendario personale.
+
+Utilizzo:
+Quando apri un cache evento in c:geo, premi Menu e aggiungi al calendario.
+Un nuovo appuntamento per la data/ora evento sarà creato nel calendario.
+
+Note:
+Questo plugin non funziona su qualche dispositivo Samsung con Android >= 4.0 a causa di problemi relativi al calendario Samsung.
+
+I commenti nel PlayStore non potranno ricevere risposta! 
+Se rilevi problemi nell'installazione o nell'uso di c:geo per cortesia prima di tutto dai un'occhiata alle nostre FAQ: 
+http://faq.cgeo.org 
+Se continuerai ad avere problemi, conttata il supporto tramite email.
+
+Se desideri sapere come mai questo plugin richiede dei permessi di accesso, consulta la pagina http://www.cgeo.org per i dettagli.
