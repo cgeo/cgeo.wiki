@@ -151,3 +151,44 @@ Sök och upptäck TB/trackables, hantera din samling eller lämna av en TB när 
 Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: http://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
 
 Läs på http://www.cgeo.org om du undrar varför c:geo behöver de rättigheter som efterfrågas.
+
+## Italian:
+
+c:geo ~ Cerchiamo qualche geocache!
+
+c:geo è un programma open source, completo di funzioni, client sempre aggiornato per il sito geocaching.com (non ufficiale) e offre supporto di base anche per altre piattaforma (come Opencaching).
+Non richiede di un browser web o di altre esportazioni - scaricalo e inizia ad usarlo fin da subito.
+
+Caratteristiche principali:
+- Vedi i cache nella mappa Live
+- Usa Google Map o OpenStreet Map
+- Cerca caches con diversi criteri di ricerca
+- Salva i Log dei tuoi ritrovamenti, online oppure offline!
+- Salva le informazioni del cache sul tuo dispositivo
+- Crea e gestisci punti favoriti (waypoint)
+- Naviga usando la bussola, la mappa oppure applicazioni esterne
+- Import/Export di file GPX
+- Supporto pieno per i tracciabili (trackable)
+- Funzioni di geocaching offline incluse le mappe
+
+
+c:geo è semplice da usare ma molto potente, con molte funzionalità aggiuntive. Tutto quello che ti serve per iniziare è solo un account su geocaching.com.
+Cerca cache usando la mappa live map oppure tramite una delle molteplici funzioni di ricerca integrate.
+
+Naviga verso il cache o un waypoint di un cache usando la bussola integrata, la mappa o invia le coordinate ad applicazioni esterne (es.: Radar, Google Navigation, StreetView, Locus, Navigon, Sygic e molte altre).
+
+Salva le informazioni del cache direttamente dal sito geocaching.com sul tuo dispositivo oppure importale usando file GPX esterni.
+Puoi gestire i cache salvati in diverse liste, ordinabili a tuo piacimento.
+I cache salvati e le mappe offline (o le mappe statiche) possono essere usati per cercare cache anche senza una connessione internet (per esempio quando sei in roaming).
+I Log possono essere postati online o salvati localmente per inviarli tutti insieme in un secondo tempo (quando sarai connesso) oppure ancora esportati come "field notes".
+
+Cerca e scopri tracciabili, gestisci la lista degli oggetti che possiedi e depositali in un cache direttamente quando posti il log.
+
+
+I commenti sul PlayStore non potranno ricevere risposta!
+Se rilevi problemi installando o usando c:geo per cortesia prima dai un'occhiata alle nostre FAQ:
+http://faq.cgeo.org
+Se continuerai a rilevare problemi, contatta il supporto tramite email.
+
+
+Se voui sapere come mai c:geo ha bisogno dei permessi di accesso, consulta la pagina http://www.cgeo.org per dettagli.
