@@ -61,3 +61,16 @@ http://faq.cgeo.org
 Se continuerai ad avere problemi, conttata il supporto tramite email.
 
 Se desideri sapere come mai questo plugin richiede dei permessi di accesso, consulta la pagina http://www.cgeo.org per i dettagli.
+
+
+### Swedish:
+
+Kalendertillägg till c:geo, en geocaching app baserad på öppen källkod. Tillägget fungerar enbart om du har c:geo appen installerad och gör det möjligt att lägga till event som händelser i din personliga kalender.
+
+Användning: När du öppnat en event cache i c:geo kan du via Meny -> Lägg till i kalender skapa en ny händelse för eventet med datum, tid, position och länk i din kalender.
+
+Begränsning: Det här tillägget fungerar inte på vissa Samsung enheter med Android 4.0+ p.g.a. ett brist i Samsungs kalender.
+
+Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: http://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
+
+Läs på http://www.cgeo.org om du undrar varför detta c:geo tillägg behöver de rättigheter som efterfrågas.
