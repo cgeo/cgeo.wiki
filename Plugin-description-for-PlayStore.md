@@ -7,12 +7,12 @@ Just edit this page and add new languages at the end.
 
 ### English:
 
-This is a calendar plugin for the c:geo app.
-It will only work with the c:geo app installed and allows to add event caches to your personal calendar.
+This is a calendar plugin for c:geo, an open source geocaching app.
+It will only work with the c:geo app installed and allows adding event caches to your personal calendar.
 
-Functionality:
-When you open an event cache, press menu and add to calendar.
-A new appointment for the event date (and time) will be created in your calendar.
+Usage:
+When you open an event cache in c:geo, press Menu and Add to Calendar.
+A new appointment for the event date and time will be created in your calendar.
 
 Remark:
 This plugin does not work on some Samsung devices on Android 4.0+ due to a Samsung specific problem in the calendar. 
