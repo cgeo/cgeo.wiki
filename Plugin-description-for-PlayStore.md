@@ -74,3 +74,6 @@ Begränsning: Det här tillägget fungerar inte på vissa Samsung enheter med An
 Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: http://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
 
 Läs på http://www.cgeo.org om du undrar varför detta c:geo tillägg behöver de rättigheter som efterfrågas.
+
+---
+Pucblished swedish and italian on 08.01.2013
