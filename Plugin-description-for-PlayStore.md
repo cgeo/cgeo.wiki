@@ -99,4 +99,4 @@ Als je wil weten waarom deze c:geo plug-in de gevraagde rechten nodig heeft, kij
 
 ---
 Published swedish and italian on 08.01.2013
-Published dutch tranlsation on 09.01.2013
+Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
