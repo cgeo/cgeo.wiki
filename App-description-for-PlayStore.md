@@ -77,7 +77,6 @@ Nous ne pourrons pas répondre à vos commentaires sur le Play store, mais n'hé
 Des explications sur les permissions de l'application c:geo sont disponibles sur le site http://www.cgeo.org.
 
 ## German:
-### Translation of english version as of 07.01.2013
 
 c:geo ~ Lasst uns Geocaches finden!
 
@@ -120,8 +119,6 @@ Wenn du wissen möchtest, warum c:geo die angeforderten Berechtigungen benötigt
 
 
 ## Swedish:
-### Translation of english version as of 07.01.2013 23:00 
-### Published 07.01.2013 23:50
 
 c:geo ~ Alltid redo för geocaching!
 
@@ -220,3 +217,6 @@ Zoek, markeer als bezocht, markeer als achtergelaten en beheer trackables als je
 Opmerkingen in de PlayStore kunnen niet worden beantwoord. Bij problemen bij instaleren of gebruik van c:geo kijk dan eerst in de veelgestelde vragen: http://faq.cgeo.org . Als er dan nog steeds problemen zijn neem dan contact op via e-mail.
 
 Als je wil weten waarom c:geo de gevraagde rechten nodig heeft, kijk dan op http://www.cgeo.org voor een uitleg.
+
+---
+Published english, french, swedish on 08.01.2013
