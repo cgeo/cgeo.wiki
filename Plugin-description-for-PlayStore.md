@@ -7,6 +7,8 @@ Just edit this page and add new languages at the end.
 
 ### English:
 
+Translated name for the app: c:geo - calendar plugin
+
 This is a calendar plugin for c:geo, an open source geocaching app.
 It will only work with the c:geo app installed and allows adding event caches to your personal calendar.
 
@@ -26,6 +28,8 @@ If you would like to know why this c:geo plugin needs the permissions requested,
 
 ### German:
 
+Translated name for the app: c:geo - Kalender-Plugin
+
 Dies ist ein Kalender-Plugin für c:geo.
 Das Plugin funktioniert nur, wenn c:geo installiert ist und ermöglicht es einen Event-Cache zu eurem persönlichen Kalendar hinzuzufügen.
 
@@ -44,6 +48,8 @@ Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
 Wenn du wissen möchtest, warum dieses c:geo Plugin die angeforderten Berechtigungen benötigt, findest du auf http://www.cgeo.org eine Erklärung.
 
 ### Italian:
+
+Translated name for the app: c:geo - plugin per calendario
 
 Questo plugin per calendario è utilizzato con c:geo, un'applicazione open source per effettuare geocaching.
 Funziona solo con c:geo installato e consente di aggiungere cache eventi al calendario personale.
@@ -65,6 +71,8 @@ Se desideri sapere come mai questo plugin richiede dei permessi di accesso, cons
 
 ### Swedish:
 
+Translated name for the app: c:geo - Kalendertilläg
+
 Kalendertillägg till c:geo, en geocaching app baserad på öppen källkod. Tillägget fungerar enbart om du har c:geo appen installerad och gör det möjligt att lägga till event som händelser i din personliga kalender.
 
 Användning: När du öppnat en event cache i c:geo kan du via Meny -> Lägg till i kalender skapa en ny händelse för eventet med datum, tid, position och länk i din kalender.
@@ -76,6 +84,8 @@ Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har probl
 Läs på http://www.cgeo.org om du undrar varför detta c:geo tillägg behöver de rättigheter som efterfrågas.
 
 ### Dutch:
+
+Translated name for the app: c:geo - Kalender-plug-in
 
 Dit is een kalender-plug-in voor c:geo, een open source geocaching app. Het werkt alleen samen met een geïnstalleerde c:geo app en zorgt ervoor dat c:geo evenementen aan je persoonlijke kalender kan toevoegen.
 
