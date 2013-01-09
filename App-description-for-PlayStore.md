@@ -220,3 +220,4 @@ Als je wil weten waarom c:geo de gevraagde rechten nodig heeft, kijk dan op http
 
 ---
 Published english, french, swedish on 08.01.2013
+Published dutch on 09.01.2013
