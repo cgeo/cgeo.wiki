@@ -75,5 +75,17 @@ Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har probl
 
 Läs på http://www.cgeo.org om du undrar varför detta c:geo tillägg behöver de rättigheter som efterfrågas.
 
+### Dutch:
+
+Dit is een kalender-plug-in voor c:geo, een open source geocaching app. Het werkt alleen samen met een geïnstalleerde c:geo app en zorgt ervoor dat c:geo evenementen aan je persoonlijke kalender kan toevoegen.
+
+Gebruik: Wanneer je een evenement-cache opent in c:geo, selecteer Menu en Voeg toe aan kalender. Een nieuwe afspraak voor de datum en tijd van het evenement zullen worden toegevoegd aan je kalender.
+
+Opmerking: Deze plugin werkt niet op sommige Samsung apparaten die Android 4.0+ draaien door een Samsung-specifiek probleem in de kalender.
+
+Opmerkingen in de PlayStore kunnen niet worden beantwoord! Bij problemen bij installeren of gebruik van c:geo kijk dan eerst in de veelgestelde vragen: http://faq.cgeo.org . Als er dan nog steeds problemen zijn neem dan contact op via e-mail.
+
+Als je wil weten waarom deze c:geo plug-in de gevraagde rechten nodig heeft, kijk dan op http://www.cgeo.org voor een uitleg. 
+
 ---
 Pucblished swedish and italian on 08.01.2013
