@@ -98,4 +98,5 @@ Opmerkingen in de PlayStore kunnen niet worden beantwoord! Bij problemen bij ins
 Als je wil weten waarom deze c:geo plug-in de gevraagde rechten nodig heeft, kijk dan op http://www.cgeo.org voor een uitleg. 
 
 ---
-Pucblished swedish and italian on 08.01.2013
+Published swedish and italian on 08.01.2013
+Published dutch tranlsation on 09.01.2013
