@@ -69,7 +69,7 @@ Kalendertillägg till c:geo, en geocaching app baserad på öppen källkod. Till
 
 Användning: När du öppnat en event cache i c:geo kan du via Meny -> Lägg till i kalender skapa en ny händelse för eventet med datum, tid, position och länk i din kalender.
 
-Begränsning: Det här tillägget fungerar inte på vissa Samsung enheter med Android 4.0+ p.g.a. ett brist i Samsungs kalender.
+Begränsning: Det här tillägget fungerar inte på vissa Samsung enheter med Android 4.0+ p.g.a. en brist i Samsungs kalender.
 
 Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: http://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
 
