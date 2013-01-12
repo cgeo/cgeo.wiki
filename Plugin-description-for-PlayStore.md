@@ -97,6 +97,29 @@ Opmerkingen in de PlayStore kunnen niet worden beantwoord! Bij problemen bij ins
 
 Als je wil weten waarom deze c:geo plug-in de gevraagde rechten nodig heeft, kijk dan op http://www.cgeo.org voor een uitleg. 
 
+
+### Polish:
+
+Translated name for the app: c:geo - dodatek Kalendarz
+
+To jest dodatek Kalendarz dla c:geo, otwartego programu do geocachingu.
+Będzie działał tylko z zainstalowanym programem c:geo i pozwala na dodawanie skrzynek Wydarzenie do Twojego osobistego kalendarza.
+
+Użycie:
+Kiedy otworzysz skrzynkę Wydarzenie w c:geo, naciśnij Menu i Dodaj do Kalendarza.
+Nowy wpis z datą i godziną wydarzenia pojawi się w Twoim kalendarzu.
+
+Uwagi:
+Dodatek nie działa na niektórych urządzeniach marki Samsung z systemem Android 4.0+. Spowodowane jest to problemem z kalendarzem zależnym od Samsunga.
+
+Nie można odpowiadać na komentarze w PlayStore! 
+Jeśli masz problemy z instalacją lub używaniem c:geo najpierw spójrz na nasz FAQ: 
+http://faq.cgeo.org 
+Jeśli wciąż masz problemy, skontaktuj się z zespołem wsparcia przez email.
+
+Jeśli chcesz dowiedzieć się dlaczego c:geo prosi o pozwolenia, wyjaśnienia znajdziesz na http://www.cgeo.org.
+
 ---
 Published swedish and italian on 08.01.2013
 Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
+Published polish on 12.01.2013
