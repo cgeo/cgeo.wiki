@@ -218,6 +218,49 @@ Opmerkingen in de PlayStore kunnen niet worden beantwoord. Bij problemen bij ins
 
 Als je wil weten waarom c:geo de gevraagde rechten nodig heeft, kijk dan op http://www.cgeo.org voor een uitleg.
 
+
+## Polish:
+
+c:geo ~ Poszukajmy geocachy!
+
+c:geo jest otwartym, funkcjonalnym, zawsze gotowym do użycia klientem dla geocaching.com (nieoficjalnie) i oferuje podstawowe wsparcie dla innych platform geocachingowych (jak Opencaching).
+Nie wymaga przeglądarki - po prostu ściągnij i rozpocznij zabawę.
+
+Główne funkcjonalności:
+- Oglądaj skrzynki na mapie Live 
+- Używaj map Google lub OpenStreet
+- Szukaj skrzynek według różnych kryteriów 
+- Wpisuj znalezione skrzynki w trybie online lub offline
+- Zapisuj informacje o skrzynkach na Twoim urządzeniu
+- Twórz i zarządzaj punktami nawigacji
+- Nawiguj używając kompasu, mapy lub innych programów
+- Importuj/Eksportuj pliki GPX 
+- Pełne wsparcie dla przedmiotów podróżnych
+- Funkcje do cachowania Offline, m.in. mapy offline
+
+
+c:geo jest prostym w użyciu ale potężnym klientem geocachingu z wieloma dodatkowymi funkcjonalnościami. Wszystko czego potrzebujesz aby rozpocząć to konto na geocaching.com.
+Szukaj skrzynek używając mapy live lub używając jednej z wielu funkcji wyszukiwania.
+
+Nawiguj do skrzynki lub punktu nawigacji skrzynki z wbudowanym kompasem, mapą lub przekaż współrzędne do różnych zewnętrznych programów (e.g. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic i wiele innych).
+
+Możesz zapisywać informacje o skrzynkach na Twoim urządzeniu bezpośrednio z geocaching.com, jak również importując plik GPX. Następnie możesz używać tych danych gdziekolwiek chcesz. 
+Możesz zarządzać zapisanymi skrzynkami przy pomocy różnych list, które możesz sortować i filtrować zależnie od potrzeb.
+Zapisane dane skrzynek, razem z mapami offline lub statycznymi, mogą być używane do znajdowania skrzynek bez dostępu do internetu (np. w roamingu).
+Wpisy mogą być wysyłane online albo zapisywane offline w celu późniejszego wysłania lub eksportowane w formie notatek.
+
+Szukaj i odkrywaj przedmioty podróżne, zarządzaj swoim inwentarzem i zostawiaj przedmiot podróżny w momencie wysyłania wpisu skrzynki.
+
+
+Nie można odpowiadać na komentarze w PlayStore!
+Jeśli masz problemy z instalacją lub używaniem c:geo najpierw spójrz na nasz FAQ:
+http://faq.cgeo.org
+Jeśli wciąż masz problemy, skontaktuj się z zespołem wsparcia przez email.
+
+
+Jeśli chcesz dowiedzieć się dlaczego c:geo prosi o pozwolenia, wyjaśnienia znajdziesz na http://www.cgeo.org.
+
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
+Published polish on 12.01.2013
