@@ -263,4 +263,5 @@ Jeśli chcesz dowiedzieć się dlaczego c:geo prosi o pozwolenia, wyjaśnienia z
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
-Published polish on 12.01.2013
+Translated polish on 12.01.2013
+Published polish on 13.01.2013
