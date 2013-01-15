@@ -260,6 +260,47 @@ Jeśli wciąż masz problemy, skontaktuj się z zespołem wsparcia przez email.
 
 Jeśli chcesz dowiedzieć się dlaczego c:geo prosi o pozwolenia, wyjaśnienia znajdziesz na http://www.cgeo.org.
 
+## Hungarian:
+
+c:geo ~ Gyerünk geoládázni!
+
+A c:geo egy nyílt forráskódú, teljeskörű, mindig útrakész kliens a geocaching.com-hoz (nem hivatalos). Az alkalmazás ezen felül alapszintű támogatást nyújt más geocaching jellegű platformokhoz is (Opencaching, geocaching.hu, stb.).
+Az alkalmazásnak nincs szüksége webböngészőre vagy exportálásra - csak töltsd le és máris indulhatsz.
+
+Fő funkciók:
+- Geoládák megjelenítése élő térképen 
+- Google Maps vagy OpenStreet Maps használata
+- Geoládák keresése különböző feltételek alapján 
+- A megtalált geoládák logolása online vagy offline
+- Geoláda információk tárolása a készülékeden
+- Útpontok létrehozása és kezelése
+- Navigáció iránytű, térkép vagy más alkalmazás segítségével
+- GPX fájlok importja és exportja 
+- Nyomonkövethető tárgyak teljes körű támogatása
+- Offline geoládázás funkciók, többek közt offline térképek
+
+
+A c:geo egy egyszerűen használható de nagy tudású geocaching kliens rengeteg extra funkcióval. A használat megkezdéséhez mindössze egy geocaching.com felhasználói fiókra van szükséged. 
+Találj geoládákat az élő térkép vagy a különböző keresési funkciók egyikének használatával. 
+
+Navigálj a geoládához vagy a geoláda egyik útpontjához a beépített iránytű funkció vagy a térkép segítségével vagy add tovább a koordinátákat a számos külső alkalmazás egyikének (pl. Radar, Google Navigáció, StreetView, Locus, Navigon, Sygic és sok egyéb).
+
+Ments el geoláda információkat a készülékedre közvetlenül a geocaching.com-ról vagy GPX fájl importálás segítségével, hogy bármikor rendelkezésedre álljanak. 
+Az elmentett geoládákákból különböző listákat hozhatsz létre amiket igényeid szerint sorbarendezhetsz vagy szűrhetsz. 
+Az elmentett geoládák az offline térkép fájlok vagy statikus térképek segítségével internet kapcsolat nélküli geoláda keresésre is használhatók (pl. ha külföldön vagy).
+A logokat beküldheted online vagy elmentheted offline későbbi beküldéshez esetleg exportálhatod terep jegyzetekként is.
+
+Keress és fedezz fel nyomonkövethető tárgyakat (Travel bug, Geocoin, stb.), kezeld a nálad lévő nyomonkövethetőket vagy helyezz a ládába egy nyomonkövethetőt a logolással egyidőben. 
+
+
+A Google Playen lévő kommentekre sajnos nincs módunk válaszolni!
+Ha problémáid vannak a c:geo telepítésével vagy használatával, kérünk először olvast el a GYIK-et:
+http://faq.cgeo.org
+Ha továbbra is fennáll a problémád küldj egy emailt a supportnak.
+
+
+Ha kíváncsi vagy miért van a c:geo-nak szüksége az igényelt engedélyekre itt találsz magyarázatot: http://www.cgeo.org 
+
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
