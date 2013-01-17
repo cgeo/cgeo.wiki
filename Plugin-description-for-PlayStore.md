@@ -119,6 +119,28 @@ Jeśli wciąż masz problemy, skontaktuj się z zespołem wsparcia przez email.
 
 Jeśli chcesz dowiedzieć się dlaczego c:geo prosi o pozwolenia, wyjaśnienia znajdziesz na http://www.cgeo.org.
 
+
+### Hungarian:
+
+Translated name for the app: c:geo - Naptár plugin
+
+Ez egy naptár plugin a c:geo-hoz, egy nyílt forráskódú geocaching alkalmazáshoz.
+A plugin csak a telepített c:geo alkalmazással működik és az esemény ládák személyes naptáradhoz való hozzáadására való.
+
+Használat:
+Amikor megnyitsz egy esemény ládát a c:geo-ban, nyomd meg a Menü majd a Hozzáadás a naptárhoz gombokat.
+A plugin létrehoz egy új bejegyést az esemény dátumára és időpontjára a naptáradban.
+
+Megjegyzés:
+Ez a plugin nem működik néhány Samsung eszközön Android 4.0+ rendszeren egy Samsung sajátosság miatt a naptárban. 
+
+A Google Playen lévő kommentekre sajnos nincs módunk válaszolni! 
+Ha problémáid vannak a c:geo telepítésével vagy használatával, kérünk először olvast el a GYIK-et: http://faq.cgeo.org 
+Ha továbbra is fennáll a problémád küldj egy emailt a supportnak.
+
+Ha kíváncsi vagy miért van a c:geo pluginnak szüksége az igényelt engedélyekre itt találsz magyarázatot: http://www.cgeo.org 
+
+
 ---
 Published swedish and italian on 08.01.2013
 Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
