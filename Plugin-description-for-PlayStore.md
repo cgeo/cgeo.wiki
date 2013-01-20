@@ -163,6 +163,19 @@ c:geo用プラグインのインストール時や使っていて問題があっ
 
 c:geo用プラグインが要求するアクセス許可については http://www.cgeo.org でご確認ください。
 
+### French:
+
+Translated name for the app: c:geo - additif pour l'agenda
+
+Ceci est un additif (plugin) poour c:geo, une application de geocaching libre et gratuite. Il ne fonctionnera que si l'application c:geo est installée et permet d'ajouter des "caches événements" à votre calendrier personnel.
+
+Utilisation : Si vous ouvrez une "cache événement" dans c:geo, ouvrez le menu et sélectionnez "Ajouter à l'agenda". Un nouveau rendez-vous à la date et à l'heure de la "cache événement" sera créé dans votre calendrier.
+
+Attention : cet additif ne fonctionne pas sur certains appareils Samsung sous Android 4.0+ en raison d'un problème lié à l'agenda spécifique à Samsung.
+
+Nous ne pouvons pas répondre aux commentaires laissés sur le Play Store. Si vous avez des problèmes pour installer ou utiliser c:geo, merci de consulter notre FAQ à l'adresse http://faq.cgeo.org. Si ces problèmes persistent, vous pouvez contacter notre support par courrier électronique.
+
+Si vous voulez des informations sur les permissions nécessaires pour le bon fonctionnement de cet additif, vous pouvez consulter http://www.cgeo.org/
 
 ---
 Published swedish and italian on 08.01.2013
