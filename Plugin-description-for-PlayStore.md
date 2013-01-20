@@ -141,6 +141,29 @@ Ha továbbra is fennáll a problémád küldj egy emailt a supportnak.
 Ha kíváncsi vagy miért van a c:geo pluginnak szüksége az igényelt engedélyekre itt találsz magyarázatot: http://www.cgeo.org 
 
 
+### Japanese:
+
+Translated name for the app: c:geo - カレンダープラグイン
+
+これはオープンソースのジオキャッシング用アプリc:geoのためのプラグインです。
+使用するにはc:geoのインストールが必要です。c:geoからイベントキャッシュをGoogleカレンダーに登録できるようになります。
+
+使い方:
+c:geoでイベントキャッシュ情報を表示している時にメニューキーを押して「カレンダーに登録」を選んでください。
+Googleカレンダーにイベント日時の予定が追加されます。
+
+注:
+Android4.0以降のサムスン端末ではカレンダーに問題があるので、登録できない場合があります。
+訳者注:
+まだ未熟な判定ロジックのため間違ったイベント時間で登録されるかもしれません(日付は正確です)。
+
+Playストアではコメントに返事ができません!
+c:geo用プラグインのインストール時や使っていて問題があったら最初にFAQ: http://faq.cgeo.org (英語)をご覧ください。
+それでも問題が解決しなければサポートにメールで連絡ください(英語、ドイツ語、フランス語かスロベニア語でお願いします)。
+
+c:geo用プラグインが要求するアクセス許可については http://www.cgeo.org でご確認ください。
+
+
 ---
 Published swedish and italian on 08.01.2013
 Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
