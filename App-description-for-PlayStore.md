@@ -346,3 +346,4 @@ Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
 Translated polish on 12.01.2013
 Published polish on 13.01.2013
+Published magyar (hungarian) and Japanese on 20.01.2013
