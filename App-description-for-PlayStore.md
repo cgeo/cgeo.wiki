@@ -341,6 +341,40 @@ c:geoのインストール時や使っていて問題があったら最初にFAQ
 
 c:geoが要求するアクセス許可については http://www.cgeo.org でご確認ください。
 
+
+## Portuguese:
+
+c:geo ~ Vamos encontrar umas geocaches!
+
+c:geo é um cliente fonte-aberta, completo, sempre pronto-a-ir para geocaching.com (não oficial) e oferece suporte básico para outras plataformas de geocaching (como Opencaching). Não requer um navegador web ou exportações - basta transferir e começar a usar.
+
+Principais funcionalidades:
+- Ver caches num mapa ao vivo 
+- Usar Google Maps ou OpenStreet Maps
+- Pesquisar caches por vários critérios
+- Registar caches encontradas online ou offline
+- Guardar informações das caches no seu dispositivo
+- Criar ou gerir waypoints
+- Navegar usando bússola, mapa, ou outras aplicações
+- Importar/Exportar ficheiros GPX
+- Suporte completo para trackables
+- Funções para caching offline, incluindo mapas
+
+
+c:geo é um cliente de geocaching simples de usar mas poderoso com muitas funcionalidades adicionais. Tudo o que precisas para começar é uma conta em geocaching.com. Encontra caches usando o mapa ao vivo ou usando uma das muitas funções de pesquisa.
+
+Navega até uma cache ou um waypoint de uma cache com bússola incluída, com o mapa ou passa as coordenadas a várias aplicações externas (e.g. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic e muitos mais).
+
+Guarda informações de caches no teu dispositivo directamente de geocaching.com bem como via importação de ficheiros GPX para as ter disponíveis sempre que quiseres. Podes gerir as caches guardadas em diferentes listas e podes ordenar e filtrá-las de acordo com as tuas necessidades. Caches guardadas juntamente com os ficheiros de mapas offline ou mapas estáticos podem ser usados para encontrar caches sem uma ligação à Internet (por ex. quando em roaming). Os logs podem ser registados online ou guardados offline e submetidos posteriormente ou exportados via notas de campo.
+
+Procura e descobre trackables, gere o teu inventário de trackables e deixa um trackable enquanto registas uma cache.
+
+
+Comentários na Play Store não podem ser respondidos! Se tiveres algum problema a instalar ou usar o c:geo, por favor consulta o nosso FAQ: http://faq.cgeo.org Se o problema persistir, contacta-nos via email.
+
+
+Se quiseres saber porque é que o c:geo necessita as permissões pedidas, consulta http://www.cgeo.org para uma explicação.
+
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
