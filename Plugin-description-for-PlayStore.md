@@ -177,6 +177,28 @@ Nous ne pouvons pas répondre aux commentaires laissés sur le Play Store. Si vo
 
 Si vous voulez des informations sur les permissions nécessaires pour le bon fonctionnement de cet additif, vous pouvez consulter http://www.cgeo.org/
 
+
+### Portuguese:
+
+Translated name for the app: c:geo - plugin calendário
+
+Este é um plugin de calendário para o c:geo, uma aplicação código aberto de geocaching.
+Só funcionará com a aplicação c:geo instalada e permite adicionar caches evento ao teu calendário pessoal.
+
+Utilização:
+Quando abres uma cache evento no c:geo, pressiona Menu e Adicionar ao Calendário.
+Um novo evento para a data e hora da cache evento será criado no teu calendário.
+
+Nota:
+Este plugin não funciona em alguns dispositivos Samsung com Android 4.0+ devido a um problema específico da Samsung com o calendário. 
+
+Comentários na Play Store não podem ser respondidos!
+Se tiveres algum problema a instalar ou usar o c:geo, por favor consulta o nosso FAQ: 
+http://faq.cgeo.org 
+Se o problema persistir, contacta-nos via email.
+
+Se quiseres saber porque é que este plugin do c:geo necessita as permissões pedidas, consulta http://www.cgeo.org para uma explicação.
+
 ---
 Published swedish and italian on 08.01.2013
 Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
