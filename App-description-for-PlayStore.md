@@ -346,7 +346,7 @@ c:geoが要求するアクセス許可については http://www.cgeo.org でご
 
 c:geo ~ Vamos encontrar umas geocaches!
 
-c:geo é um cliente fonte-aberta, completo, sempre pronto-a-ir para geocaching.com (não oficial) e oferece suporte básico para outras plataformas de geocaching (como Opencaching). Não requer um navegador web ou exportações - basta transferir e começar a usar.
+c:geo é um cliente código aberto, completo, sempre pronto-a-ir para geocaching.com (não oficial) e oferece suporte básico para outras plataformas de geocaching (como Opencaching). Não requer um navegador web ou exportações - basta transferir e começar a usar.
 
 Principais funcionalidades:
 - Ver caches num mapa ao vivo 
