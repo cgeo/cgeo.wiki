@@ -206,3 +206,4 @@ Translated polish on 12.01.2013
 Published polish on 13.01.2013
 Published magyar (hungarian) and japanese on 20.01.2013
 Published french on 21.01.2013
+Published portuguese on 05.02.2013
