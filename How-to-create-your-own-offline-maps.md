@@ -62,8 +62,8 @@ This is the best visual way to determine the bounding box.
 * Hit "Export"
 * Click on the link under the four values for lat- and longitude, it says "choose manually" or the like.
 * Draw a rectangle for _your_ bounding box
-* Note the values in this order: fourth, second, first, third
 * Download the map in XML format
+* leave this page open, as you need the displayed values later 
 
 ### Via Google Maps
 
