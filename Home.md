@@ -1,26 +1,17 @@
 Welcome to the c-geo-opensource wiki!
 
-Some information about a few of the contributors to c:geo can be found on the [[People]] page.
+If you are a c:geo user, maybe you want to meet some of the [[people]] from the development team? Most other information in the wiki is targeted at developers.
 
-Please have a look at the [[Request-For-Comments]] page and leave your comments there.
+## Development
 
-Please have a look at my proposal for common [[Coding Conventions]].
+Do you want to [[join the team]] of developers/tester of cgeo? We have a set of [[coding conventions]] to reduce confusion and reformatting when submitting pull requests. Please adhere to these conventions.
 
-For git and github beginners, you can find a how-to to the most important tasks here: [[Git Beginners]]
+If you are not used to git, don't fear, we have some guidelines for [[git beginners]]. When writing code for the project, you should know which branch to target, therefore please check [[how to get a bug fix into the release]].
 
-If you would like to join c:geo's development or test team read: [[Join the team]]
+Some major ideas that will take some time to implement and therefore fall out of the catogory 'issue' are recoderded here as [[Future Ideas]]. Please have a look at the [[Request-For-Comments]] page and leave your comments there.
 
-Here is a small guide on [[how to get a bug fix into the release]]
+## Translations used in PlayStore
 
-Some major ideas that will take some time to implement and therefore fall out of the catogory 'issue' are recoderded here as [[Future Ideas]].
-
----
-Common work wiki pages:
-
-[[App-description-for-PlayStore]]
-This is the text we use on PlayStore to describe c:geo.
-It should be translated into as many languages as possible. Contributions are welcome.
-
-[[Plugin-description-for-PlayStore]]
-This is the text we use on PlayStore to describe the c:geo plugins.
-It should be translated into as many languages as possible. Contributions are welcome.
+We use the wiki for coordination of the PlayStore translations. Contributions to those are always welcome. There are two pages:
+* [[App-description-for-PlayStore]]: This is the text we use on PlayStore to describe c:geo.
+* [[Plugin-description-for-PlayStore]]: This is the text we use on PlayStore to describe the c:geo plugins.
