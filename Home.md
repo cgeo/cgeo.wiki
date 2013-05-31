@@ -15,3 +15,7 @@ Some major ideas that will take some time to implement and therefore fall out of
 We use the wiki for coordination of the PlayStore translations. Contributions to those are always welcome. There are two pages:
 * [[App-description-for-PlayStore]]: This is the text we use on PlayStore to describe c:geo.
 * [[Plugin-description-for-PlayStore]]: This is the text we use on PlayStore to describe the c:geo plugins.
+
+## Notifications to the users
+
+We have a [[notification system]] in place to inform the users of new releases and of problems in the current release.
