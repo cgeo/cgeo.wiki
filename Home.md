@@ -10,6 +10,10 @@ If you are not used to git, don't fear, we have some guidelines for [[git beginn
 
 Some major ideas that will take some time to implement and therefore fall out of the catogory 'issue' are recoderded here as [[Future Ideas]]. Please have a look at the [[Request-For-Comments]] page and leave your comments there.
 
+## Release time
+
+From time to time, we [[release a new version|Prepare a release]] on the PlayStore.
+
 ## Translations used in PlayStore
 
 We use the wiki for coordination of the PlayStore translations. Contributions to those are always welcome. There are two pages:
