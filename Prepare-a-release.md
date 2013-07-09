@@ -5,11 +5,13 @@ In fact, all releases are cut from the `release` branch. When we want to do a fe
 ## Doing a release
 
 Before doing a release, we have to ensure that:
+
 * the developers are ok with it, as they may be aware of some lingering issues that don't show during the tests but may become problematic on the field;
 * the Q&A team is ok with it, as they may have started to document oddities or critical bugs that developers are not yet aware of;
 * the tests are all green.
 
 Once those conditions are met, the various steps need to be done:
+
 1. The release notes must be updated by the Q&A team, from the output of `git shortlog --no-merges previoustag..release` where `previoustag` is the tag of the latest released version.
 2. The version information must be updated in `AndroidManifest.xml`.
 3. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
