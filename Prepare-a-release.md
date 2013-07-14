@@ -6,6 +6,7 @@ Changes which are done on the `release` branch (classic bugfixes) which is alway
 Changes which are done on the `master` branch only (e.g. new features) need to be documented in the `changelog_master.xml` on the `master` branch only.
 
 Remark:
+
 Within the app we always display both files (`changelog_release.xml` and `changelog_master.xml`) as a complete changelog.
 As the `changelog_release.xml` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
 1. A build from `release` branch will only contain changes done `release` branch.
