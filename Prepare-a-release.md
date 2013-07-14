@@ -1,5 +1,18 @@
 There exist two kinds of releases: bugfix releases, with no new features, and plain releases, with new features, refactorings, etc.
 
+## Maintaining the changelog between releases
+Changes which are done on the `release` branch (classic bugfixes) which is always merged into the `master` branch need to be documented in the `changelog_release.xml` on the `release` branch only.
+
+Changes which are done on the `master` branch only (e.g. new features) need to be documented in the `changelog_master.xml` on the `master` branch only.
+
+Remark:
+Within the app we always display both files (`changelog_release.xml` and `changelog_master.xml`) as a complete changelog.
+As the `changelog_release.xml` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
+1. A build from `release` branch will only contain changes done `release` branch.
+2. A build from `master` branch (e.g. our nightly builds) will contain changes done on `release` branch as well as changes on `master` branch.
+
+The only exception from this way of documenting the changes is needed when a new feature release is prepared. This is described in the next chapter.
+
 ## Preparing for a feature release
 
 In fact, all releases are cut from the `release` branch. When we want to do a feature-full release, we first fast-forward the `release` branch to the head of the `master` branch. Note that since `release` is always merged back into `master`, we have a guarantee that merging `master` into `release` will result into a fast-forward operation.
