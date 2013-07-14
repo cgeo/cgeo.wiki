@@ -27,12 +27,14 @@ Let's assume that we want to make a feature release. Before we start, we have:
 `changelog_release.xml` contains in both branches:
 
 ```
-Release 2013.07.01:
+Next bugfix release:
   . Bugfix 1
   . Bugfix 2
 
 Release 2013.06.05:
-  …
+  . Bugfix 3
+  . Bugfix 4
+
 ```
 
 and `changelog_master.xml` (which is empty on the `release` branch) contains, in `master`:
@@ -41,31 +43,31 @@ and `changelog_master.xml` (which is empty on the `release` branch) contains, in
 Next feature release:
   . Feature a
   . Feature b
-  . Bugfix 3
+  . Bugfix 5
 ```
 
-Then, after merging `master` into `release`, one would edit both files on the `release` branch so that they contain:
+Then, after merging `master` into `release`, one would edit both files (manually) on the `release` branch so that they contain:
 
 `changelog_release.xml`
 
 
 ```
-Release 2013.07.15:
+Next feature release:
   . Feature a
   . Feature b
-  . Bugfix 3
-
-Release 2013.07.01:
   . Bugfix 1
   . Bugfix 2
-
-Release 2013.06.05:
-  …
+  . Bugfix 5
 ```
 
 and `changelog_master.xml` will contain nothing. This is expected, as this file must always be empty in the `release` branch.
 
 Then later, those files will be copied back into `master` during the next merge from `release` to `master`. This corresponds to the reality: no change is present in `master` at this time, as we just did a feature release.
+
+
+Remark:
+As might be seen in the example  above the agreement is, that on a feature release the history of bugfix releases already published before is removed and just the unreleased bugfixes are kept in the list of changes. Unreleased changes are usually titled `Next xxx release`.
+So at the end this means, that the manual merging in this case is that every change listed under `Next feature release` in `changelog_master.xml` needs to be added to the changes already listed under `Next bugfix release` in `changelos_release.xml`.
 
 ## Doing a release
 
@@ -81,3 +83,4 @@ Once those conditions are met, the various steps need to be done:
 2. The version information must be updated in `AndroidManifest.xml`.
 3. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
 4. Tag the code used for the release version with a name like `market_20130605`. This corresponds to release whose version name is `2013.06.05` and version code is `20130605`.
+5. Change the line `Next xxx release` in `changelog_release.xml` (after merging has done as described abve) to the date of the release (e.g. 05.06.2013)
