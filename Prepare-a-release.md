@@ -85,4 +85,4 @@ Once those conditions are met, the various steps need to be done:
 2. The version information must be updated in `AndroidManifest.xml`.
 3. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
 4. Tag the code used for the release version with a name like `market_20130605`. This corresponds to release whose version name is `2013.06.05` and version code is `20130605`.
-5. Change the line `Next xxx release` in `changelog_release.xml` (after merging has done as described abve) to the date of the release (e.g. 05.06.2013)
+5. Change the line `Next xxx release` in `changelog_release.xml` (after merging has done as described abve) to the date of the release (e.g. 2013.06.05)
