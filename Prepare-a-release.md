@@ -9,7 +9,9 @@ Remark:
 
 Within the app we always display both files (`changelog_release.xml` and `changelog_master.xml`) as a complete changelog.
 As the `changelog_release.xml` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
+
 1. A build from `release` branch will only contain changes done `release` branch.
+
 2. A build from `master` branch (e.g. our nightly builds) will contain changes done on `release` branch as well as changes on `master` branch.
 
 The only exception from this way of documenting the changes is needed when a new feature release is prepared. This is described in the next chapter.
