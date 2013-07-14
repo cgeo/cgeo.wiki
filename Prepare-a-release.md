@@ -6,6 +6,53 @@ In fact, all releases are cut from the `release` branch. When we want to do a fe
 
 Additionally, after merging `master` into `release`, the content of `changelog_master.xml` must be merged into `changelog_release.xml` then reset (all this in the `release` branch).
 
+### Practical example
+
+Let's assume that we want to make a feature release. Before we start, we have:
+
+`changelog_release.xml` contains in both branches:
+
+```
+Release 2013.07.01:
+  . Bugfix 1
+  . Bugfix 2
+
+Release 2013.06.05:
+  …
+```
+
+and `changelog_master.xml` (which is empty on the `release` branch) contains, in `master`:
+
+```
+Next feature release:
+  . Feature a
+  . Feature b
+  . Bugfix 3
+```
+
+Then, after merging `master` into `release`, one would edit both files on the `release` branch so that they contain:
+
+`changelog_release.xml`
+
+
+```
+Release 2013.07.15:
+  . Feature a
+  . Feature b
+  . Bugfix 3
+
+Release 2013.07.01:
+  . Bugfix 1
+  . Bugfix 2
+
+Release 2013.06.05:
+  …
+```
+
+and `changelog_master.xml` will contain nothing. This is expected, as this file must always be empty in the `release` branch.
+
+Then later, those files will be copied back into `master` during the next merge from `release` to `master`. This corresponds to the reality: no change is present in `master` at this time, as we just did a feature release.
+
 ## Doing a release
 
 Before doing a release, we have to ensure that:
