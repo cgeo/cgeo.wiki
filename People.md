@@ -4,7 +4,7 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **BFKC**: *Real name:* Florian (the "F." of "B.F.K.C."), *Occupation:* software developer, *Hobbies:* Geocaching and Gliding, *GC nickname:* [BFKC](http://coord.info/PR1KC57), *Family:* married with children (the rest of "B.F.K.C."), *Home:* near Lübeck, northern Germany (N53° 50' 29.87", E10° 29' 59.93")
 
-- **SammysHP**: *Real name:* Sven, *Occupation:* student of informatics :D, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/, *Android Device:* HTC Desire with LeeDrOiD (Gingerbread)
+- **SammysHP**: *Real name:* Sven, *Occupation:* student of computer science, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/, *Android Device:* HTC Desire with CyanogenMod 7.1
 
 - **Mucek4**: *Real name:* Tomaž, *Occupation:* software tester, *Hobbies:* Geocaching (obvious), programming, electronics, construction, RC planes, cars, hellicopters, *GC nickname:* mucek4, *Home:* Tržič, Slovenia
 
