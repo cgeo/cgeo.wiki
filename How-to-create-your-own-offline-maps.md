@@ -21,7 +21,7 @@ Tested with Windows XP SP3, Java 7, Osmosis 0.40.1, mapsforge map writer 0.3.0
 
 Tested with Ubuntu 12, OpenJDK 1.6, perl v5.14.2, Osmosis 0.40.1, mapsforge map writer 0.3.0
 
-* Download [the latest version of Osmosis](http://bretth.dev.openstreetmap.org/osmosis-build/osmosis-latest.zip)
+* Download [Osmosis 0.40.1](http://bretth.dev.openstreetmap.org/osmosis-build/osmosis-0.40.1.tgz) (it does not work with the latest version on Osmosis on Ubuntu 13.04)
 * Unpack it anywhere you like. In the newly created folder there is a folder named _bin_ where you will find the Osmosis executable
 * Create this folder: _~/.openstreetmap/osmosis/plugins/_
 * Download the [mapsforge-map-writer jar](http://code.google.com/p/mapsforge/downloads/list) and put it in the plugins folder you just created
