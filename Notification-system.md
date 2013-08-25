@@ -1,3 +1,11 @@
+We use a selfmade notification system to distribute important messages to our app users.
+
+### Create notifications automatically
+
+Every c:geo developer can create, update or delete notifications using the [notification jobs](http://ci.cgeo.org/view/Notifications/) on Jenkins.
+
+### Create notifications manually
+
 To update the [status page](http://status.cgeo.org/) with the new release information, the following step is included in the nightly build process, at the end, when the executable is ready to be downloaded:
 
 ```bash
