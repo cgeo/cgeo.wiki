@@ -26,7 +26,7 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **Portree Kid**: *Real name:* Keith Paterson, *Occupation:* Software engineer *Android Device:* Xperia Mini Pro *Hobbies:* Geocaching, Programming *Home:* Leipzig, Germany
 
-- **marco-dev**: *Former know as marco-jacob, Real name:* Marco, *Occupation:* software developer / software architect / project manager *Android Devices:* Samsung Galaxy S2 *Hobbies:* Swimming, running, geocaching, coding *Home:* Hannover, Germany
+- **marco-dev**: *Former know as marco-jacob, Real name:* Marco, *Occupation:* software developer / software architect / project manager *Android Devices:* Samsung Galaxy S3 *Hobbies:* Swimming, running, geocaching, coding *Home:* Hannover, Germany
 
 - **Lineflyer**: *Real name:* Lars, *Occupation:* Communication Engineer / Team Manager for Mobile Communication Testing *Android Devices:* Samsung Galaxy S3 LTE, Asus TF700T, and some more *Hobbies:* Geocaching, Swimming, Hiking  *Home:* Duesseldorf, Germany
 
