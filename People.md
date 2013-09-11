@@ -24,7 +24,7 @@ This (incomplete) list introduces some of the people who are developing c:geo. N
 
 - **rsudev**: *Occupation:* software developer, *Android devices:* Samsung I5700 SpicaGen BETA2 2.2.2, *Hobbies:* Software development, Geocaching, Archery, Living History *Home:* Near Darmstadt, Germany
 
-- **@SammysHP**: *Real name:* Sven, *Occupation:* student of computer science, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/, *Android Device:* Google Nexus 4 with CyanogenMod 10.1 & HTC Desire with CyanogenMod 7.1
+- **SammysHP**: *Real name:* Sven, *Occupation:* student of computer science, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/, *Android Device:* Google Nexus 4 with CyanogenMod 10.1 & HTC Desire with CyanogenMod 7.1
 
 - **samueltardieu**: *Real name:* Samuel, *Occupation:* programming languages and embedded systems teacher *Android Devices:* Samsung Galaxy S I9000 / CyanogenMod *Hobbies:* Coding, Geocaching, Friends, Family, *Home:* Paris, France *Cyberhome:* http://www.rfc1149.net/
 
