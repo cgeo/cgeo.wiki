@@ -1,6 +1,4 @@
-I'm curious where you people are from and what you are doing in your free time - besides geocaching.
-Might be that there is an interest in a c:geo developer and/or user meeting?
-If you like the idea, please add an entry to the list. If you don't like it at all: feel free to delete the page. ;-)
+This (incomplete) list introduces some of the people who are developing c:geo. Not all of them are still involved and many are missing.
 
 - **BFKC**: *Real name:* Florian (the "F." of "B.F.K.C."), *Occupation:* software developer, *Hobbies:* Geocaching and Gliding, *GC nickname:* [BFKC](http://coord.info/PR1KC57), *Family:* married with children (the rest of "B.F.K.C."), *Home:* near Lübeck, northern Germany (N53° 50' 29.87", E10° 29' 59.93")
 
@@ -26,7 +24,7 @@ If you like the idea, please add an entry to the list. If you don't like it at a
 
 - **rsudev**: *Occupation:* software developer, *Android devices:* Samsung I5700 SpicaGen BETA2 2.2.2, *Hobbies:* Software development, Geocaching, Archery, Living History *Home:* Near Darmstadt, Germany
 
-- **SammysHP**: *Real name:* Sven, *Occupation:* student of computer science, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/, *Android Device:* Google Nexus 4 with CyanogenMod 10.1 & HTC Desire with CyanogenMod 7.1
+- **@SammysHP**: *Real name:* Sven, *Occupation:* student of computer science, *Hobbies:* Geocaching (obvious), programming, dogs and wolves, music, photography, *GC nickname:* SammysHP ;), *Home:* Celle, northern Germany (N52° 37' 5.74", E10° 5' 25.08"), http://www.sammyshp.de/, *Android Device:* Google Nexus 4 with CyanogenMod 10.1 & HTC Desire with CyanogenMod 7.1
 
 - **samueltardieu**: *Real name:* Samuel, *Occupation:* programming languages and embedded systems teacher *Android Devices:* Samsung Galaxy S I9000 / CyanogenMod *Hobbies:* Coding, Geocaching, Friends, Family, *Home:* Paris, France *Cyberhome:* http://www.rfc1149.net/
 
