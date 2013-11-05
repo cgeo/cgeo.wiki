@@ -375,6 +375,40 @@ Comentários na Play Store não podem ser respondidos! Se tiveres algum problema
 
 Se quiseres saber porque é que o c:geo necessita as permissões pedidas, consulta http://www.cgeo.org para uma explicação.
 
+
+## Czech:
+
+c:geo ~ Pojď najít pár keší!
+
+c:geo je neoficiální opensource klient pro Geocaching.com, plně vybavený a vždy připravený na další výpravu. Nabízí také základní podporu pro další geocachingové služby (jako Opencaching). Nevyžaduje webový prohlížeč nebo náročné exportování - stačí prostě stáhnout a hned můžeš začít.
+
+HLAVNÍ FUNKCE:
+- Zobrazení keší na Aktivní mapě
+- Používání Google a OpenStreet map (včetně podpory pro offline mapy)
+- Vyhledávání keší podle různých kritérií
+- Online i offline logování nálezů
+- Uložení kompletních informací pro offline použití
+- Vytváření a správa Bodů tras
+- Navigace pomocí kompasu, mapy nebo pomocí jiných aplikací
+- Import/Export GPX souborů
+- Plná podpora pro Sledovatelné předměty
+- Offline kešování, včetně offline map, Logbooku, Listingu...
+- Plně v češtině a bez reklam
+- Možnost stahování keší přímo z PC skrze doplněk pro webový prohlížeč (http://send2.cgeo.org/)
+
+c:geo je lehce použitelný a vysoce účinný geocachingový klient s mnoha pokročilými funkcemi. Vše co potřebuješ je účet na Geocaching.com. Keše si pak můžeš najít přes Aktivní mapu nebo pomocí mnoha vyhledávacích funkcí.
+
+Najdi keš nebo bod trasy pomocí vestavěného kompasu, mapy a nebo si jednoduše přenes souřadnice do některé z mnoha externích aplikací (např. Radar, Google Navigace, StreetView, Locus, Navigon, Sygic a další...).
+
+Ukládej informace na svém zařízení pro offline použití přímo z Geocaching.com, stejně snadno jako skrze import souborů GPX, tak, aby byly vždy při ruce. Uložené keše si můžeš uspořádat v několika seznamech a můžeš je řadit a filtrovat podle svých potřeb. Uložené keše, společně s offline mapovými podklady nebo statickými mapovými snímky, mohou být použity pro hledání keší bez připojení k Internetu (např. v zahraničí). Logy mohou být publikovány online a nebo ukládány offline pro pozdější odeslání. Mohou být také exportovány přes Poznámky z terénu.
+
+Vyhledej a objev sledovatelné předměty, spravuj svůj inventář a zaloguj je hned při psaní logu ke keši.
+
+
+
+Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org . Pokud máš i tak problémy, napiš nám email.
+
+Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org , kde je vše vysvětleno.
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
