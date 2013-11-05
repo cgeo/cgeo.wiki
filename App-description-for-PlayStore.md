@@ -409,6 +409,8 @@ Vyhledej a objev sledovatelné předměty, spravuj svůj inventář a zaloguj je
 Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org . Pokud máš i tak problémy, napiš nám email.
 
 Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org , kde je vše vysvětleno.
+
+
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
