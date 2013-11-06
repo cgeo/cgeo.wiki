@@ -199,6 +199,22 @@ Se o problema persistir, contacta-nos via email.
 
 Se quiseres saber porque é que este plugin do c:geo necessita as permissões pedidas, consulta http://www.cgeo.org para uma explicação.
 
+
+### Czech:
+
+Translated name for the app: c:geo - Kalendář (doplněk)
+
+Toto je kalendářový modul pro open source geocachingovou aplikaci c:geo; bude tedy fungovat pouze, pokud máš nainstalované c:geo. Tento doplněk ti umožní přidávání eventových keší do tvého osobního kalendáře.
+
+Použití: Když si otevřeš eventovou keš v c:geu, stiskni Menu a vyber Přidat do kalendáře. Ve tvém kalendáři bude vytvořen nový záznam s datem a časem události.
+
+Poznámka: Tento doplněk nefunguje na některých zařízeních Samsung s Androidem 4.0+, kvůli specifickému problému Samsungáckého kalendáře.
+
+
+Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org . Pokud máš i tak problémy, napiš nám email.
+
+Pokud Tě zajímá, proč tento doplněk pro c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org, kde je vše vysvětleno.
+
 ---
 Published swedish and italian on 08.01.2013
 Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
@@ -207,3 +223,4 @@ Published polish on 13.01.2013
 Published magyar (hungarian) and japanese on 20.01.2013
 Published french on 21.01.2013
 Published portuguese on 05.02.2013
+Translated czech on 06.11.2013
