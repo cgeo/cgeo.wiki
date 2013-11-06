@@ -393,7 +393,8 @@ HLAVNÍ FUNKCE:
 - Import/Export GPX souborů
 - Plná podpora pro Sledovatelné předměty
 - Offline kešování, včetně offline map, Logbooku, Listingu...
-- Plně v češtině a bez reklam
+- Plně v češtině
+- Bez reklam
 - Možnost stahování keší přímo z PC skrze doplněk pro webový prohlížeč (http://send2.cgeo.org/)
 
 c:geo je lehce použitelný a vysoce účinný geocachingový klient s mnoha pokročilými funkcemi. Vše co potřebuješ je účet na Geocaching.com. Keše si pak můžeš najít přes Aktivní mapu nebo pomocí mnoha vyhledávacích funkcí.
@@ -406,9 +407,9 @@ Vyhledej a objev sledovatelné předměty, spravuj svůj inventář a zaloguj je
 
 
 
-Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org . Pokud máš i tak problémy, napiš nám email.
+Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org. Pokud máš i tak problémy, napiš nám email.
 
-Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org , kde je vše vysvětleno.
+Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org, kde je vše vysvětleno.
 
 
 ---
@@ -418,3 +419,4 @@ Translated polish on 12.01.2013
 Published polish on 13.01.2013
 Published magyar (hungarian) and Japanese on 20.01.2013
 Published portuguese on 05.02.2013
+Translated czech on 05.11.2013
