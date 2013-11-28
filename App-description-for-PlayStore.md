@@ -420,3 +420,4 @@ Published polish on 13.01.2013
 Published magyar (hungarian) and Japanese on 20.01.2013
 Published portuguese on 05.02.2013
 Translated czech on 05.11.2013
+Czech published on 28.11.2013
