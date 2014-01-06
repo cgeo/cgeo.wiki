@@ -90,3 +90,4 @@ Once those conditions are met, the various steps need to be done:
 7. Upload the apk to the Google Play store and update the changes section, limited to 500 characters.
 8. Enable the apk on the Google Play store.
 9. When the new version seems to be available from the Google Play store, enable it on [the status page](http://status.cgeo.org/).
+10. Move the new apk to the web site so that it lands at the [official location](http://www.cgeo.org/cgeo.apk).
