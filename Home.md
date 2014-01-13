@@ -1,4 +1,4 @@
-Welcome to the c-geo-opensource wiki!
+Welcome to the cgeo wiki!
 
 If you are a c:geo user, maybe you want to meet some of the [[people]] from the development team? Most other information in the wiki is targeted at developers.
 
