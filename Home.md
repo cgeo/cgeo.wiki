@@ -8,7 +8,7 @@ Do you want to [[join the team]] of developers/tester of cgeo? We have a set of 
 
 If you are not used to git, don't fear, we have some guidelines for [[git beginners]]. When writing code for the project, you should know which branch to target, therefore please check [[how to get a bug fix into the release]].
 
-Some major ideas that will take some time to implement and therefore fall out of the catogory 'issue' are recorded here as [[Thinks To Do and Future Ideas]]. Please have a look at the [[Request-For-Comments]] page and leave your comments there.
+Some major ideas that will take some time to implement and therefore fall out of the catogory 'issue' are recorded here as [[Things To Do and Future Ideas]]. Please have a look at the [[Request-For-Comments]] page and leave your comments there.
 
 ## Release time
 
