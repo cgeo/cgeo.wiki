@@ -11,6 +11,7 @@
 * Optimize db table structures.
 * Making theme smaller and support holo theme (can be done when integrating action bar).
 * Remove all the explicit threads handling in the detailed cache activity.
+* As our app is seemingly also installed/used by people with practically zero knowledge about geocaching, some introductory screens about geocaching and c:geo for new installations would probably be a good.
 
 # Future ideas
 
