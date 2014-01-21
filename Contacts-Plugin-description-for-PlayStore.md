@@ -12,7 +12,7 @@ It will only work with the c:geo app installed and allows direct access to your 
 
 Usage:
 When you click on a username in c:geo (e.g. in the cache logbook) the menu will contain an item to open the corresponding contact card in your phone contacts.
-This will allow you to direclty call or message the user.
+This will allow you to directly call or message the user.
 
 Remark:
 The username of the person needs to be stored in the name- or alias-field of your contacts in order for the plugin to match the geocaching username to the contact.
@@ -68,15 +68,17 @@ Se desideri sapere come mai questo plugin richiede dei permessi di accesso, cons
 
 ### Swedish:
 
-Translated name for the app: _TO BE COMPLETED_
+Translated name for the app: c:geo - Kontakttillägg
 
-_TO BE COMPLETED_
+Kontakttillägg för c:geo, en geocaching app baserad på öppen källkod.
+Tillägget fungerar bara om du har c:geo appen installerad och gör det möjligt att komma direkt till en matchande kontakt i din telefonbok när du klickar på ett användarnamn i c:geo.
 
-Användning: 
-_TO BE COMPLETED_
+Användning:
+När du klickar på ett användarnamn i c:geo (t.ex. i loggboken för en cache) så kommer menyn att innehålla möjligheten att öppna matchande kontakt i din telefonbok.
+Det gör att du enkelt kan ringa eller skicka meddelanden till användaren.
 
-Begränsning: 
-_TO BE COMPLETED_
+Begränsning:
+Användarnamnet på personen måste vara lagrat i namn- eller aliasfältet i kontakten för att tillägget ska kunna hitta matchande kontakt.
 
 Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: http://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
 
