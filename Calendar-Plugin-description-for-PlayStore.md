@@ -1,9 +1,7 @@
 # Calendar Plugin description for PlayStore
 
-This page contains the description text we use in PlayStore to describe c:geo plugins.
+This page contains the description text we use in PlayStore to describe the c:geo calendar plugin.
 Just edit this page and add new languages at the end.
-
-## Calendar plugin:
 
 ### English:
 
