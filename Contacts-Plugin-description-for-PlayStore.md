@@ -44,3 +44,167 @@ Wenn du Probleme bei der Installation oder Nutzung von c:geo hast, lies zuerst u
 Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
 
 Wenn du wissen möchtest, warum dieses c:geo Plugin die angeforderten Berechtigungen benötigt, findest du auf http://www.cgeo.org eine Erklärung.
+
+
+### Italian:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+Utilizzo:
+_TO BE COMPLETED_
+
+Note:
+_TO BE COMPLETED_
+
+I commenti nel PlayStore non potranno ricevere risposta! 
+Se rilevi problemi nell'installazione o nell'uso di c:geo per cortesia prima di tutto dai un'occhiata alle nostre FAQ: 
+http://faq.cgeo.org 
+Se continuerai ad avere problemi, conttata il supporto tramite email.
+
+Se desideri sapere come mai questo plugin richiede dei permessi di accesso, consulta la pagina http://www.cgeo.org per i dettagli.
+
+
+### Swedish:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+Användning: 
+_TO BE COMPLETED_
+
+Begränsning: 
+_TO BE COMPLETED_
+
+Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: http://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
+
+Läs på http://www.cgeo.org om du undrar varför detta c:geo tillägg behöver de rättigheter som efterfrågas.
+
+### Dutch:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+Gebruik: 
+_TO BE COMPLETED_
+
+Opmerking: 
+_TO BE COMPLETED_
+
+Opmerkingen in de PlayStore kunnen niet worden beantwoord! Bij problemen bij installeren of gebruik van c:geo kijk dan eerst in de veelgestelde vragen: http://faq.cgeo.org . Als er dan nog steeds problemen zijn neem dan contact op via e-mail.
+
+Als je wil weten waarom deze c:geo plug-in de gevraagde rechten nodig heeft, kijk dan op http://www.cgeo.org voor een uitleg. 
+
+
+### Polish:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+Użycie:
+_TO BE COMPLETED_
+
+Uwagi:
+_TO BE COMPLETED_
+
+Nie można odpowiadać na komentarze w PlayStore! 
+Jeśli masz problemy z instalacją lub używaniem c:geo najpierw spójrz na nasz FAQ: 
+http://faq.cgeo.org 
+Jeśli wciąż masz problemy, skontaktuj się z zespołem wsparcia przez email.
+
+Jeśli chcesz dowiedzieć się dlaczego c:geo prosi o pozwolenia, wyjaśnienia znajdziesz na http://www.cgeo.org.
+
+
+### Hungarian:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+Használat:
+_TO BE COMPLETED_
+
+Megjegyzés:
+_TO BE COMPLETED_
+
+A Google Playen lévő kommentekre sajnos nincs módunk válaszolni! 
+Ha problémáid vannak a c:geo telepítésével vagy használatával, kérünk először olvast el a GYIK-et: http://faq.cgeo.org 
+Ha továbbra is fennáll a problémád küldj egy emailt a supportnak.
+
+Ha kíváncsi vagy miért van a c:geo pluginnak szüksége az igényelt engedélyekre itt találsz magyarázatot: http://www.cgeo.org 
+
+
+### Japanese:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+使い方:
+_TO BE COMPLETED_
+
+注:
+_TO BE COMPLETED_
+
+Playストアではコメントに返事ができません!
+c:geo用プラグインのインストール時や使っていて問題があったら最初にFAQ: http://faq.cgeo.org (英語)をご覧ください。
+それでも問題が解決しなければサポートにメールで連絡ください(英語、ドイツ語、フランス語かスロベニア語でお願いします)。
+
+c:geo用プラグインが要求するアクセス許可については http://www.cgeo.org でご確認ください。
+
+### French:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+Utilisation : 
+_TO BE COMPLETED_
+
+Attention : 
+_TO BE COMPLETED_
+
+Nous ne pouvons pas répondre aux commentaires laissés sur le Play Store. Si vous avez des problèmes pour installer ou utiliser c:geo, merci de consulter notre FAQ à l'adresse http://faq.cgeo.org. Si ces problèmes persistent, vous pouvez contacter notre support par courrier électronique.
+
+Si vous voulez des informations sur les permissions nécessaires pour le bon fonctionnement de cet additif, vous pouvez consulter http://www.cgeo.org/
+
+
+### Portuguese:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+Utilização:
+_TO BE COMPLETED_
+
+Nota:
+_TO BE COMPLETED_
+
+Comentários na Play Store não podem ser respondidos!
+Se tiveres algum problema a instalar ou usar o c:geo, por favor consulta o nosso FAQ: 
+http://faq.cgeo.org 
+Se o problema persistir, contacta-nos via email.
+
+Se quiseres saber porque é que este plugin do c:geo necessita as permissões pedidas, consulta http://www.cgeo.org para uma explicação.
+
+
+### Czech:
+
+Translated name for the app: _TO BE COMPLETED_
+
+_TO BE COMPLETED_
+
+Použití:
+_TO BE COMPLETED_
+
+Poznámka: 
+_TO BE COMPLETED_
+
+Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org . Pokud máš i tak problémy, napiš nám email.
+
+Pokud Tě zajímá, proč tento doplněk pro c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org, kde je vše vysvětleno.
