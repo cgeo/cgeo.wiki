@@ -1,5 +1,3 @@
-#Contacts Plugin description for PlayStore
-
 This page contains the description text we use in PlayStore to describe the c:geo contacts plugin.
 Just edit this page and add new languages at the end.
 
