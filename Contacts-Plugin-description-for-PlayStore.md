@@ -105,15 +105,17 @@ Als je wil weten waarom deze c:geo plug-in de gevraagde rechten nodig heeft, kij
 
 ### Polish:
 
-Translated name for the app: _TO BE COMPLETED_
+Translated name for the app: c:geo - dodatek Kontakty
 
-_TO BE COMPLETED_
+To jest dodatek Kontakty dla c:geo, otwartego programu do geocachingu.
+Będzie działał tylko gdy program c:geo jest zainstalowany. Pozwala na bezpośredni dostęp do Twojej książki adresowej kiedy klikniesz na nazwę użytkownika w c:geo.
 
 Użycie:
-_TO BE COMPLETED_
+Kiedy klikniesz na nazwę użytkownika w c:geo (np. w logbooku skrzynki), menu będzie zawierało element umożliwiający otwarcie odpowiadającej karty w książce adresowej Twojego telefonu. 
+To pozwoli na bezpośrednie zadzwonienie lub wysłanie wiadomości do użytkownika. 
 
 Uwagi:
-_TO BE COMPLETED_
+Aby dodatek Kontakty był w stanie przyporządkować nazwę użytkownika geocachingu do Twoich kontaktów, nazwa użytkownika musi być przechowywana w polu nazwisko lub alias Twoich kontaktów. 
 
 Nie można odpowiadać na komentarze w PlayStore! 
 Jeśli masz problemy z instalacją lub używaniem c:geo najpierw spójrz na nasz FAQ: 
