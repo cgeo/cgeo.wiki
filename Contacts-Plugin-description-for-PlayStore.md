@@ -48,22 +48,24 @@ Wenn du wissen möchtest, warum dieses c:geo Plugin die angeforderten Berechtigu
 
 ### Italian:
 
-Translated name for the app: _TO BE COMPLETED_
+Translated name for the app: c:geo - plugin Contatti
 
-_TO BE COMPLETED_
+Questo è un plugin dedicato a c:geo, un'applicazione open source per il geocaching.
+Funziona solo se c:geo è installato e permette di accedere direttamente alla rubrica del telefono cliccando sopra un nome utente in c:geo.
 
-Utilizzo:
-_TO BE COMPLETED_
+Uso:
+Quando si clicca su un nome utente in c:geo (es.: nel log di un cache) il menu conterrà una voce che permette di aprire il contatto corrispondente nella rubrica del telefono.
+Questo ti consentirà di chiamare direttemente l'utente o di mandargli un messaggio.
 
-Note:
-_TO BE COMPLETED_
+Avvertenze:
+Il nome utente della persona deve essere memorizzato in rubrica all'interno del campo nome (o campo alias) per permettere al plugin di in order for the plugin to match the geocaching username to the contact.
 
-I commenti nel PlayStore non potranno ricevere risposta! 
-Se rilevi problemi nell'installazione o nell'uso di c:geo per cortesia prima di tutto dai un'occhiata alle nostre FAQ: 
+I commenti sul PlayStore non riceveranno risposta! 
+Se riscontri dei problemi installando o utilizzando c:geo, come prima cosa consulta le nostre FAQ: 
 http://faq.cgeo.org 
-Se continuerai ad avere problemi, conttata il supporto tramite email.
+Se i problemi continueranno, contattaci tramite email.
 
-Se desideri sapere come mai questo plugin richiede dei permessi di accesso, consulta la pagina http://www.cgeo.org per i dettagli.
+Per conoscere i motivi per i quali questo plugin richiede i permessi di accesso, consulta http://www.cgeo.org.
 
 
 ### Swedish:
