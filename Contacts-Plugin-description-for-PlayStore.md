@@ -27,14 +27,14 @@ If you would like to know why this c:geo plugin needs the permissions requested,
 Translated name for the app: c:geo - Kontakte Plugin
 
 Dies ist ein Kontakte-Plugin für c:geo.
-Das Plugin funktioniert nur, wenn c:geo installiert ist und ermöglicht direkten Zugriff auf das Telefonbuch beim Anklicken eines Usernamen in c:geo.
+Das Plugin funktioniert nur, wenn c:geo installiert ist und ermöglicht direkten Zugriff auf das Adressbuch beim Anklicken eines Usernamen in c:geo.
 
 Funktionsweise:
 Wenn ein Username (z.B. im Cache-Logbuch) angeklickt wird, wird im Menü das Öffnen des Kontaktes angeboten.
 Dies erlaubt es den User direkt anzurufen oder anzuschreiben.
 
 Bemerkung:
-Damit das Plugin den Usernamen zu einem Telefonbuch-Eintrag zuordnen kann, muss der Username im Namens- oder Spitznamen-Feld des Telefonbuchkontakts eingetragen sein.
+Damit das Plugin den Usernamen zu einem Adressbuch-Eintrag zuordnen kann, muss der Username im Namens- oder Spitznamen-Feld des Telefonbuchkontakts eingetragen sein.
 
 
 Kommentare im PlayStore können leider nicht beantwortet werden! 
