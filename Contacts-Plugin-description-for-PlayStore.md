@@ -88,15 +88,15 @@ Läs på http://www.cgeo.org om du undrar varför detta c:geo tillägg behöver 
 
 ### Dutch:
 
-Translated name for the app: _TO BE COMPLETED_
+Translated name for the app: c:geo contacten-plug-in
 
-_TO BE COMPLETED_
+Dit is een contacten-plug-in voor c:geo, een open source geocaching app. Het werkt alleen samen met een geïnstalleerde c:geo app en zorgt ervoor dat c:geo je contacten-lijst in je telefoon kan benaderen als je op een gebruikersnaam in c:geo klikt.
 
 Gebruik: 
-_TO BE COMPLETED_
+Als je op een gebruikersnaam klikt in c:geo (bijvoorbeeld bij de cache-logjes) dan zal er in het menu een item verschijnen om de gegevens van het corresponderende contact te openen in je contacten-telefoonlijst. Dit zorgt ervoor dat je deze gebruiker direct kan bellen of een bericht kan sturen.
 
 Opmerking: 
-_TO BE COMPLETED_
+De geocaching-gebruikersnaam dient in het naam-of aliasveld bij de contact opgeslagen te zijn zodat c:geo de gebruiker aan een contact in de contacten-lijst kan linken.
 
 Opmerkingen in de PlayStore kunnen niet worden beantwoord! Bij problemen bij installeren of gebruik van c:geo kijk dan eerst in de veelgestelde vragen: http://faq.cgeo.org . Als er dan nog steeds problemen zijn neem dan contact op via e-mail.
 
