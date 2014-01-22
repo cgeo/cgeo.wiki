@@ -34,7 +34,7 @@ Wenn ein Username (z.B. im Cache-Logbuch) angeklickt wird, wird im Menü das Öf
 Dies erlaubt es den User direkt anzurufen oder anzuschreiben.
 
 Bemerkung:
-Damit das Plugin den Usernamen zu einem Telefonbuch-Eintrag zuordnen kann, muss der Username im Namens- oder Spitznamen-Feld eingetragen sein.
+Damit das Plugin den Usernamen zu einem Telefonbuch-Eintrag zuordnen kann, muss der Username im Namens- oder Spitznamen-Feld des Telefonbuchkontakts eingetragen sein.
 
 
 Kommentare im PlayStore können leider nicht beantwortet werden! 
