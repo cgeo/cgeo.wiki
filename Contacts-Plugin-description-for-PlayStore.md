@@ -162,15 +162,18 @@ c:geo用プラグインが要求するアクセス許可については http://w
 
 ### French:
 
-Translated name for the app: _TO BE COMPLETED_
+Translated name for the app: c:geo - additif pour les contacts
 
-_TO BE COMPLETED_
+Ceci est un additif (plugin) pour c:geo, une application de geocaching libre et gratuite. Il ne fonctionnera que si l'application c:geo est installée et permet
+d'accéder à vos contacts en cliquant sur un nom dans c:geo.
 
-Utilisation : 
-_TO BE COMPLETED_
+Utilisation:
+Lorsque vous cliquez sur un nom d'utilisateur dans c:geo (par exemple dans le journal des visites d'une cache), le menu contiendra la possibilité d'ouvrir le
+contact correspondant dans votre téléphone. Cela vous permettra d'appeler la personne ou de lui envoyer un message.
 
-Attention : 
-_TO BE COMPLETED_
+Attention:
+Le nom de géocacheur de la personne doit être stocké dans le champ nom ou le champ pseudo de vos contacts afin que l'additif réussisse à établir la correspondance
+entre le géocacheur et la personne.
 
 Nous ne pouvons pas répondre aux commentaires laissés sur le Play Store. Si vous avez des problèmes pour installer ou utiliser c:geo, merci de consulter notre FAQ à l'adresse http://faq.cgeo.org. Si ces problèmes persistent, vous pouvez contacter notre support par courrier électronique.
 
