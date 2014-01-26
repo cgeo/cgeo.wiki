@@ -197,9 +197,9 @@ Se quer saber o porquê das permissões solicitadas por este plugin para o c:geo
 
 ### Czech:
 
-Translated name for the app: c:geo - plugin pro kontakty
+Translated name for the app: c:geo - kontakty (doplněk)
 
-Toto je plugin pro kontakty v c:geo, opensourcovou aplikaci pro geocaching.
+Toto je doplněk pro kontakty v c:geo, opensourcovou aplikaci pro geocaching.
 Bude fungovat pouze s nainstalovanou aplikací c:geo a dovoluje přímý přístup do tvého adresáře kontaktů po kliknutí na přezdívku uživatele v c:geo.
 
 Použití:
@@ -207,7 +207,7 @@ Když v c:geo klikneš na přezdívku (například v logbooku keše) menu bude o
 To umožňí přímé zavolání nebo odeslání zprávy uživateli.
 
 Poznámka:
-Jméno osoby musí být uloženo v položce jméno nebo přezdívka, aby plugin dokázal přiřadit geocaching přezdívku ke kontaktu.
+Jméno osoby musí být uloženo v položce jméno nebo přezdívka, aby doplněk dokázal přiřadit geocaching přezdívku ke kontaktu.
 
 Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org . Pokud máš i tak problémy, napiš nám email.
 
