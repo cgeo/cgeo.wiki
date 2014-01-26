@@ -3,24 +3,24 @@ Just edit this page and add new languages at the end.
 
 ### English:
 
-Translated name for the app: c:geo - plugin contactos
+Translated name for the app: c:geo - contacts plugin
 
-Isto é um plugin para c:geo, uma aplicação de código aberto para geocaching.
-Só vai funcionar com a aplicação c:geo instalada e permite acesso directo à sua lista de contactos quando clica num nome de utilizador no c:geo.
+This is a contacts plugin for c:geo, an open source geocaching app.
+It will only work with the c:geo app installed and allows direct access to your phonebook when clicking on a username in c:geo.
 
-Utilização:
-Quando clica num nome de utilizador no c:geo(por exemplo no logbook de uma cache) o menu irá conter um item para abrir o contacto correspondente na sua lista de contactos.
-Isto vai permitir que telefone ou envie uma mensagem directamente ao utilizador.
+Usage:
+When you click on a username in c:geo (e.g. in the cache logbook) the menu will contain an item to open the corresponding contact card in your phone contacts.
+This will allow you to directly call or message the user.
 
-Observação:
-O nome de utilizador dessa pessoa precisa de estar guardado no campo nome (ou alias) nos seus contactos para que o plugin encontre o contacto correspondente ao nome de utilizador.
+Remark:
+The username of the person needs to be stored in the name- or alias-field of your contacts in order for the plugin to match the geocaching username to the contact.
 
-Comentários na PlayStore não podem ser respondidos!
-Se tem problemas em instalar ou utilizar c:geo por favor dê uma vista de olhos na nossa FAQ:
+Comments in PlayStore can not be answered! 
+If you have problems installing or using c:geo please first have a look at our FAQ: 
 http://faq.cgeo.org 
-Se mesmo assim ainda estiver com problemas, contacte o nosso suporte via email.
+If there are still problems, contact support via email.
 
-Se quer saber o porquê das permissões solicitadas por este plugin para o c:geo, por favor veja em http://www.cgeo.org a explicação.
+If you would like to know why this c:geo plugin needs the permissions requested, please check http://www.cgeo.org for an explanation.
 
 ### German:
 
