@@ -163,7 +163,7 @@ c:geo用プラグインが要求するアクセス許可については http://w
 
 ### French:
 
-Translated name for the app: c:geo - additif pour l'agenda
+Translated name for the app: c:geo - additif agenda
 
 Ceci est un additif (plugin) poour c:geo, une application de geocaching libre et gratuite. Il ne fonctionnera que si l'application c:geo est installée et permet d'ajouter des "caches événements" à votre calendrier personnel.
 
