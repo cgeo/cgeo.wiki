@@ -162,7 +162,7 @@ c:geo用プラグインが要求するアクセス許可については http://w
 
 ### French:
 
-Translated name for the app: c:geo - additif pour les contacts
+Translated name for the app: c:geo - additif contacts
 
 Ceci est un additif (plugin) pour c:geo, une application de geocaching libre et gratuite. Il ne fonctionnera que si l'application c:geo est installée et permet
 d'accéder à vos contacts en cliquant sur un nom dans c:geo.
