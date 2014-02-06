@@ -10,6 +10,8 @@ If you are not used to git, don't fear, we have some guidelines for [[git beginn
 
 Some major ideas that will take some time to implement and therefore fall out of the catogory 'issue' are recorded here as [[Things To Do and Future Ideas]]. Please have a look at the [[Request-For-Comments]] page and leave your comments there.
 
+c:geo internationalization and localization are done at [Crowdin](https://crowdin.net/project/cgeo) and anyone can contribute.
+
 ## Release time
 
 From time to time, we [[release a new version|Prepare a release]] on the PlayStore.
