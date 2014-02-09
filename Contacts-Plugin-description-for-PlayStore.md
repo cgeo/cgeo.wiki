@@ -144,15 +144,15 @@ Ha kíváncsi vagy miért van a c:geo pluginnak szüksége az igényelt engedél
 
 ### Japanese:
 
-Translated name for the app: _TO BE COMPLETED_
+Translated name for the app: c:geo - 連絡先プラグイン
 
-_TO BE COMPLETED_
+これはオープンソースのジオキャッシング用アプリc:geoのためのプラグインです。使用するにはc:geoのインストールが必要です。c:geoでユーザ名をクリックした時に連絡先(電話帳)を開く事ができます。
 
 使い方:
-_TO BE COMPLETED_
+c:geoで(キャッシュのログブックなどで)ユーザ名をクリックしてください。メニューに「連絡先(電話帳)で開く」があるので選択すれば直接電話したりSMSなどを送れます。
 
 注:
-_TO BE COMPLETED_
+ジオキャッシングのユーザ名またはその別名が連絡先(電話帳)に登録されている必要があります。
 
 Playストアではコメントに返事ができません!
 c:geo用プラグインのインストール時や使っていて問題があったら最初にFAQ: http://faq.cgeo.org (英語)をご覧ください。
