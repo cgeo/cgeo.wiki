@@ -89,7 +89,7 @@ Open c:geo, go to the Settings, scroll down to the maps section, hit the button 
 
 ## Troubleshooting
 
-* OutOfMemory: tell Osmosis to use more memory by running _set JAVACMD_OPTIONS="-Xmx2000m"_ on Windows or _export JAVACMD_OPTIONS="-Xmx2000m"_ on Linux
+* OutOfMemory: tell Osmosis to use more memory by running <code>set JAVACMD_OPTIONS="-Xmx2G"</code> on Windows or <code>export JAVACMD_OPTIONS="-Xmx2G"</code> on Linux
 * OutOfMemory again: you can tell the mapsforge plugin to use the hard disk instead of the RAM by adding _type=hd_ after the _bbox_ parameter in the conversion command used above. Drawback: this will slow down things.
 
 ## Further Reading
