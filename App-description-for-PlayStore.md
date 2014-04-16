@@ -412,7 +412,7 @@ Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš pr
 Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org, kde je vše vysvětleno.
 
 
-## Català:
+## Catalan:
 
 c:geo ~ Anem a buscar catxés!
 
