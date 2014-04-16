@@ -412,6 +412,36 @@ Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš pr
 Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org, kde je vše vysvětleno.
 
 
+## Català:
+
+c:geo ~ Anem a buscar catxés!
+El c:geo és una aplicació de codi obert totalment preparada per funcionar amb geocaching.com (no oficial) i també ofereix suport bàsic per altres plataformes de geocaching (com Opencaching). No necessita cap navegador web ni exportacions de dades, només s'ha de descarregar i ja es pot començar immediatament.
+
+Característiques principals:
+
+- Veure catxés en viu sobre el mapa.
+- Utilitzar Google Maps o OpenStreet Maps.
+- Cercar catxés per diversos criteris.
+- Registrar les troballes en línia o fora de línia.
+- Emmagatzemar la informació dels catxés al dispositiu.
+- Creació i gestió de fites.
+- Navegació amb brúixola, mapa o altres aplicacions.
+- Importació i exportació de fitxers GPX.
+- Suport complet per traçables.
+- Funcions per treballar fora de línia, entre elles els mapes.
+
+El c:geo és una aplicació fàcil d'usar, però molt potent, per a la geocerca i a més compta amb un munt de característiques addicionals. Tot el que necessiteu per començar és un compte a geocaching.com. Trobeu catxés utilitzant el mapa en viu o mitjançant una de les moltes funcions de cerca.
+
+Navegueu fins a un catxé o una fita d'un catxé amb la funció incorporada de brúixola, amb el mapa o enviant les coordenades a una de les diverses aplicacions externes suportades (per exemple Radar, Navegador de Google, StreetView, Locus, Navigon, Sygic i moltes més).
+
+Deseu la informació dels catxés al dispositiu directament des de geocaching.com o a través de la importació de fitxers GPX per tenir-los disponibles en qualsevol moment. Podeu organitzar els catxés desats en diferents llistes, i les podeu ordenar i filtrar d'acord amb les vostres necessitats en cada moment. Els catxés desats juntament amb els mapes fora de línia o mapes estàtics són molt útils per a la geocerca quan no disposem d'una connexió a Internet (per exemple, en itinerància). Els registres es poden publicar en línia o es poden desar per a ser enviats posteriorment, o actualitzats a través de les notes de camp.
+
+Podeu cercar i descobrir traçables, gestionar el vostre inventari de traçables i deixar un traçable en publicar el registre d'un catxé.
+
+Els comentaris al PlayStore no es poden contestar. Si teniu problemes amb la instal·lació o amb l'ús del c:geo, primer feu una ullada a les nostres preguntes freqüents: http://faq.cgeo.org. Si després encara teniu problemes, podeu aconseguir ajut contactant a través del correu electrònic.
+
+Si voleu saber per què el c:geo necessita els permisos sol·licitats podeu visitar http://www.cgeo.org on podreu trobar l'explicació.
+
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
@@ -421,3 +451,4 @@ Published magyar (hungarian) and Japanese on 20.01.2013
 Published portuguese on 05.02.2013
 Translated czech on 05.11.2013
 Czech published on 28.11.2013
+Català published on 16.04.2014
