@@ -415,6 +415,7 @@ Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na http:
 ## Català:
 
 c:geo ~ Anem a buscar catxés!
+
 El c:geo és una aplicació de codi obert totalment preparada per funcionar amb geocaching.com (no oficial) i també ofereix suport bàsic per altres plataformes de geocaching (com Opencaching). No necessita cap navegador web ni exportacions de dades, només s'ha de descarregar i ja es pot començar immediatament.
 
 Característiques principals:
