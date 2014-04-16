@@ -445,19 +445,11 @@ Si voleu saber per què el c:geo necessita els permisos sol·licitats podeu visi
 
 ---
 Published english, french, swedish on 08.01.2013
-
 Published dutch on 09.01.2013
-
 Translated polish on 12.01.2013
-
 Published polish on 13.01.2013
-
 Published magyar (hungarian) and Japanese on 20.01.2013
-
 Published portuguese on 05.02.2013
-
 Translated czech on 05.11.2013
-
 Czech published on 28.11.2013
-
-Català published on 16.04.2014
+Catalan published on 16.04.2014
