@@ -1,6 +1,6 @@
 c:geo supports mapsforge maps of version 0.3.0.
 
-Some offline maps are downloadable on the [mapsforge](http://ftp.mapsforge.org/maps/) website. If you would like to have different maps here is a how-to. The how-to is written for systems with Java already installed.
+Some offline maps are downloadable on the [mapsforge](http://download.mapsforge.org/maps/) website. If you would like to have different maps here is a how-to. The how-to is written for systems with Java already installed.
 
 The basic idea is to download an OSM map and to convert it with [Osmosis](http://wiki.openstreetmap.org/wiki/Osmosis) and the [mapsforge](http://code.google.com/p/mapsforge/) plugin to a mapsforge map.
 
