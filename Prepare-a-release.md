@@ -91,3 +91,12 @@ Once those conditions are met, the various steps need to be done:
 8. Enable the apk on the Google Play store.
 9. When the new version seems to be available from the Google Play store, enable it on [the status page](http://status.cgeo.org/).
 10. Move the new apk to the web site so that it lands at the [official location](http://www.cgeo.org/cgeo.apk).
+
+### Special for legacy release
+
+Make sure you manually adapt ```android:versionCode``` and ```android:versionName``` according to the desired version code/name for release before building the legacy-release. 
+When building from the ```cgeo-legacy``` branch the CI environment will not modify them (as it is done automatically when building other branches).
+
+We made the following agreement (for the time being) for legacy releases:
+```android:versionCode``` should just be increased by 1 (to make sure the version code is lower than the non-legacy release version)
+```android:versionName``` should contain the date of the release and the addition ```-legacy``` (e.g. 2014.06.12-legacy)
