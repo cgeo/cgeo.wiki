@@ -98,5 +98,6 @@ Make sure you manually adapt ```android:versionCode``` and ```android:versionNam
 When building from the ```cgeo-legacy``` branch the CI environment will not modify them (like it is done automatically when building other branches).
 
 We made the following agreement (for the time being) for legacy releases:
+
 ```android:versionCode``` should just be increased by 1 (to make sure the version code is lower than the non-legacy release version)
 ```android:versionName``` should contain the date of the release and the addition ```-legacy``` (e.g. 2014.06.12-legacy)
