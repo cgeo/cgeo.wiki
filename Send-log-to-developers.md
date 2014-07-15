@@ -1,13 +1,36 @@
-When **c:geo** crashed, is good idea to send a log to developer. Log often contains important information about reason of that crash. And then it can be fixed so it won't crash any more.
+When **c:geo** crashes, it is a good idea to send a log to the developers. Logs often contain important information about the reason of that crash to help the developers fixing the problem.
 
-What to do when you want to help? Install to you phone application **[Log Collector](https://market.android.com/details?id=com.xtralogic.android.logcollector)** or **[aLogcat](https://market.android.com/details?id=org.jtb.alogcat)**. 
-Both are for free on Android Market. Log Collector is easier to use, however both programs generate large emails. If maximum length of email is set in your email client sending log directly does not help. In that case you need to save log with aLogCat and send log as attachment.
+# What to do when you want to help? 
 
-In normal mode c:geo is not storing as many debug logs, therefore before you send log you should to go to the settings in c:geo and enable the debug logging (you will find it at the very bottom of the setting screen).
-On some devices GPS library writes tons of data into log. This data might sometimes overrwite c:geo log so it's recomended to disable GPS for the time of sending logs if possible.
+The following will only work if your device has an Android version below 4.1 (JellyBean)!
+On higher Android versions your device needs to be rooted in order to collect system logs.
 
-After that keep one of log application in menu and when **c:geo** crashes, run log application as soon as possible and use it to send a log to e-mail **support [at] cgeo.org**. On the top of email please include a quick note what were you doing and what was wrong with **c:geo**.
+## Install one of the following applications:
+**[Log Collector](https://market.android.com/details?id=com.xtralogic.android.logcollector)** 
+or 
+**[aLogcat](https:/market.android.com/details?id=org.jtb.alogcat)**. 
+Both are available for free on Google Play. 
 
-If you are done with getting the log you may switch of the debug logging.
+Log Collector is easier to use, however both programs generate large emails. 
+The best option will be to save the log and send it to us as an attachment.
 
-note: *Logs you sent to developer will not be archived, published, redistributed... or anything else. Just read by developer and then erased.*
+## After you installed the logging app please proceed as follows:
+1. Under normal conditions c:geo is not writing debug logs, therefore the first step is to enable "Debug logging" in the c:geo settings (Menu -> Settings -> System)
+_In case you are not able to set this option as e.g. the app is already crashing on startup, just ignore this step_
+
+2. On some devices several phone functions (such as GPS) or other background apps are writing many messages to the log. Therefore please turn of all functions which are not needed (e.g. GPS, other running apps,etc.).
+_In case your problem deals especially with GPS it should of course stay turned on._
+
+3. Reboot your device to get clean starting conditions.
+
+4. Start c:geo and perform the action(s) which replicate your problem/crash in a continous sequence. (If you e.g. leave some minutes between your steps the resulting log might no longer contain all actions you performed.)
+
+5. Start the log app as quick as possible after step 4 and save the shown system log to a file.
+
+6. Send the log file to **support [at] cgeo.org** including a step by step description of what you did in step 4 and what was the result (e.g. crash).
+
+7. Don't forget to switch of "Debug logging" in c:geo after you finished.
+
+## Important note: 
+Logs you sent to the developers will not be archived, published, redistributed... or anything else. They will just be read by the developers, analyzed and deleted afterwards.
+In case we need to redistribute your log (e.g. on our bugtracker) we will ask for your agreement in beforehand and take appropriate steps to remove any personal information before redistribution.
