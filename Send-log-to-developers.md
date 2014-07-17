@@ -8,7 +8,7 @@ On higher Android versions your device needs to be rooted in order to collect sy
 ## Install one of the following applications:
 **[Log Collector](https://market.android.com/details?id=com.xtralogic.android.logcollector)** 
 or 
-**[aLogcat](https:/market.android.com/details?id=org.jtb.alogcat)**. 
+**[aLogcat](https://play.google.com/store/apps/details?id=org.jtb.alogcat)**. 
 Both are available for free on Google Play. 
 
 Log Collector is easier to use, however both programs generate large emails. 
