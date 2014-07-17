@@ -5,11 +5,9 @@ When **c:geo** crashes, it is a good idea to send a log to the developers. Logs 
 The following will only work if your device has an Android version below 4.1 (JellyBean)!
 On higher Android versions your device needs to be rooted in order to collect system logs.
 
-## Install one of the following applications:
-**[Log Collector](https://market.android.com/details?id=com.xtralogic.android.logcollector)** 
-or 
+## Install the following applications:
 **[aLogcat](https://play.google.com/store/apps/details?id=org.jtb.alogcat)**. 
-Both are available for free on Google Play. 
+Available for free on Google Play. 
 
 Log Collector is easier to use, however both programs generate large emails. 
 The best option will be to save the log and send it to us as an attachment.
