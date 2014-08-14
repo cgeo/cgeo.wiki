@@ -12,3 +12,6 @@ We are still using old menu icons in our action bar. Those menu icons use differ
 * Color: Custom. Select white and move the slider to 60%.
 
 Unfortunately you will only see empty boxes in the preview with these settings, but they are correct. Download the generated ZIP file and copy the complete content into our project.
+
+## Copyright notice
+After adding and using the icon, don't forget to append the correct copyright notice in the `strings_not_translatable.xml` file.
