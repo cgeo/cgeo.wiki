@@ -464,7 +464,7 @@ Funktioner:
  - Full support for trackables
  - Offline geocaching funktioner inklusive offline kort
 
-c:geo er en brugervenlig med kraftfuld geocaching klient med mange alsidige funktioner. Alt hvad du skal bruge er en konto hos geocaching.com. Derefter kan du begynde at finde geocacher ved hjælp af appens Live-kort eller ved at bruge en af de mange søgefunktioner.
+c:geo er en brugervenlig men kraftfuld geocaching klient med mange alsidige funktioner. Alt hvad du skal bruge er en konto hos geocaching.com. Derefter kan du begynde at finde geocacher ved hjælp af appens Live-kort eller ved at bruge en af de mange søgefunktioner.
 
 Navigér til en geocache eller et waypoint med den indbyggede kompasfunktion, kortet eller send positionen til forskellige eksterne apps (f.eks. Radar, Google, Navigation, StreetView, Locus, Navigon, Sygic og mange flere).
 
