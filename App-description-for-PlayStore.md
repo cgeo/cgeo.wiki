@@ -443,6 +443,39 @@ Els comentaris al PlayStore no es poden contestar. Si teniu problemes amb la ins
 
 Si voleu saber per què el c:geo necessita els permisos sol·licitats podeu visitar http://www.cgeo.org on podreu trobar l'explicació.
 
+## Danish
+
+c:geo ~ Lad os finde nogle geocacher!
+
+c:geo er en (uofficiel) open source klient til brug sammen med geocaching.com, sprængfyldt med funktioner
+og altid klar til at hjælpe dig i jagten på den næste geocache. Desuden har c:geo grundlæggende
+understøttelse for andre geocaching platforme (som Opencaching). c:geo kræver ikke en webbrowser eller eksporterede data - download blot appen og begynd straks at geocache.
+
+Funktioner:
+
+ - Vis geocacher på Live-kort
+ - Brug Google Maps eller OpenStreetMap
+ - Søg efter geocacher efter forskellige kriterier
+ - Log dine fund online og offline
+ - Gem informationer om geocacher på din enhed
+ - Opret og administrer waypoints
+ - Navigér ved hjælp af kompas, kort eller andre apps
+ - Import/eksport af GPX-filer
+ - Full support for trackables
+ - Offline geocaching funktioner inklusive offline kort
+
+c:geo er en brugervenlig med kraftfuld geocaching klient med mange alsidige funktioner. Alt hvad du skal bruge er en konto hos geocaching.com. Derefter kan du begynde at finde geocacher ved hjælp af appens Live-kort eller ved at bruge en af de mange søgefunktioner.
+
+Navigér til en geocache eller et waypoint med den indbyggede kompasfunktion, kortet eller send positionen til forskellige eksterne apps (f.eks. Radar, Google, Navigation, StreetView, Locus, Navigon, Sygic og mange flere).
+
+Gem oplysninger om geocacher på din enhed direkte fra geocaching.com eller importér fra en GPX-fil, så du har oplysningerne tilgængelige netop når du har brug for dem. Du kan organisere oplysningerne om gemte geocacher i forskellige lister, hvor du kan sortere og filtrere dem efter dine behov. Gemte geocacher kan sammen med offline kort og statiske kort bruges til at finde geocacher når du ikke har Internetforbindelse, f.eks. når du er i udlandet eller i områder uden mobildækning. Du kan logge dine fund online eller gemme dem offline på din enhed indtil du har Internet-forbindelse eller du kan eksportere dem som feltnotater.
+
+Du kan søge efter og opdage trackables, organisere dine lister med trackables og lægge en trackable når du logger en geocache.
+
+Kommentarer i Play Store bliver ikke besvaret! Hvis du har problemer med at installere eller bruge c:geo, så læs venligst først vores FAQ på http://faq.cgeo.org. Hvis det ikke lykkes dig at løse dit problem, kan du kontakte vores support via email.
+
+Hvis du gerne vil vide hvorfor c:geo har brug for de tilladelser, der anmodes om, kan du finde en forklaring på http://www.cgeo.org.
+
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
