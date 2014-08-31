@@ -486,3 +486,4 @@ Published portuguese on 05.02.2013
 Translated czech on 05.11.2013
 Czech published on 28.11.2013
 Catalan published on 16.04.2014
+Danish published on 01.09.2014
