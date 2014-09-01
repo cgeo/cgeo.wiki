@@ -212,3 +212,18 @@ Jméno osoby musí být uloženo v položce jméno nebo přezdívka, aby doplně
 Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org . Pokud máš i tak problémy, napiš nám email.
 
 Pokud Tě zajímá, proč tento doplněk pro c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org, kde je vše vysvětleno.
+
+### Danish:
+
+Dette er en kontakt-plugin til c:geo (en open source geocaching-app), som giver direkte adgang til din telefonbog, når du klikker på et brugernavn i c:geo.
+Du skal have c:geo installeret på din enhed for at kunne bruge denne plugin.
+
+Anvendelse: Når du klikker på et brugernavn i c:geo (f.eks. i en logbesked) vil menuen indeholde et punkt som 
+åbner det tilsvarende kontaktkort i telefonens kontakter. Dette vil give dig mulighed for hurtigt opkald eller besked til brugeren. 
+
+Bemærkning: For at denne plugin kan finde brugeren i dine kontakter, skal brugerens geocaching-navn være angivet som navn eller
+kaldenavn i din enheds kontakter.
+
+Kommentarer i Play Store bliver ikke besvaret! Hvis du har problemer med at installere eller bruge c:geo, så læs venligst først vores FAQ på http://faq.cgeo.org. Hvis det ikke lykkes dig at løse dit problem, kan du kontakte vores support via email.
+
+Hvis du gerne vil vide hvorfor c:geo har brug for de tilladelser, der anmodes om, kan du finde en forklaring på http://www.cgeo.org.
