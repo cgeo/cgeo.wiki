@@ -82,10 +82,10 @@ Before doing a release, we have to ensure that:
 Once those conditions are met, the various steps need to be done:
 
 1. The release notes (in `changelog_release.xml`) must be updated by the Q&A team, from the output of `git shortlog --no-merges previoustag..release` where `previoustag` is the tag of the latest released version.
-2. [Optional] Import translations from crowdin using the scripts in [tbc]
+2. [Optional] Import translations from crowdin using the scripts in the `crowdin` top-level directory. From the `main` directory, run `../crowdin/download release` and merge the `crowdin_translations` branch.
 3. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
 4. Tag the code used for the release version with a name like `market_20130605`. This corresponds to release whose version name is `2013.06.05` and version code is `20130605`.
-5. Change the line `Next xxx release` in `changelog_release.xml` (after merging has done as described abve) to the date of the release (e.g. 2013.06.05)
+5. Change the line `Next xxx release` in `changelog_release.xml` (after merging has done as described above) to the date of the release (e.g. 2013.06.05)
 6. Start a release build with the autobuilder. The `versionCode` and `versionName` will be set appropriately.
 7. Manually check the [release apk](http://www.cgeo.org/cgeo-release.apk), and in particular the upgrade path from the old to the new version.
 8. Upload the apk to the Google Play store and update the changes section, limited to 500 characters.
