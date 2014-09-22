@@ -1,5 +1,6 @@
 At the time of this writing, here is the behavior of the (not yet released to the public) low-power mode.
-**Please keep this page up-to-date at all time.**
+
+**Please keep this page up-to-date at all time if the behavior or some time constants are modified.**
 
 ## Location
 
