@@ -5,7 +5,7 @@ At the time of this writing, here is the behavior of the (not yet released to th
 
 The low-power mode only affects the Google Play Services provider. The legacy GPS and network providers have not been modified.
 
-The low-power mode works by getting the position from the network provider. If it doesn't get a position after a few seconds, it tries to acquire a GPS fix with a precision no wider than 20m, then switches back to low-power mode. After that, if at any time the network provider fails to provide a location for 60 consecutive seconds, the GPS fix will be activated again and a new cycle starts.
+The low-power mode works by getting the position from the network provider. If it doesn't get a position after 6 seconds, it tries to acquire a GPS fix with a precision no wider than 20m, then switches back to low-power mode. After that, if at any time the network provider fails to provide a location for 25 consecutive seconds, the GPS fix will be activated again and a new cycle starts.
 
 Approximate location for this code: https://github.com/cgeo/cgeo/blob/master/main/src/cgeo/geocaching/playservices/LocationProvider.java#L105
 
