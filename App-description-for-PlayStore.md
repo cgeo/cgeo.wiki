@@ -502,7 +502,7 @@ Saglabājiet slēpņa informāciju ierīcē tieši no geocaching.com, kā arī, 
 
 Meklējiet un atklājiet ceļotājus, pārvaldiet savu inventāru un nometiet ceļotāju brīdī, kad reģistrējat.
 
-Komentāri PlayStore nevar atbildēt! Ja Jums ir problēmas, instalējot vai izmantojot c:geo, lūdzu, vispirms apskatīt mūsu FAQ: http://faq.cgeo.org Ja joprojām ir problēmas, sazinieties ar atbalstu pa e-pastu.
+Uz komentāriem PlayStore netiks sniegtas atbildes! Ja Jums ir problēmas, instalējot vai izmantojot c:geo, lūdzu, vispirms apskatīt mūsu FAQ: http://faq.cgeo.org Ja joprojām ir problēmas, sazinieties ar atbalstu pa e-pastu.
 
 Ja jūs vēlaties zināt, kāpēc c:geo ir nepieciešams prasīt atļauju, lūdzu, pārbaudiet http://www.cgeo.org paskaidrojumam.
 
