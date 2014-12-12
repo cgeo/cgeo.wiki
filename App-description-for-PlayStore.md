@@ -476,6 +476,36 @@ Kommentarer i Play Store bliver ikke besvaret! Hvis du har problemer med at inst
 
 Hvis du gerne vil vide hvorfor c:geo har brug for de tilladelser, der anmodes om, kan du finde en forklaring på http://www.cgeo.org.
 
+## Latvian
+
+c:geo ~ Ejam slēpņot!
+
+c:geo ir open source, pilnībā atbalstīta, vienmēr gatava aplikācija geocaching.com lietotājiem, tā (neoficiāli) piedāvā pamata atbalstu citām Geocaching platformām (piemēram Opencaching). Tā neprasa interneta pārlūkprogrammu lietošanu vai eksportēšanu - tikai lejupielādējiet to un varat sākt lietot to uzreiz.
+
+Galvenās iezīmes:
+- Skatieties slēpņus tiešsaistē uz kartes
+- Izmantojiet Google Maps vai OpenStreet Maps
+- Meklējiet slēpņus pēc dažādiem kritērijiem
+- Reģistrējiet atradumus tiešsaistē vai bezsaistē
+- Saglabājiet informāciju par slēpni savā ierīcē
+- Izveidojiet un pārvaldiet starpposmus
+- Orientējieties izmantojot kompasu, karti, vai citas aplikācijas
+- Importējiet / Eksportējiet GPX failus
+- Pilnībā atbalsta ceļotāju reģistrēšanas funkcijas
+- Bezsaistes slēpņošanas funkcijas, tostarp bezsaistes kartes
+
+c:geo ir vienkārši lietojama, bet spēcīga geocaching aplikācija ar daudz papildu funkcijām. Viss, kas jums ir nepieciešams, lai sāktu, ir konts iekš geocaching.com. Atrast slēpņus izmantojot tiešraides karti vai izmantojot kādu no daudzajām meklēšanas funkcijām.
+
+Virzieties uz slēpni vai starpposma vietu ar iebūvētu kompasu funkciju, karti vai nododiet koordināšu vietu uz dažādām ārējām aplikācijām (piemēram, Radar, Google Navigation, StreetView, Locus, Navigon, SYGIC, Waze un daudz ko citu).
+
+Saglabājiet slēpņa informāciju ierīcē tieši no geocaching.com, kā arī, izmantojot GPX faila importēšanu, lai informācija būtu pieejama, kad vien vēlaties. Jūs varat pārvaldīt savu saglabātos slēpņus dažādos sarakstos un varat tos šķirot un filtrēt tos atbilstoši Jūsu vajadzībām. Saglabātie slēpņi kopā ar bezsaistes kartēm vai statiskajiem kartes attēliem var tikt izmantoti, lai slēpņotu bez interneta pieslēguma (piemēram, ja atrodaties viesabonēšanas zonā). Apmeklējuma reģistrāciju var publicēt tiešsaistē vai saglabāt bezsaistē vēlākai iesniegšanai vai eksportēt caur lauka piezīmēm.
+
+Meklējiet un atklājiet ceļotājus, pārvaldiet savu inventāru un nometiet ceļotāju brīdī, kad reģistrējat.
+
+Komentāri PlayStore nevar atbildēt! Ja Jums ir problēmas, instalējot vai izmantojot c:geo, lūdzu, vispirms apskatīt mūsu FAQ: http://faq.cgeo.org Ja joprojām ir problēmas, sazinieties ar atbalstu pa e-pastu.
+
+Ja jūs vēlaties zināt, kāpēc c:geo ir nepieciešams prasīt atļauju, lūdzu, pārbaudiet http://www.cgeo.org paskaidrojumam.
+
 ---
 Published english, french, swedish on 08.01.2013
 Published dutch on 09.01.2013
