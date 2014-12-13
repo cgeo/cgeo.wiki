@@ -507,13 +507,14 @@ Uz komentāriem PlayStore netiks sniegtas atbildes! Ja Jums ir problēmas, insta
 Ja jūs vēlaties zināt, kāpēc c:geo ir nepieciešams prasīt atļauju, lūdzu, pārbaudiet http://www.cgeo.org paskaidrojumam.
 
 ---
-Published english, french, swedish on 08.01.2013
-Published dutch on 09.01.2013
-Translated polish on 12.01.2013
-Published polish on 13.01.2013
-Published magyar (hungarian) and Japanese on 20.01.2013
-Published portuguese on 05.02.2013
-Translated czech on 05.11.2013
-Czech published on 28.11.2013
-Catalan published on 16.04.2014
-Danish published on 01.09.2014
+- Published english, french, swedish on 08.01.2013
+- Published dutch on 09.01.2013
+- Translated polish on 12.01.2013
+- Published polish on 13.01.2013
+- Published magyar (hungarian) and Japanese on 20.01.2013
+- Published portuguese on 05.02.2013
+- Translated czech on 05.11.2013
+- Czech published on 28.11.2013
+- Catalan published on 16.04.2014
+- Danish published on 01.09.2014
+- Latvian published on 13.12.2014
