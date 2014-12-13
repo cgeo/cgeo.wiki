@@ -10,7 +10,7 @@ Remark:
 Within the app we always display both files (`changelog_release.xml` and `changelog_master.xml`) as a complete changelog.
 As the `changelog_release.xml` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
 
-1. A build from `release` branch will only contain changes done `release` branch.
+1. A build from `release` branch will only contain changes done on the `release` branch.
 
 2. A build from `master` branch (e.g. our nightly builds) will contain changes done on `release` branch as well as changes on `master` branch.
 
@@ -71,7 +71,7 @@ Remark:
 As might be seen in the example  above the agreement is, that on a feature release the history of bugfix releases already published before is removed and just the unreleased bugfixes are kept in the list of changes. Unreleased changes are usually titled `Next xxx release`.
 So at the end this means, that the manual merging in this case is that every change listed under `Next feature release` in `changelog_master.xml` needs to be added to the changes already listed under `Next bugfix release` in `changelos_release.xml`.
 
-## Doing a release
+## Release procedure
 
 Before doing a release, we have to ensure that:
 
@@ -79,19 +79,28 @@ Before doing a release, we have to ensure that:
 * the Q&A team is ok with it, as they may have started to document oddities or critical bugs that developers are not yet aware of;
 * the tests are all green.
 
-Once those conditions are met, the various steps need to be done:
+Once those conditions are met, various steps need to be done:
+
+### Update translations, change log and version
 
 1. The release notes (in `changelog_release.xml`) must be updated by the Q&A team, from the output of `git shortlog --no-merges previoustag..release` where `previoustag` is the tag of the latest released version.
-2. [Optional] Import translations from crowdin using the scripts in the `crowdin` top-level directory. From the `main` directory, run `../crowdin/download release` and merge the `crowdin_translations` branch.
-3. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
-4. Tag the code used for the release version with a name like `market_20130605`. This corresponds to release whose version name is `2013.06.05` and version code is `20130605`.
-5. Change the line `Next xxx release` in `changelog_release.xml` (after merging has done as described above) to the date of the release (e.g. 2013.06.05)
-6. Start a release build with the autobuilder. The `versionCode` and `versionName` will be set appropriately.
-7. Manually check the [release apk](http://www.cgeo.org/cgeo-release.apk), and in particular the upgrade path from the old to the new version.
-8. Upload the apk to the Google Play store and update the changes section, limited to 500 characters.
-9. Enable the apk on the Google Play store.
-10. When the new version seems to be available from the Google Play store, enable it on [the status page](http://status.cgeo.org/).
-10. Move the new apk to the web site so that it lands at the [official location](http://www.cgeo.org/cgeo.apk).
+1. [Optional] Import translations from crowdin using the scripts in the `crowdin` top-level directory. From the `main` directory, run `../crowdin/download release` and merge the `crowdin_translations` branch.
+1. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
+1. Tag the code used for the release version with a name like `market_20130605`. This corresponds to release whose version name is `2013.06.05` and version code is `20130605`.
+1. Change the line `Next xxx release` in `changelog_release.xml` (after merging has done as described above) to the date of the release (e.g. 2013.06.05)
+
+### Build and upload
+
+1. Start a release build with the autobuilder. The `versionCode` and `versionName` will be set appropriately.
+1. Manually check the [release apk](http://www.cgeo.org/cgeo-release.apk), and in particular the upgrade path from the old to the new version.
+1. Upload the apk to the Google Play store and update the changes section, limited to 500 characters.
+1. Enable the apk on the Google Play store.
+
+### Update status page, website and github releases
+
+1. When the new version seems to be available from the Google Play store, enable it on [the status page](http://status.cgeo.org/).
+1. Move the new apk to the web site so that it lands at the [official location](http://www.cgeo.org/cgeo.apk).
+1. Create a new release on https://github.com/cgeo/cgeo/releases. Use the tag from above and upload the new APK file.
 
 ### Special for legacy release
 
