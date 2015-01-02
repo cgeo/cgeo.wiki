@@ -38,3 +38,6 @@ Therefore these files should also stay user accessible and not be removed upon d
 
 ### 5. GPX export  
 GPX exports are saved into a user defined directory, selectable with a dirchooser.
+
+### 6. Local spoiler images
+Local spoiler images can be stored in `/sdcard/GeocachePhotos/`*last*`/`*beforelast*`/`*geocode*`/`. For example, if a cache geocode is `GC123ABC`, spoilers can be added into `/sdcard/GeocachePhotos/C/B/GC123ABC`.
