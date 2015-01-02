@@ -2,4 +2,5 @@ These pages shall help to document the current disk usage strategy and outline a
 
    * [[Current Situation|Current-data-storage-usage]]
    * [[Current Problems|Current-problems]]
+   * [[Ideas and Migration Steps|Ideas-and-Migration-steps]]
    * [[Target Structure|Target-disk-usage-structure]]
