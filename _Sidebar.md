@@ -19,4 +19,5 @@ Technical documentation
  * [[GPS low power mode|Low-power-mode]]
  * [[Data storage of c:geo|Data-storage-structure-of-c:geo]]
    * [[Current Situation|Current-data-storage-usage]]
+   * [[Current Problems|Current-problems]]
    * [[Target Structure|Target-disk-usage-structure]]
