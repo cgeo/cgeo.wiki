@@ -15,8 +15,8 @@ For 1. the target directory should either be requested when performing the actio
 For 2. we should go towards the standard android implementation to store it either internally or on the real external SD card.  The database - as it is needed to run c:geo - should always stay on the internal storage to avoid problems. 
 
 
-Possible migration steps:
-1. Remove the option to store the database in `getExternalStorageDirectory()/.cgeo/` and (if the setting was previously active) relocate the database back to `getFilesDir ()`
-2. Implement user definable directories (in the settings) for field note export and database backup.
-3. Prompt the user if he wants the /.cgeo/ to be moved to internal or external storage and move it to the selected storage. 
+Possible migration steps:  
+1. Remove the option to store the database in `getExternalStorageDirectory()/.cgeo/` and (if the setting was previously active) relocate the database back to `getFilesDir ()`  
+2. Implement user definable directories (in the settings) for field note export and database backup.  
+3. Prompt the user if he wants the /.cgeo/ to be moved to internal or external storage and move it to the selected storage.  
 4. Implement a setting for the desired storage (see 3.) so that the user can move the location if required. Changing the setting should move the existing files.
