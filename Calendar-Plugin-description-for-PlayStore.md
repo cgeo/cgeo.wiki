@@ -256,3 +256,4 @@ Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a
 - Published portuguese on 05.02.2013
 - Translated czech on 06.11.2013
 - Czech published on 28.11.2013
+- Spanish published on 15.01.2015
