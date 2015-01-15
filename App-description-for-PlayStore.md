@@ -532,8 +532,11 @@ Busca cachés usando el mapa en vivo o con alguna de las múltiples funciones de
 Dirígete hacia un caché o un waypoint usando la función de brújula incorporada, el mapa, o exporta las coordenadas a alguna aplicación externa (p.ej. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic y muchas más).
 
 Guarda información sobre los cachés en tu dispositivo directamente desde geocaching.com o a través de archivos GPX, para tenerla disponible siempre que quieras. 
+
 Puedes gestionar los cachés guardados en diferentes listas y puedes ordenarlos y filtrarlos de acuerdo con tus necesidades.
+
 Puedes usar los cachés guardados junto con los mapas sin conexión o mapas estáticos para buscar cachés sin estar conectado a internet (p.ej. en el extranjero).
+
 Los registros se pueden enviar al momento o pueden ser guardados sin conexión para enviarlos más tarde o exportarlos usando las notas de campo.
 
 Puedes buscar y descubrir rastreables; gestionar tu inventario de rastreables, y dejar o marcar como visitado un rastreable al enviar el registro de un caché.
