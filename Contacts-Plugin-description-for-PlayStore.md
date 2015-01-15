@@ -248,3 +248,6 @@ Si tienes algún problema al instalar o al usar c:geo, por favor lee primero nue
 Si aún así continúa el problema, contacta con nosotros vía email.
 
 Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
+
+---
+- Published Spanish on 15.01.2015
