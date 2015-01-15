@@ -506,6 +506,48 @@ Uz komentāriem PlayStore netiks sniegtas atbildes! Ja Jums ir problēmas, insta
 
 Ja jūs vēlaties zināt, kāpēc c:geo ir nepieciešams prasīt atļauju, lūdzu, pārbaudiet http://www.cgeo.org paskaidrojumam.
 
+## Español:
+
+c:geo ~ ¡Vamos a buscar cachés!
+
+c:geo es una aplicación de código abierto muy completa y lista para funcionar con geocaching.com (no oficial), y también ofrece soporte básico para otras plataformas similares a geocaching (como Opencaching).
+No requiere navegador web ni exportar datos - simplemente descárgala y empieza a usarla de inmediato.
+
+Características Principales:
+- Ver cachés en vivo sobre el mapa 
+- Usar mapas de Google Maps o de OpenStreet Maps
+- Buscar cachés usando diferentes criterios 
+- Registrar los cachés encontrados en línea o sin conexión
+- Guardar información de los cachés en tu dispositivo
+- Crear y gestionar waypoints
+- Navegar usando brújula, mapa, u otras apps
+- Importar/Exportar archivos GPX 
+- Soporte completo para rastreables
+- Funciones para buscar cachés sin conexión, incluido mapas sin conexión
+
+
+c:geo es una aplicación de geocaching muy sencilla de utilizar pero a la vez muy completa, con multitud de características adicionales. Todo lo que necesitas para empezar a usarla es una cuenta en geocaching.com.
+Busca cachés usando el mapa en vivo o con alguna de las múltiples funciones de búsqueda disponibles.
+
+Dirígete hacia un caché o un waypoint usando la función de brújula incorporada, el mapa, o exporta las coordenadas a alguna aplicación externa (p.ej. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic y muchas más).
+
+Guarda información sobre los cachés en tu dispositivo directamente desde geocaching.com o a través de archivos GPX, para tenerla disponible siempre que quieras. 
+Puedes gestionar los cachés guardados en diferentes listas y puedes ordenarlos y filtrarlos de acuerdo con tus necesidades.
+Puedes usar los cachés guardados junto con los mapas sin conexión o mapas estáticos para buscar cachés sin estar conectado a internet (p.ej. en el extranjero).
+Los registros se pueden enviar al momento o pueden ser guardados sin conexión para enviarlos más tarde o exportarlos usando las notas de campo.
+
+Puedes buscar y descubrir rastreables; gestionar tu inventario de rastreables, y dejar o marcar como visitado un rastreable al enviar el registro de un caché.
+
+
+¡Los comentarios en la PlayStore no se pueden contestar!
+Si tienes algún problema al instalar o al usar c:geo, por favor lee primero nuestras Preguntas Frecuentes:
+http://faq.cgeo.org
+Si aún así continúa el problema, contacta con nosotros vía email.
+
+
+Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
+
+
 ---
 - Published english, french, swedish on 08.01.2013
 - Published dutch on 09.01.2013
