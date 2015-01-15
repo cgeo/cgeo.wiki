@@ -215,6 +215,8 @@ Pokud Tě zajímá, proč tento doplněk pro c:geo vyžaduje určitá oprávněn
 
 ###Danish:
 
+Translated name for the app: c:geo - Kontakter
+
 Dette er en kalender-plugin til c:geo (en open source geocaching-app), som giver dig mulighed for at at tilføje event-cacher til din personlige kalender direkte fra c:geo. Du skal have c:geo installeret på din enhed for at kunne bruge denne plugin.
 
 Anvendelse: Når du åbner en event-cache i c:geo, kan du trykke på Menu og "Tilføj til kalender" og en ny aftale vil blive oprettet i din kalender på det tidspunkt som er angivet i event-cachen. 
@@ -256,4 +258,4 @@ Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a
 - Published portuguese on 05.02.2013
 - Translated czech on 06.11.2013
 - Czech published on 28.11.2013
-- Spanish published on 15.01.2015
+- Spanish and Hungarian published on 15.01.2015
