@@ -229,7 +229,7 @@ Kommentarer i Play Store bliver ikke besvaret! Hvis du har problemer med at inst
 Hvis du gerne vil vide hvorfor c:geo har brug for de tilladelser, der anmodes om, kan du finde en forklaring på http://www.cgeo.org.
 
 
-### English:
+### Español:
 
 Translated name for the app: c:geo - Contactos
 
