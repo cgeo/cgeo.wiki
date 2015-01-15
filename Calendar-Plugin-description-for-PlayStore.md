@@ -247,12 +247,12 @@ Si aún así continúa el problema, contacta con nosotros vía email.
 Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
 
 ---
-Published swedish and italian on 08.01.2013
-Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
-Translated polish on 12.01.2013
-Published polish on 13.01.2013
-Published magyar (hungarian) and japanese on 20.01.2013
-Published french on 21.01.2013
-Published portuguese on 05.02.2013
-Translated czech on 06.11.2013
-Czech published on 28.11.2013
+- Published swedish and italian on 08.01.2013
+- Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
+- Translated polish on 12.01.2013
+- Published polish on 13.01.2013
+- Published magyar (hungarian) and japanese on 20.01.2013
+- Published french on 21.01.2013
+- Published portuguese on 05.02.2013
+- Translated czech on 06.11.2013
+- Czech published on 28.11.2013
