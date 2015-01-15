@@ -227,3 +227,24 @@ kaldenavn i din enheds kontakter.
 Kommentarer i Play Store bliver ikke besvaret! Hvis du har problemer med at installere eller bruge c:geo, så læs venligst først vores FAQ på http://faq.cgeo.org. Hvis det ikke lykkes dig at løse dit problem, kan du kontakte vores support via email.
 
 Hvis du gerne vil vide hvorfor c:geo har brug for de tilladelser, der anmodes om, kan du finde en forklaring på http://www.cgeo.org.
+
+
+### English:
+
+Translated name for the app: c:geo - Contactos
+
+Esto es un complemento de contactos para c:geo, una aplicación de código abierto de geocaching.
+Sólo funcionará con la aplicación de c:geo instalada, y permite el acceso directo a los contactos de tu teléfono cuando haces clic sobre el nombre de un usuario en c:geo.
+
+Uso:
+Cuando haces clic sobre un usuario en c:geo (p.ej. en el registro de un caché) el menú contendrá una opción para abrir el contacto correspondiente de la lista de contactos de tu teléfono.
+Esto te permitirá llamar o enviar un mensaje al usuario directamente.
+
+Aclaración:
+El nombre de usuario de la persona necesita estar guardado de la misma manera en el campo de nombre o alias de tu lista de contactos para que el complemento sea capaz de relacionar el usuario de geocaching con el contacto de tu teléfono.
+
+¡Los comentarios en la PlayStore no se pueden contestar! 
+Si tienes algún problema al instalar o al usar c:geo, por favor lee primero nuestras Preguntas Frecuentes: http://faq.cgeo.org 
+Si aún así continúa el problema, contacta con nosotros vía email.
+
+Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
