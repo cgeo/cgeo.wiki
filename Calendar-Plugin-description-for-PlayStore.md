@@ -225,6 +225,27 @@ Kommentarer i Play Store bliver ikke besvaret! Hvis du har problemer med at inst
 
 Hvis du gerne vil vide hvorfor c:geo har brug for de tilladelser, der anmodes om, kan du finde en forklaring på http://www.cgeo.org.
 
+
+### Español:
+
+Translated name for the app: c:geo - Calendario
+
+Esto es un complemento de calendario para c:geo, una aplicación de código abierto de geocaching.
+Solo funcionará con la aplicación de c:geo instalada, y te permite añadir eventos a tu calendario personal.
+
+Uso:
+Cuando abras un evento en c:geo, presiona el botón de menú y luego Añadir al Calendario.
+Se creará un recordatorio en tu calendario con la fecha y hora del evento.
+
+Aclaración:
+Este complemento no funciona en algunos dispositivos Samsung con Android 4.0 o superior, debido a un problema específico en el calendario. 
+
+¡Los comentarios en la PlayStore no se pueden contestar! 
+Si tienes algún problema al instalar o al usar c:geo, por favor lee primero nuestras Preguntas Frecuentes: http://faq.cgeo.org 
+Si aún así continúa el problema, contacta con nosotros vía email.
+
+Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
+
 ---
 Published swedish and italian on 08.01.2013
 Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
