@@ -563,3 +563,4 @@ Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a
 - Catalan published on 16.04.2014
 - Danish published on 01.09.2014
 - Latvian published on 13.12.2014
+- Spanish published on 15.01.2015
