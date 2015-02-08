@@ -1,4 +1,4 @@
-At the time of this writing, here is the behavior of the (not yet released to the public) low-power mode.
+At the time of this writing, here is the behavior of the low-power mode.
 
 **Please keep this page up-to-date if the behavior or some time constants are modified.**
 
