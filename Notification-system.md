@@ -44,3 +44,6 @@ Similarly, the message is removed using:
 ```bash
 curl -X DELETE "http://status.cgeo.org/api/update/message?key=SECRET"
 ```
+
+### Notifactions on the website
+On the (upcoming) homepage you can add a notification by editing https://github.com/cgeo/cgeo.github.io/blob/master/_includes/warning.md.
