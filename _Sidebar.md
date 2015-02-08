@@ -3,7 +3,7 @@ Development
  * [[Git Introduction|git-beginners]]
  * [[Creating custom Android icons|How-to-create-custom-icons]]
  * [[How to do a bugfix|How-to-get-a-bug-fix-into-the-release]]
- * [[How to add new string|How-to-add-new-localized-string]]
+ * [[How to add a new string|How-to-add-new-localized-string]]
  * [[Release Preparation|Prepare-a-release]]
    * [[Playstore app description|App-description-for-PlayStore]]
      * [[Calendar Plugin|Calendar-Plugin-description-for-PlayStore]]
