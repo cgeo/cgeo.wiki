@@ -2,7 +2,7 @@ When **c:geo** crashes, it is a good idea to send a log to the developers. Logs 
 
 # What to do when you want to help? 
 
-The following will only work if your device has an Android version below 4.1 (JellyBean)!
+**The following will only work if your device has an Android version below 4.1 (JellyBean)!**
 On higher Android versions your device needs to be rooted in order to collect system logs.
 
 ## Install the following applications:
