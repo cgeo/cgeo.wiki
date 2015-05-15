@@ -11,6 +11,7 @@ Development
  * [[Continuous Integration|Jenkins-configuration]]
    * [[BuildHive]]
  * [[c:geo notifications|Notification-system]]
+ * [[Presenting a demo]]
 
 Usage
  * [[Creating offline maps|How-to-create-your-own-offline-maps]]
