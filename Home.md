@@ -18,7 +18,7 @@ From time to time, we [[release a new version|Prepare a release]] on the PlaySto
 
 ## Translations used in PlayStore
 
-We use the wiki for coordination of the PlayStore translations. Contributions to those are always welcome. There are two pages:
+We use the wiki for coordination of the PlayStore translations. Contributions to those are always welcome. There are three pages:
 * [[App-description-for-PlayStore]]: This is the text we use on PlayStore to describe c:geo.
 * [[Calendar-Plugin-description-for-PlayStore]]: This is the text we use on PlayStore to describe the c:geo calender plugin.
 * [[Contacts-Plugin-description-for-PlayStore]]: This is the text we use on PlayStore to describe the c:geo contacts plugin.
