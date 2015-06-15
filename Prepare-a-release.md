@@ -92,14 +92,13 @@ Once those conditions are met, various steps need to be done:
 ### Build and upload
 
 1. Start a [release build on Jenkins](http://ci.cgeo.org/job/c-geo-RELEASE/). The `versionCode` and `versionName` will be set appropriately. The APK will be uploaded to our webserver automatically.
-1. Manually check the [release APK](http://www.cgeo.org/cgeo-release.apk), and in particular the upgrade path from the old to the new version.
+1. Manually check the [release APK](http://download.cgeo.org/cgeo-release.apk), and in particular the upgrade path from the old to the new version.
 1. Upload the APK to the [Google Play developer console](https://play.google.com/apps/publish/?dev_acc=07275013794396182203#) and update the changes section, limited to 500 characters.
 1. Enable the APK in the Google Play developer console. This will push the update to our users. For releases with a lot of new functionality, you may want to use [staged rollouts](https://developer.android.com/distribute/googleplay/developer-console.html#staged-rollouts), e.g. to make the new release only available to 10% of the users on the first day, 25% on the second day and so on. This can reduce the pressure, if new issues occur with that release.
 
 ### Update status page and website
 
 1. When the new version seems to be available from the Google Play store (i.e. people can upgrade via Play Store), enable it on [the status page](http://status.cgeo.org/).
-1. Move the new APK to the web site so that it lands at the [official location](http://www.cgeo.org/cgeo.apk).
 
 ### Update Github releases and milestones
 
