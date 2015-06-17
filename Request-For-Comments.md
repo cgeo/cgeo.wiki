@@ -58,13 +58,3 @@ It was suggested to use tags to mark those versions that go to the market.
 
 I would choose a cgeo dir without leading dot to make it visible.
 Any votes against using a directory without dot?
-
-Update
-if dbOnSd is true
-
-    close db file (is it already open at update time?)
-    copy db file to new location
-    open db file
-    remove db file from old location
-
-Anything I forgot?
