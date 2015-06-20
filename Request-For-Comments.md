@@ -42,19 +42,3 @@ It was suggested to use tags to mark those versions that go to the market.
 **BFKC** I would have preferred "simple" version numbers like "2.1" for market releases, because people would have had a chance to realize that a change from 1.1 to 1.1.2 would probably contain just a small bugfix while for 3.0 he would expect new features. With the new scheme, it is more or less impossible to estimate the "size" of the change by just looking at the version numbers.
 
 **rsudev** I'd prefer a 'traditional' versioning scheme as well. If we tag the source that goes to market this is also easily connectable to our development. I am not sure how much 'interpretation' should go into these numbers, as 'small bugfix' and 'new feature' can be perceived very differently.
-
-### RFC: new directory structure
-
-**Status Quo:**
-- database: /data/data/cgeo.geocaching/database, dbOnSd -> <externalDir>/.cgeo
-- cache: <externalDir>/.cgeo, no external -> /data/data/cgeo.geocaching
-- backup: <externalDir>/.cgeo
-
-**Suggestion**
-- database: /data/data/cgeo.geocaching/database, dbOnSd -> <externalDir>/cgeo/database
-- cache: <externalDir>/cgeo/cache (default), no external -> /data/data/cgeo.geocaching (fallback)
-         + choice from Context.getExternalCacheDirs()?
-- backup: <externalDir>/cgeo/backup
-
-I would choose a cgeo dir without leading dot to make it visible.
-Any votes against using a directory without dot?
