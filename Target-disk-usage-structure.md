@@ -1,4 +1,4 @@
-# Sugestion of new directory structure from issue #4964 and #4957
+This is a sugestion of new directory structure from issue #4963, #4964 and #4957.
 
 ## Database
 We discussed to keep dbOnSd settings because otherwise some users would not be able to use c:geo anymore. So there will be 2 options:
@@ -27,3 +27,4 @@ We discussed to move backups from .cgeo to the visible directory subdirectory cg
 
 **Migration**
 - Move backup file from <externalDir>/.cgeo to <externalDir>/cgeo/backup
+
