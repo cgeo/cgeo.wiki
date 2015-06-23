@@ -31,6 +31,7 @@ We discussed to move backups from .cgeo to the visible directory subdirectory `c
 ## GPX Import/Export
 The default directory for GPX export/import should also target to a subdirectory of `/cgeo/` in order to have everything at a single place. Still the user should be able to select his prefered directory.
 
-** Migration **
+** Migration: **
+
 If the default has not been changed by the user it should be changed to `/cgeo/GPX` during migration.
 If user defined directories have been defined these should remain as is (not sure if this can be distinguished...if not just set a new default to `/cgeo/GPX/`.
