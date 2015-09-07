@@ -19,7 +19,7 @@ Usage
  * [[Getting a log file|Send-log-to-developers]]
 
 Technical documentation
- * [[Getting the orientation of the device|Orientation]]
+ * [[Heading]]
  * [[GPS low power mode|Low-power-mode]]
  * [[Data storage of c:geo|Data-storage-structure-of-c:geo]]
    * [[Current Situation|Current-data-storage-usage]]
