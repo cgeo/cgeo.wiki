@@ -15,13 +15,3 @@ The activities affected by the low-power mode settings are:
 - the cache lists.
 
 Note that in the cache details activity, only the details tab gets high-power location, other tabs don't request any location at all.
-
-## Heading
-
-The source of the heading information is determined as-is:
-
-1. If low-power mode is active, the geomagnetic-only rotation sensor (`TYPE_GEOMAGNETIC_ROTATION_VECTOR`) will be requested.
-2. If low-power mode is not active, the orientation sensor (`TYPE_ORIENTATION`) will be requested.
-3. If the requested sensor in 1. or 2. does not exist, the rotation sensor (`TYPE_ROTATION_VECTOR`) will be requested.
-4. If at this time a sensor was found, it will be used when speed is under 5km/h, and the location-derived heading will be used when speed is above 5km/h.
-5. If no sensor could be found, the heading will be derived from the location information regardless of the speed.
