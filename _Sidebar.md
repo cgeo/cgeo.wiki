@@ -12,6 +12,7 @@ Development
    * [[BuildHive]]
  * [[c:geo notifications|Notification-system]]
  * [[Presenting a demo]]
+ * [[Screen densities]]
 
 Usage
  * [[Creating offline maps|How-to-create-your-own-offline-maps]]
