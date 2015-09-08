@@ -100,6 +100,12 @@ Once those conditions are met, various steps need to be done:
 
 1. When the new version seems to be available from the Google Play store (i.e. people can upgrade via Play Store), enable it on [the status page](http://status.cgeo.org/).
 
+### Trigger Publish to F-Droid repository
+
+The mainline F-Droid repository, need to be triggered to publish the latest release.
+
+1. Start the [publishing job](http://ci.cgeo.org/view/All%20jobs/job/Publish%20FDroid%20-%20RELEASE/) on CI.
+
 ### Update Github releases and milestones
 
 1. Create a new release on https://github.com/cgeo/cgeo/releases. Use the tag from above and upload the new APK file. This is important as we use the link https://github.com/cgeo/cgeo/releases/latest in our app, and this automatically points to the latest uploaded APK.
