@@ -605,3 +605,4 @@ http://faq.cgeo.org
 - Latvian published on 13.12.2014
 - Spanish published on 15.01.2015
 - Russian added on 01.12.2015
+- Russian published on 01.12.2015
