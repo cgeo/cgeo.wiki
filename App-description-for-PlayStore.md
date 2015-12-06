@@ -649,3 +649,4 @@ Dacă doreşti să afli de ce are nevoie c:geo de permisiunile cerute, te rugăm
 - Russian added on 01.12.2015
 - Russian published on 01.12.2015
 - Romanian added on 06.12.2015
+- Romanian published on 06.12.2015
