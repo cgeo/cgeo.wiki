@@ -275,3 +275,4 @@ Dacă doreşti să afli de ce are nevoie acest modul pentru c:geo de permisiunil
 ---
 - Published Spanish and Danish on 15.01.2015
 - Added Romanian on 06.12.2015
+- Published Romanian on 06.12.2015
