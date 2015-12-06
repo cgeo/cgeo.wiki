@@ -248,6 +248,28 @@ Si aún así continúa el problema, contacta con nosotros vía email.
 
 Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
 
+### Romanian:
+
+Translated name for the app: c:geo - modul calendar
+
+Acest este un modul de calendar pentru c:geo, o aplicaţie open-source pentru geocaching.
+Funcţionează numai împreună cu aplicaţia c:geo instalată şi permite adăugarea evenimentelor de geocaching în calendarul tău personal.
+
+Utilizare:
+Când accesezi un eveniment de geocaching în c:geo, apasă Meniu şi Adaugă în calendar.
+În calendarul tău va apărea o înregistrare cu acest eveniment, în ziua şi la ora respectivă.
+
+Observaţie:
+S-a constatat că acest modul nu funcţionează pe unele dispozitive Samsung cu Android 4.0+ datorită unor probleme specifice fabricantului Samsung în legătură cu aplicaţia de calendar.
+
+La comentariile din Magazinul Play nu se poate răspunde!
+Dacă ai probleme cu instalarea sau utilizarea aplicaţiei c:geo te rugăm să citeşti mai întâi întrebările frecvente (FAQ):
+http://faq.cgeo.org
+Dacă ai probleme în continuare, contactează suportul tehnic prin email.
+
+Dacă doreşti să afli de ce are nevoie c:geo - modul calendar de permisiunile cerute, te rugăm să accesezi http://www.cgeo.org pentru explicaţii.
+
+
 ---
 - Published swedish and italian on 08.01.2013
 - Published dutch tranlsation on 09.01.2013 / Republished swedish (correction) on 09.01.2013
@@ -259,3 +281,4 @@ Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a
 - Translated czech on 06.11.2013
 - Czech published on 28.11.2013
 - Spanish,Hungarian and Danish published on 15.01.2015
+- Romanian added on 06.12.2015
