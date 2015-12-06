@@ -249,5 +249,29 @@ Si aún así continúa el problema, contacta con nosotros vía email.
 
 Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
 
+
+### Romanian:
+
+Translated name for the app: c:geo - modul contacte
+
+Acest este un modul pentru c:geo, o aplicaţie open-source pentru geocaching.
+Funcţionează numai împreună cu aplicaţia c:geo app instalată şi permite accesul direct la contacte atunci când apeşi pe numele unui utilizator în c:geo.
+
+Utilizare:
+Atunci când apeşi pe un utilizator în c:geo (de ex. în jurnal), meniul va conţine o opţiune să accesezi contactul corespunzător (dacă există) din aplicatia de contacte a dispozitivului (agenda telefonică).
+Aceasta îţi permite să apelezi sau să trimiţi un SMS acestui utilizator.
+
+Observaţie:
+Numele de utilizator trebuie să apară în câmpul NUME sau ALIAS în agendă pentru a putea fi folosit de acest modul.
+
+La comentariile din Magazinul Play nu se poate răspunde!
+Dacă ai probleme cu instalarea sau utilizarea aplicaţiei c:geo te rugăm să citeşti mai întâi întrebările frecvente (FAQ):
+http://faq.cgeo.org
+Dacă ai probleme în continuare, contactează suportul tehnic prin email.
+
+Dacă doreşti să afli de ce are nevoie acest modul pentru c:geo de permisiunile cerute, te rugăm să accesezi http://www.cgeo.org pentru explicaţii.
+
+
 ---
 - Published Spanish and Danish on 15.01.2015
+- Added Romanian on 06.12.2015
