@@ -247,7 +247,6 @@ Si tienes algún problema al instalar o al usar c:geo, por favor lee primero nue
 Si aún así continúa el problema, contacta con nosotros vía email.
 
 Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
-
 ### Romanian:
 
 Translated name for the app: c:geo - modul calendar
@@ -267,7 +266,7 @@ Dacă ai probleme cu instalarea sau utilizarea aplicaţiei c:geo te rugăm să c
 http://faq.cgeo.org
 Dacă ai probleme în continuare, contactează suportul tehnic prin email.
 
-Dacă doreşti să afli de ce are nevoie c:geo - modul calendar de permisiunile cerute, te rugăm să accesezi http://www.cgeo.org pentru explicaţii.
+Dacă doreşti să afli de ce are nevoie acest modul pentru c:geo de permisiunile cerute, te rugăm să accesezi http://www.cgeo.org pentru explicaţii.
 
 
 ---
