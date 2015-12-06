@@ -591,6 +591,48 @@ http://faq.cgeo.org
 Если вы хотите знать, зачем c:geo то или иное разрешение, зайдите на http://www.cgeo.org для объяснения.
 
 
+## Romanian:
+
+c:geo ~ Hai să găsim nişte geocutii!
+
+c:geo este o aplicaţie client open-source pentru geocaching.com (neoficială) şi care oferă funcţionalităţi de bază şi pentru alte platforme de geocaching (precum Opencaching).
+Nu ai neapărată nevoie de browser sau fişiere exportate - descarcă şi porneşte la căutat.
+
+Principalele funcţionalităţi:
+- Afişează geocutiile pe hartă
+- Foloseşte hărţile Google sau OpenStreetMap
+- Caută geocutii după diverse criterii
+- Scrie însemnări cu ce ai găsit, online sau offline
+- Salvează informaţiile despre geocutii în dispozitivul tău
+- Creează şi gestionează puncte
+- Navighează cu busolă, hartă sau alte aplicaţii
+- Import/Export de fişiere GPX
+- Suport complet pentru obiecte călătoare (trackables)
+- Suport pentru căutari offline, inlcuisv hărţi salvate
+
+
+c:geo este o aplicaţie de geocaching simplă dar foarte puternică. Tot ce ai nevoie pentru început este un cont pe  geocaching.com sau altă platformă de geocaching (precum Opencaching).
+Caută geocutii folosind harta sau una din multele opţiuni ale funcţiei de căutare.
+
+Navighează către o geocutie sau punct de referinţă al unei geocutii cu funcţia internă de busolă, hartă sau folosind alte aplicaţii din dispozitivul tău (de ex. Radar, Google Navigation, StreetView, Locus, Navigon, Sygic sau multe altele).
+
+Salvează în dispozitivul tău informaţiile despre geocutii direct de la geocaching.com, precum şi importând fişiere GPX pentru ca să le ai la dispoziţie oricând doreşti.
+Poţi să-ţi gestionezi geocutiile în diferite liste, poţi să le sortezi sau să afişezi selectiv după nevoile tale.
+Poţi folosi geocutiile salvate şi hărţile salvate sau statice pentru a căuta geocutii fără a fi conectat la internet (de ex. unde nu este semnal sau în roaming).
+Însemnările pot fi postate online sau păstrate offline pentru a fi trimise mai târziu sau exportate via însemnări din teren (field notes).
+
+Caută şi descoperă obiecte călătoare (trackables), gestionează-ţi inventarul cu obiecte călătoare, lasă un obiect în geocutie atunci când scrii o însemnare.
+
+
+La comentariile din Magazinul Play nu se poate răspunde!
+Dacă ai probleme cu instalarea sau utilizarea aplicaţiei c:geo te rugăm să citeşti mai întâi întrebările frecvente (FAQ):
+http://faq.cgeo.org
+Dacă ai probleme în continuare, contactează suportul tehnic prin email.
+
+
+Dacă doreşti să afli de ce are nevoie c:geo de permisiunile cerute, te rugăm să accesezi http://www.cgeo.org pentru explicaţii.
+
+
 ---
 - Published english, french, swedish on 08.01.2013
 - Published dutch on 09.01.2013
@@ -606,3 +648,4 @@ http://faq.cgeo.org
 - Spanish published on 15.01.2015
 - Russian added on 01.12.2015
 - Russian published on 01.12.2015
+- Romanian added on 06.12.2015
