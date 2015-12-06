@@ -281,3 +281,4 @@ Dacă doreşti să afli de ce are nevoie acest modul pentru c:geo de permisiunil
 - Czech published on 28.11.2013
 - Spanish,Hungarian and Danish published on 15.01.2015
 - Romanian added on 06.12.2015
+- Romanian published on 06.12.2015
