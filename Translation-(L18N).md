@@ -14,11 +14,11 @@ Some utilities in the repository allow administrators to manage file transfers w
 
 ### Sending new or updated strings to Crowdin
 
-While on the `release` branch, `crowdin/update` will update the release strings to Crowdin.
-While on the `master` branch, `crowdin/update` will update the master and global strings to Crowdin.
+While on the `release` branch, `crowdin/update` will update the release strings on Crowdin.
+While on the `master` branch, `crowdin/update` will update the master and global strings on Crowdin.
 
 ### Receiving updates from Crowdin
 
 While on the `release` branch, `crowdin/download` will download the translated strings from the `release` branch on Crowdin, while on other branches they are downloaded from `master`.
 
-In both cases, the default behaviour is to just create a local commit, to be scrutinized locally and then pushed as normal. with the optional parameter `pr`, importing strings will create or update a new local branch named `crowdin_translations` as well as a remote branch of the same name in `origin`. Based on this branch, a pull request on github is than created.
+In both cases, the default behaviour is to just create a local commit, to be scrutinized locally and then pushed as normal. With the optional parameter `pr`, importing strings will create or update a new local branch named `crowdin_translations` as well as a remote branch of the same name in `origin`. Based on this branch, a pull request on github is than created.
