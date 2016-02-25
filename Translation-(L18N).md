@@ -6,28 +6,19 @@ The source of the translations is the English default version present in file `r
 
 ## Branches
 
-Translations are imported to Crowdin from the `master` branch in order to get the newest version of every strings. They are exported from Crowdin into the `release` branch in order to get the newest translation fixes.
-
-Because of this process, it is important that strings no longer used in the `master` branch are not removed immediately from the `res/values/strings.xml` file. Instead, they should be put into a section marked as
-
-```
-<!-- To be removed after the next feature release -->
-```
-
-This way, those strings used in `release` will peacefully coexist with those used in `master`.
+We use the Crowdin branch feature to separate translations for release and master.
 
 ## Utilities for the administrators
 
-Some utilities in the repository allow administrators to manage file transfers with the Crowdin plateform.
+Some utilities in the repository allow administrators to manage file transfers with the Crowdin platform.
 
 ### Sending new or updated strings to Crowdin
 
-While on the `master` branch, `crowdin/update` will update the master strings to Crowdin.
+While on the `release` branch, `crowdin/update` will update the release strings to Crowdin.
+While on the `master` branch, `crowdin/update` will update the master and global strings to Crowdin.
 
 ### Receiving updates from Crowdin
 
-While on the `master` branch, `crowdin/download` will download the translated strings from Crowdin. **Usually, this is not what we want to do, as strings should be imported on the `release` branch instead.**
+While on the `release` branch, `crowdin/download` will download the translated strings from the `release` branch on Crowdin, while on other branches they are downloaded from `master`.
 
-To import strings onto the `release` branch, one should use `crowdin/download release` while on the `release` branch.
-
-Importing strings will create or update a new local branch named `crowdin_translations` as well as a remote branch of the same name in `origin`. A pull request (or a direct merge) can be used to get the strings into the `release` (or, rarely, `master`) branch.
+In both cases, the default behaviour is to just create a local commit, to be scrutinized locally and then pushed as normal. with the optional parameter `pr`, importing strings will create or update a new local branch named `crowdin_translations` as well as a remote branch of the same name in `origin`. Based on this branch, a pull request on github is than created.
