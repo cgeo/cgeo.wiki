@@ -17,6 +17,7 @@ Development
 Usage
  * [[Creating offline maps|How-to-create-your-own-offline-maps]]
  * [[Getting a log file|Send-log-to-developers]]
+ * [['New Map' feature description]]
 
 Technical documentation
  * [[Heading]]
