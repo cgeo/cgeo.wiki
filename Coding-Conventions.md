@@ -14,9 +14,13 @@ Imports should either be untouched or put in this order for every Java file in t
 
 ```
 cgeo.*
+
 android.*
+
 java.*
+
 javax.*
+
 everything else
 ```
 
