@@ -1,7 +1,7 @@
 The New Map (spring 2016) mirrors in most aspects first implementation with some notable exceptions.
 * It is based on the current mapsforge version (0.6.1 at the time of this writing)
  * This implies, that the latest mapsforge themes can be used (but not the Locus special ones)
-* It is offline only
+* It is offline only (no longer true since november 2016, online mode added meanwhile)
 * Mapsforge only, no Google maps yet
 
 Due to the new underlying architecture, some new features and behavioral changes were possible
