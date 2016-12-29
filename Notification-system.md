@@ -34,12 +34,18 @@ curl -X DELETE "http://status.cgeo.org/api/update/rc?key=SECRET"
 One can also update the message sent to up-to-date clients with:
 
 ```bash
-curl -X POST http://status.cgeo.org/api/update/message --data "key=SECRET" --data "message=This is the message" --data "icon=attribute_danger" --data "message_id=emergency_message" --data "url=http://www.cgeo.org/"
+curl -X POST http://status.cgeo.org/api/update/message --data "key=SECRET" --data "message=This is the message" --data "icon=attribute_danger" --data "message_id=emergency_message" --data "url=http://www.cgeo.org/" --data-urlencode 'condition=kind == "developer"'
 ```
 
-Only `message` is mandatory. `icon` must be an existing attribute in the application, `message_id` may override `message` if the resource can be found in the application (it would be localizable), `url` would make the message clickable.
+Only `message` is mandatory. `icon` must be an existing attribute in the application, `message_id` may override `message` if the resource can be found in the application (it would be localizable), `url` would make the message clickable. `condition` expresses a condition to match before the message is sent to the client.
 
-Similarly, the message is removed using:
+The condition can use the `versionCode` (integer), `versionName` (string) and `kind` (string, one of "release", "rc", "nightly", "deployment", "rc-deployment", or "developer") variables, and compare them to integers or strings (depending on the type) using operators `==`, `!=`, `<=`, `>=`, `<`, and `>`. Booleans (including the `true` and `false` constants) can be manipulated using `&&`, `||`, `^`, and `!`. Parentheses can be used for grouping.
+
+For example, nightly builds are targeted by using condition `kind == "nightly"`, and 2016 builds are targeted by using condition `versionName >= "2016" && versionName < "2017"`.
+
+However, remember that a message is displayed only if no upgrade-specific message is available.
+
+A message is removed using:
 
 ```bash
 curl -X DELETE "http://status.cgeo.org/api/update/message?key=SECRET"
