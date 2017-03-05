@@ -44,3 +44,11 @@ Local spoiler images should be read from `<externalStorageDir>/cgeo/GeocachePhot
 
 **Migration:**
 - Move local spoiler images from `<externalStorageDir>/GeocachePhotos/` to `<externalStorageDir>/cgeo/GeocachePhotos/`
+
+
+
+## Folder where photos taken in c:geo are saved
+
+When taking a photo with c:geo while using the photo attachment function in c:geo cache logging, the photo is saved to  
+`???`.
+This should also be stored in `<externalStorageDir>/cgeo/LogPhotos/`
