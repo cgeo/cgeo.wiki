@@ -10,15 +10,15 @@ We discussed to keep dbOnSd settings because otherwise some users would not be a
 - on `<externalStorageDir>/.cgeo/` move database file to `<externalStorageDir>/cgeo/databases/`
 
 ## Additional data for caches
-We would like to move cache data to a subdirectory "cache". Furthermore users request not to store cache data on the emulated internal sdcard but on the real sdcard. With Android 4.4+ we are only allowed to store in an application specific directory. So we should have 3 options:
+We would like to move cache data to a subdirectory "GeocacheData". Furthermore users request not to store cache data on the emulated internal sdcard but on the real sdcard. With Android 4.4+ we are only allowed to store in an application specific directory. So we should have 3 options:
 
-- `<externalStorageDir>/cgeo/cache/` (default, emulated sdcard, removable sd on some devices, kept on uninstall, `getExternalStorageDirectory()`)
-- `<Context.getExternalCacheDirs()>/cache/` (choice in settings, removed on uninstall)
-- `/data/data/cgeo.geocaching/cache/` (fallback if neither emulated nor real sdcard is available)
+- `<externalStorageDir>/cgeo/GeocacheData/` (default, emulated sdcard, removable sd on some devices, kept on uninstall, `getExternalStorageDirectory()`)
+- `<Context.getExternalCacheDirs()>/GeocacheData/` (choice in settings, removed on uninstall)
+- `/data/data/cgeo.geocaching/GeocacheData/` (fallback if neither emulated nor real sdcard is available)
 
 **Migration**
-- Move `<externalStorageDir>/.cgeo/` (without db and backup) to `<externalStorageDir>/cgeo/cache/`
-- Move `/data/data/cgeo.geocaching/` (without db) to `/data/data/cgeo.geocaching/cache/`
+- Move `<externalStorageDir>/.cgeo/` (without db and backup) to `<externalStorageDir>/cgeo/GeocacheData/`
+- Move `/data/data/cgeo.geocaching/` (without db) to `/data/data/cgeo.geocaching/GeocacheData/`
 
 ## Backup
 We discussed to move backups from `<externalStorageDir>/.cgeo/` to the visible directory `<externalStorageDir>/cgeo/backup/`.
