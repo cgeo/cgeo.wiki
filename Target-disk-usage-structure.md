@@ -16,7 +16,7 @@ We discussed to keep dbOnSd settings because otherwise some users would not be a
 - `<2>/databases/` (isDbOnSd setting, emulated sdcard, removable sd on some devices, removed on uninstall)
 
 **Migration:**
-- on `<legacy>/data` move database file to `<2>/databases/data`
+- on `<3>/.cgeo/data` move database file to `<2>/databases/data`
 
 ## Additional data for caches
 We would like to move cache data to a subdirectory "GeocacheData". Furthermore users request not to store cache data on the emulated internal sdcard but on the real sdcard. With Android 4.4+ we are only allowed to store in an application specific directory. So we should have 3 options:
