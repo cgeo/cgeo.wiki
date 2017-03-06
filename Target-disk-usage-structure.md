@@ -26,7 +26,7 @@ We would like to move cache data to a subdirectory "GeocacheData". Furthermore u
 - `<1>/GeocacheData/` (fallback if neither emulated nor real sdcard is available)
 
 **Migration**
-- Move `<legacy>` (with geocache data dir pattern) to `<2>/GeocacheData/`
+- Move `<3>/.cgeo` (with geocache data dir pattern) to `<2>/GeocacheData/`
 - Move `<1>` (with geocache data dir pattern) to `<1>/GeocacheData/`
 
 ## Backup
