@@ -113,11 +113,10 @@ The mainline F-Droid repository, need to be triggered to publish the latest rele
 
 ### Special for legacy release
 
-Make sure you manually adapt ```android:versionCode``` and ```android:versionName``` according to the desired version code/name for release before building the legacy-release. 
-When building from the ```cgeo-legacy``` branch the CI environment will not modify them (like it is done automatically when building other branches).
-
 We made the following agreement (for the time being) for legacy releases:
 
 ```android:versionCode``` should just be increased by 1 (to make sure the version code is lower than the non-legacy release version)
 
 ```android:versionName``` should contain the date of the release and the addition ```-legacy``` (e.g. 2014.06.12-legacy)
+
+Setting ```android:versionCode``` and ```android:versionName``` is done on the CI server as parameters for the build job. The data in ```AndroidManifest.xml``` is overwritten while building on CI.
