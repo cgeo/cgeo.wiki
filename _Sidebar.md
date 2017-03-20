@@ -5,6 +5,7 @@ Development
  * [[How to do a bugfix|How-to-get-a-bug-fix-into-the-release]]
  * [[Translation|Translation-(L18N)]]
  * [[Release Preparation|Prepare-a-release]]
+   * [[Checklist for releases|Checklist-for-release-process]]
  * [[Playstore app description|App-description-for-PlayStore]]
    * [[Calendar Plugin|Calendar-Plugin-description-for-PlayStore]]
    * [[Contacts Plugin|Contacts-Plugin-description-for-PlayStore]]
