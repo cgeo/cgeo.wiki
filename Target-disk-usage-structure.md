@@ -3,11 +3,13 @@ This is a suggestion of new directory structure from issue #4963, #4964 and #495
 ## General Android Directories
 Used Android directories:
 
-1. Context.getFilesDir(): e.g. `/data/data/cgeo.geocaching`
-2. Context.getExternalFilesDir(null): e.g. `/sdcard/Android/data/cgeo.geocaching/files`
-3. Environment.getExternalStorageDirectory(): e.g. `/sdcard`
-4. Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES): e.g. `/sdcard/Pictures`
-5. Context.getExternalFilesDirs(null)[1+]: e.g. `/sdcard-XXX/Android/data/cgeo.geocaching/files`
+| **#** | **Logical Name** | **Example(s)**                                    | **Android API**                                                               | **User Accessible** | **Delete on uninstall** |
+|-------|------------------|------------------------------------------------|-------------------------------------------------------------------------------|---------------------|-------------------------|
+| 1     | System Internal  | /data/data/cgeo.geocaching                     | Context.getFilesDir()                                                         | -                   | x                       |
+| 2     | Internal Storage | /sdcard/Android/data/cgeo.geocaching/files, /storage/emulated/0/Android/data/cgeo.geocaching/files, /mnt/sdcard/Android/data/cgeo.geocaching/files   | Context.getExternalFilesDir(null)                                             | x                   | x                       |
+| 3     | External Storage | /sdcard/cgeo                                   | Environment.getExternalStorageDirectory() + "cgeo"                            | x                   | -                       |
+| 4     | Pictures         | /sdcard/Pictures/cgeo                          | Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES) | x                   | -                       |
+| 5     | External SD Card | /storage/extSdCard/Android/data/cgeo.geocaching/files, /storage/sdcard1/Android/data/cgeo.geocaching/files | Context.getExternalFilesDirs(null)[1+]                                        | x                   | x                       |
 
 ## Database
 We discussed to keep dbOnSd settings because otherwise some users would not be able to use c:geo anymore. So there will be 2 options:
