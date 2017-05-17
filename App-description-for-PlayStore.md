@@ -659,7 +659,7 @@ c:geo是一个既简单易用又功能强大的geocaching客户端，它还提�
 搜索并且发现trackable，管理你自己的trackable清单并且在发布日志时将trackable放置到cache中。
 
 在PlayStore上的评论将不会被回复！如果您在安装和使用c:geo时发现问题，请到我们的FAQ论坛上寻找答案。如果仍然有问题，请通过邮件寻求帮助。
-希望了解c:geo所需权限的详情和原因，请到http://www.cgeo.org获得解释。
+希望了解c:geo所需权限的详情和原因，请到 http://www.cgeo.org 获得解释。
 
 ---
 - Published english, french, swedish on 08.01.2013
