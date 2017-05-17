@@ -633,6 +633,34 @@ Dacă ai probleme în continuare, contactează suportul tehnic prin email.
 Dacă doreşti să afli de ce are nevoie c:geo de permisiunile cerute, te rugăm să accesezi http://www.cgeo.org pentru explicaţii.
 
 
+## Chinese 中文:
+
+c:geo ~ 一起来寻宝吧！
+
+c:geo是一个开源的，全功能的，随走随用的geocaching.com客户端（非官方），它也提供对其他geocaching平台（例如：Opencaching）的基本支持。c:geo没有对浏览器或导出的特殊需求，请直接下载安装使用即可。
+
+主功能介绍：
+•	在实时地图上浏览Cache
+•	使用Google地图或OpenStreet地图
+•	提供多种搜索规则
+•	在线或离线进行日志更新
+•	在设备上保存cache的详细信息
+•	新建或者管理waypoints
+•	提供指南针导航，地图导航或者转入其他应用导航
+•	导入或导出GPX文件
+•	对trackable的全面支持
+•	包括离线地图在内的离线功能支持
+
+c:geo是一个既简单易用又功能强大的geocaching客户端，它还提供了很多额外的功能。只要你已经有了一个geocaching.com的账号或者其他geocaching平台（例如：Opencaching）的账号，你就可以马上开始使用。请使用实时地图或者使用搜索功能来找到cache。
+提供多种方式导航到cache或waypoints，包括指南针导航，地图导航或者将位置推送给各种三方应用（例如Radar，Google导航，StreetView，Locus，Navigon，Sygic等等）。
+
+从geocaching.com直接获取到的cache信息可以存储在设备上，也可以通过GPX文件导入获得cache信息，从而做到任意时刻信息可用。你可以在不同的列表中管理你的本地cache，可以根据自己的需要进行排序和筛选。在没有互联网连接的情况下（比如漫游时），依然可以使用本地cache和离线地图或者静态地图来找到它。日志可以在联网时进行发布，可以离线存储在本地用于之后的发布也可以通过野外记录导出。
+
+搜索并且发现trackable，管理你自己的trackable清单并且在发布日志时将trackable放置到cache中。
+
+在PlayStore上的评论将不会被回复！如果您在安装和使用c:geo时发现问题，请到我们的FAQ论坛上寻找答案。如果仍然有问题，请通过邮件寻求帮助。
+希望了解c:geo所需权限的详情和原因，请到http://www.cgeo.org获得解释。
+
 ---
 - Published english, french, swedish on 08.01.2013
 - Published dutch on 09.01.2013
@@ -650,3 +678,4 @@ Dacă doreşti să afli de ce are nevoie c:geo de permisiunile cerute, te rugăm
 - Russian published on 01.12.2015
 - Romanian added on 06.12.2015
 - Romanian published on 06.12.2015
+- Romanian added on 17.05.2017
