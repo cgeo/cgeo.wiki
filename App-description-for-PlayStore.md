@@ -678,4 +678,4 @@ c:geo是一个既简单易用又功能强大的geocaching客户端，它还提�
 - Russian published on 01.12.2015
 - Romanian added on 06.12.2015
 - Romanian published on 06.12.2015
-- Romanian added on 17.05.2017
+- Chinese added on 17.05.2017
