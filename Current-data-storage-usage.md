@@ -1,7 +1,8 @@
-Currently c:geo is using the device disk space as follows:
 
 **Note:
-The information below might be incomplete or incorrect in some parts. Please reread and correct it based on the code!**
+This information is outdated!**
+
+Currently c:geo is using the device disk space as follows:
 
 ### 1. Database  
 
