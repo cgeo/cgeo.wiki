@@ -23,9 +23,5 @@ Usage
 Technical documentation
  * [[Heading]]
  * [[GPS low power mode|Low-power-mode]]
- * [[Data storage of c:geo|Data-storage-structure-of-c:geo]]
-   * [[DB Schema|db-schema]]
-   * [[Current Situation|Current-data-storage-usage]]
-   * [[Current Problems|Current-problems]]
-   * [[Ideas and Migration Steps|Ideas-and-Migration-steps]]
-   * [[Disk Usage Structure|Disk-usage-structure]]
+ * [[DB Schema|db-schema]]
+ * [[Disk Usage Structure|Disk-usage-structure]]
