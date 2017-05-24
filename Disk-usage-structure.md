@@ -1,4 +1,4 @@
-This is a suggestion of new directory structure from issue #4963, #4964 and #4957.
+This is the new directory structure from issue #4963, #4964 and #4957.
 
 ## General Android Directories
 Used Android directories:
