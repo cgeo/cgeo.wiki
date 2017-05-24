@@ -28,4 +28,4 @@ Technical documentation
    * [[Current Situation|Current-data-storage-usage]]
    * [[Current Problems|Current-problems]]
    * [[Ideas and Migration Steps|Ideas-and-Migration-steps]]
-   * [[Target Structure|Target-disk-usage-structure]]
+   * [[Disk Usage Structure|Disk-usage-structure]]
