@@ -1,3 +1,5 @@
+**OUTDATED**
+
 The different data saved by c:geo should first of all be assigned to those two categories as follows:
 
 1. Data which needs to be accessed by the user outside of c:geo:  
