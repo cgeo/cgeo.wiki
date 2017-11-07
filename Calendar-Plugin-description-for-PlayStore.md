@@ -165,7 +165,7 @@ c:geo用プラグインが要求するアクセス許可については http://w
 
 Translated name for the app: c:geo - additif agenda
 
-Ceci est un additif (plugin) poour c:geo, une application de geocaching libre et gratuite. Il ne fonctionnera que si l'application c:geo est installée et permet d'ajouter des "caches événements" à votre calendrier personnel.
+Ceci est un additif (plugin) pour c:geo, une application de geocaching libre et gratuite. Il ne fonctionnera que si l'application c:geo est installée et permet d'ajouter des "caches événements" à votre calendrier personnel.
 
 Utilisation : Si vous ouvrez une "cache événement" dans c:geo, ouvrez le menu et sélectionnez "Ajouter à l'agenda". Un nouveau rendez-vous à la date et à l'heure de la "cache événement" sera créé dans votre calendrier.
 
@@ -213,7 +213,7 @@ Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš pr
 
 Pokud Tě zajímá, proč tento doplněk pro c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org, kde je vše vysvětleno.
 
-###Danish:
+### Danish:
 
 Translated name for the app: c:geo - Kalender
 
