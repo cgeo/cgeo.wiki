@@ -1,3 +1,5 @@
+# Translation oboselte as the calendar plugin was depublished meanwhile and the functionality included into the main c:geo app.
+
 # Calendar Plugin description for PlayStore
 
 This page contains the description text we use in PlayStore to describe the c:geo calendar plugin.
