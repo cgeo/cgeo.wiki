@@ -679,3 +679,4 @@ c:geo是一个既简单易用又功能强大的geocaching客户端，它还提�
 - Romanian added on 06.12.2015
 - Romanian published on 06.12.2015
 - Chinese added on 17.05.2017
+- Chinese published (under zh-CN, zh-TW, zh-HK) on 20.02.2018
