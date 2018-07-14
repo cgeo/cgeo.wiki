@@ -1,8 +1,8 @@
 * start with this two pages: [github set up](http://help.github.com/win-set-up-git/) and [fork a repo](http://help.github.com/fork-a-repo/). Just do the fork online!
     * set up: Attention: you don't have to remove your .ssh directory, you can use your existing keys
-    * Step 3 is `git remote add upstream git@github.com:c-geo/c-geo-opensource.git`
+    * Step 3 is `git remote add upstream git@github.com:cgeo/cgeo.git`
     * _origin_ is the fork on github (your remote repo on github)
-    * _upstream_ is the c-geo main repo
+    * _upstream_ is the cgeo main repo
 * refresh the code on your computer with the newest developments:
     * `git pull upstream master`
     * If you already have local changes preventing the merge, there are mainly two options:  
@@ -16,9 +16,9 @@
     * `git commit -a` - give a comment in the opened file
     * `git push origin <branchname>`
 * Pull Request: request that your commit will be merged into the master branch. Easiest way would be:
-    * open https://github.com/cgeo/c-geo-opensource
+    * open https://github.com/cgeo/cgeo
     * click "Pull Request"
-    * left side (base repo): choose cgeo/c-geo-opensource, master
+    * left side (base repo): choose cgeo/cgeo, master
     * right side (head repo): choose your fork repo, <branchname>
     * fill out form and submit pull request
 
