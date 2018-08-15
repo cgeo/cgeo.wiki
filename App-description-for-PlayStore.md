@@ -8,12 +8,11 @@ Just edit this page and add new languages at the end.
 
 c:geo ~ Let's find some geocaches!
 
-c:geo is an open source, full-featured, always ready-to-go client for geocaching.com (unofficial) and offers basic support for other geocaching platforms (like Opencaching).
-It does not require a web browser or exports - just download and start right away.
+c:geo is an open source, full-featured, always ready-to-go unofficial client for geocaching.com and offers basic support for other geocaching platforms (such as Opencaching). It does not require a web browser or exports - just install it and start right away. 
 
 Main features:
 - View caches on a Live Map 
-- Use Google Maps or OpenStreet Maps
+- Use Google Maps or OpenStreetMaps
 - Search for caches by various criteria 
 - Log your finds online or offline
 - Store cache information on your device
@@ -22,7 +21,6 @@ Main features:
 - Import/Export GPX files 
 - Full support for trackables
 - Offline caching functions including offline maps
-
 
 c:geo is a simple to use but powerful geocaching client with a lot of additional features. All you need to get started is an existing account on geocaching.com or another geocaching platform (like Opencaching).
 Find caches using the live map or by using one of the many search functions.
@@ -36,14 +34,10 @@ Logs can be posted online or stored offline for later submission or exported via
 
 Search and discover trackables, manage your trackable inventory and drop a Trackable while posting a cache log.
 
-
-Comments in PlayStore can not be answered!
-If you have problems installing or using c:geo please first have a look at our FAQ:
-http://faq.cgeo.org
+If you have problems installing or using c:geo please first have a look at our FAQ (https://faq.cgeo.org) or consult the user guide (https://manual.cgeo.org).
 If there are still problems, contact support via email.
 
-
-If you would like to know why c:geo needs the permissions requested, please check http://www.cgeo.org for an explanation.
+If you would like to know why c:geo needs the permissions requested, please check https://www.cgeo.org for an explanation.
 
 
 ## French:
