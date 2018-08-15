@@ -208,15 +208,15 @@ Belangrijkste eigenschappen:
 
 c:geo is een simpele maar krachtige geocaching-cliënt met veel extra functionaliteiten. Het enige dat nodig is om te beginnen, is een account op geocaching.com. Zoek caches met behulp van de live-map of door gebruik te maken van de vele zoekmogelijkheden.
 
-Navigeer naar een cache of waypoint met de ingebouwde kompas, de kaart of stuur de coördinaten door naar een andere app (zoals Radar, Google Navigation, StreetView, Locus, Navigon, Sygic en vele anderen).
+Navigeer naar een cache of waypoint met de ingebouwde kompas-functie, de kaart of stuur de coördinaten door naar een andere app (zoals Radar, Google Navigation, StreetView, Locus, Navigon, Sygic en vele anderen).
 
-Sla cache-informatie direct op uw apparaat op vanaf geocaching.com of via de GPX-import functionaliteit. Zo heeft u deze gegevens altijd beschikbaar. Opgeslagen caches kunnen op verschillende manieren beheerd worden en ze kunnen gefilterd en gesorteerd worden n.a.v. je wensen. Opgeslagen caches samen met offline kaarten of statische kaarten kunnen gebruikt worden om caches te zoeken zonder internetverbinding (bijv. bij roaming). Logs kunnen online geplaatst worden of offline om deze later te versturen of op te slaan als "Field note".
+Sla cache-informatie direct op je apparaat op vanaf geocaching.com of via de GPX-import functionaliteit. Zo heeft u deze gegevens altijd beschikbaar. Opgeslagen caches kunnen naar wens op verschillende manieren beheerd, gefilterd en gesorteerd worden. Opgeslagen caches kunnen samen met offline of statische kaarten gebruikt worden om caches te zoeken zonder internetverbinding (bijv. bij roaming). Logs kunnen online geplaatst worden of offline opgeslagen om deze later te versturen of op te slaan als "Field note".
 
-Zoek, markeer als bezocht, markeer als achtergelaten en beheer trackables als je een cache logt.
+Zoek en markeer trackables als ontdekt, beheer je trackables en drop een trackable bij het loggen van een cache.
 
-Opmerkingen in de PlayStore kunnen niet worden beantwoord. Bij problemen bij instaleren of gebruik van c:geo kijk dan eerst in de veelgestelde vragen: http://faq.cgeo.org . Als er dan nog steeds problemen zijn neem dan contact op via e-mail.
+Opmerkingen in de PlayStore kunnen niet worden beantwoord. Bij problemen met het installeren of gebruik van c:geo kijk dan eerst in de veelgestelde vragen: http://faq.cgeo.org. Als er dan nog steeds problemen zijn neem dan contact op via e-mail.
 
-Als je wil weten waarom c:geo de gevraagde rechten nodig heeft, kijk dan op http://www.cgeo.org voor een uitleg.
+Als je wil weten waarom c:geo de gevraagde machtigingen nodig heeft, kijk dan op http://www.cgeo.org voor uitleg.
 
 
 ## Polish:
