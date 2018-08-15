@@ -66,9 +66,9 @@ Enregistrez les informations associées aux caches directement depuis le geocach
 
 Recherchez et découvrez des objets "trackables", gérez votre inventaire et laissez-en derrière vous lorsque vous visitez des caches.
 
-Nous ne pourrons pas répondre à vos commentaires sur le Play store, mais n'hésitez pas à consulter notre foire aux questions sur http://faq.cgeo.org puis à nous contactez par email si vous rencontrez un problème à l'installation ou à l'utilisation de c:geo.
+Nous ne pourrons pas répondre à vos commentaires sur le Play store, mais n'hésitez pas à consulter notre foire aux questions sur https://faq.cgeo.org puis à nous contactez par email si vous rencontrez un problème à l'installation ou à l'utilisation de c:geo.
 
-Des explications sur les permissions de l'application c:geo sont disponibles sur le site http://www.cgeo.org.
+Des explications sur les permissions de l'application c:geo sont disponibles sur le site https://www.cgeo.org.
 
 ## German:
 
@@ -105,11 +105,11 @@ Suche Trackables und verwalte dein Trackables-Inventar direkt beim Schreiben ein
 
 Kommentare im PlayStore können leider nicht beantwortet werden!
 Wenn du Probleme bei der Installation oder Nutzung von c:geo hast, lies zuerst unsere FAQ:
-http://faq.cgeo.org
+https://faq.cgeo.org
 Wenn du immer noch Probleme hast, kontaktiere unseren Support per Mail.
 
 
-Wenn du wissen möchtest, warum c:geo die angeforderten Berechtigungen benötigt, findest du auf http://www.cgeo.org eine Erklärung.
+Wenn du wissen möchtest, warum c:geo die angeforderten Berechtigungen benötigt, findest du auf https://www.cgeo.org eine Erklärung.
 
 
 ## Swedish:
@@ -139,9 +139,9 @@ Spara information om en cache direkt från geocaching.com eller via importering 
 
 Sök och upptäck TB/trackables, hantera din samling eller lämna av en TB när du loggar en cache.
 
-Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: http://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
+Kommentarer på Play kan tyvärr inte besvaras! Läs gärna FAQn om du har problem med installationen eller användning: https://faq.cgeo.org Du är välkommen att kontakta support via email om du inte hittar svar på din fråga.
 
-Läs på http://www.cgeo.org om du undrar varför c:geo behöver de rättigheter som efterfrågas.
+Läs på https://www.cgeo.org om du undrar varför c:geo behöver de rättigheter som efterfrågas.
 
 ## Italian:
 
@@ -178,11 +178,11 @@ Cerca e scopri tracciabili, gestisci la lista degli oggetti che possiedi e depos
 
 I commenti sul PlayStore non potranno ricevere risposta!
 Se rilevi problemi installando o usando c:geo per cortesia prima dai un'occhiata alle nostre FAQ:
-http://faq.cgeo.org
+https://faq.cgeo.org
 Se continuerai a rilevare problemi, contatta il supporto tramite email.
 
 
-Se voui sapere come mai c:geo ha bisogno dei permessi di accesso, consulta la pagina http://www.cgeo.org per dettagli.
+Se voui sapere come mai c:geo ha bisogno dei permessi di accesso, consulta la pagina https://www.cgeo.org per dettagli.
 
 ## Dutch:
 
@@ -208,9 +208,9 @@ Sla cache-informatie direct op je apparaat op vanaf geocaching.com of via de GPX
 
 Zoek en markeer trackables als ontdekt, beheer je trackables en drop een trackable bij het loggen van een cache.
 
-Opmerkingen in de PlayStore kunnen niet worden beantwoord. Bij problemen met het installeren of gebruik van c:geo kijk dan eerst in de veelgestelde vragen: http://faq.cgeo.org. Als er dan nog steeds problemen zijn neem dan contact op via e-mail.
+Opmerkingen in de PlayStore kunnen niet worden beantwoord. Bij problemen met het installeren of gebruik van c:geo kijk dan eerst in de veelgestelde vragen: https://faq.cgeo.org. Als er dan nog steeds problemen zijn neem dan contact op via e-mail.
 
-Als je wil weten waarom c:geo de gevraagde machtigingen nodig heeft, kijk dan op http://www.cgeo.org voor uitleg.
+Als je wil weten waarom c:geo de gevraagde machtigingen nodig heeft, kijk dan op https://www.cgeo.org voor uitleg.
 
 
 ## Polish:
@@ -248,11 +248,11 @@ Szukaj i odkrywaj przedmioty podróżne, zarządzaj swoim inwentarzem i zostawia
 
 Nie można odpowiadać na komentarze w PlayStore!
 Jeśli masz problemy z instalacją lub używaniem c:geo najpierw spójrz na nasz FAQ:
-http://faq.cgeo.org
+https://faq.cgeo.org
 Jeśli wciąż masz problemy, skontaktuj się z zespołem wsparcia przez email.
 
 
-Jeśli chcesz dowiedzieć się dlaczego c:geo prosi o pozwolenia, wyjaśnienia znajdziesz na http://www.cgeo.org.
+Jeśli chcesz dowiedzieć się dlaczego c:geo prosi o pozwolenia, wyjaśnienia znajdziesz na https://www.cgeo.org.
 
 ## Hungarian:
 
@@ -289,11 +289,11 @@ Keress és fedezz fel nyomonkövethető tárgyakat (Travel bug, Geocoin, stb.), 
 
 A Google Playen lévő kommentekre sajnos nincs módunk válaszolni!
 Ha problémáid vannak a c:geo telepítésével vagy használatával, kérünk először olvast el a GYIK-et:
-http://faq.cgeo.org
+https://faq.cgeo.org
 Ha továbbra is fennáll a problémád küldj egy emailt a supportnak.
 
 
-Ha kíváncsi vagy miért van a c:geo-nak szüksége az igényelt engedélyekre itt találsz magyarázatot: http://www.cgeo.org 
+Ha kíváncsi vagy miért van a c:geo-nak szüksége az igényelt engedélyekre itt találsz magyarázatot: https://www.cgeo.org 
 
 
 ## Japanese:
@@ -330,10 +330,10 @@ geocaching.comからキャッシュ情報を直接デバイスに保存するこ
 
 
 Playストアではコメントに返事ができません!
-c:geoのインストール時や使っていて問題があったら最初にFAQ: http://faq.cgeo.org (英語)をご覧ください。
+c:geoのインストール時や使っていて問題があったら最初にFAQ: https://faq.cgeo.org (英語)をご覧ください。
 それでも問題が解決しなければサポートにメールで連絡ください(英語、ドイツ語、フランス語かスロベニア語でお願いします)。
 
-c:geoが要求するアクセス許可については http://www.cgeo.org でご確認ください。
+c:geoが要求するアクセス許可については https://www.cgeo.org でご確認ください。
 
 
 ## Portuguese:
@@ -364,10 +364,10 @@ Guarda informações de caches no teu dispositivo directamente de geocaching.com
 Procura e descobre trackables, gere o teu inventário de trackables e deixa um trackable enquanto registas uma cache.
 
 
-Comentários na Play Store não podem ser respondidos! Se tiveres algum problema a instalar ou usar o c:geo, por favor consulta o nosso FAQ: http://faq.cgeo.org Se o problema persistir, contacta-nos via email.
+Comentários na Play Store não podem ser respondidos! Se tiveres algum problema a instalar ou usar o c:geo, por favor consulta o nosso FAQ: https://faq.cgeo.org Se o problema persistir, contacta-nos via email.
 
 
-Se quiseres saber porque é que o c:geo necessita as permissões pedidas, consulta http://www.cgeo.org para uma explicação.
+Se quiseres saber porque é que o c:geo necessita as permissões pedidas, consulta https://www.cgeo.org para uma explicação.
 
 
 ## Czech:
@@ -389,7 +389,7 @@ HLAVNÍ FUNKCE:
 - Offline kešování, včetně offline map, Logbooku, Listingu...
 - Plně v češtině
 - Bez reklam
-- Možnost stahování keší přímo z PC skrze doplněk pro webový prohlížeč (http://send2.cgeo.org/)
+- Možnost stahování keší přímo z PC skrze doplněk pro webový prohlížeč (https://send2.cgeo.org/)
 
 c:geo je lehce použitelný a vysoce účinný geocachingový klient s mnoha pokročilými funkcemi. Vše co potřebuješ je účet na Geocaching.com. Keše si pak můžeš najít přes Aktivní mapu nebo pomocí mnoha vyhledávacích funkcí.
 
@@ -401,9 +401,9 @@ Vyhledej a objev sledovatelné předměty, spravuj svůj inventář a zaloguj je
 
 
 
-Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: http://faq.cgeo.org. Pokud máš i tak problémy, napiš nám email.
+Dotazy v komentářích v Obchodu Play nemohou být zodpovězeny! Pokud máš problémy s instalací nebo používáním c:gea, mkrni nejdřív na naše FAQ: https://faq.cgeo.org. Pokud máš i tak problémy, napiš nám email.
 
-Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na http://www.cgeo.org, kde je vše vysvětleno.
+Pokud Tě zajímá, proč c:geo vyžaduje určitá oprávnění, koukni na https://www.cgeo.org, kde je vše vysvětleno.
 
 
 ## Catalan:
@@ -433,9 +433,9 @@ Deseu la informació dels catxés al dispositiu directament des de geocaching.co
 
 Podeu cercar i descobrir traçables, gestionar el vostre inventari de traçables i deixar un traçable en publicar el registre d'un catxé.
 
-Els comentaris al PlayStore no es poden contestar. Si teniu problemes amb la instal·lació o amb l'ús del c:geo, primer feu una ullada a les nostres preguntes freqüents: http://faq.cgeo.org. Si després encara teniu problemes, podeu aconseguir ajut contactant a través del correu electrònic.
+Els comentaris al PlayStore no es poden contestar. Si teniu problemes amb la instal·lació o amb l'ús del c:geo, primer feu una ullada a les nostres preguntes freqüents: https://faq.cgeo.org. Si després encara teniu problemes, podeu aconseguir ajut contactant a través del correu electrònic.
 
-Si voleu saber per què el c:geo necessita els permisos sol·licitats podeu visitar http://www.cgeo.org on podreu trobar l'explicació.
+Si voleu saber per què el c:geo necessita els permisos sol·licitats podeu visitar https://www.cgeo.org on podreu trobar l'explicació.
 
 ## Danish
 
@@ -466,9 +466,9 @@ Gem oplysninger om geocacher på din enhed direkte fra geocaching.com eller impo
 
 Du kan søge efter og opdage trackables, organisere dine lister med trackables og lægge en trackable når du logger en geocache.
 
-Kommentarer i Play Store bliver ikke besvaret! Hvis du har problemer med at installere eller bruge c:geo, så læs venligst først vores FAQ på http://faq.cgeo.org. Hvis det ikke lykkes dig at løse dit problem, kan du kontakte vores support via email.
+Kommentarer i Play Store bliver ikke besvaret! Hvis du har problemer med at installere eller bruge c:geo, så læs venligst først vores FAQ på https://faq.cgeo.org. Hvis det ikke lykkes dig at løse dit problem, kan du kontakte vores support via email.
 
-Hvis du gerne vil vide hvorfor c:geo har brug for de tilladelser, der anmodes om, kan du finde en forklaring på http://www.cgeo.org.
+Hvis du gerne vil vide hvorfor c:geo har brug for de tilladelser, der anmodes om, kan du finde en forklaring på https://www.cgeo.org.
 
 ## Latvian
 
@@ -496,9 +496,9 @@ Saglabājiet slēpņa informāciju ierīcē tieši no geocaching.com, kā arī, 
 
 Meklējiet un atklājiet ceļotājus, pārvaldiet savu inventāru un nometiet ceļotāju brīdī, kad reģistrējat.
 
-Uz komentāriem PlayStore netiks sniegtas atbildes! Ja Jums ir problēmas, instalējot vai izmantojot c:geo, lūdzu, vispirms apskatīt mūsu FAQ: http://faq.cgeo.org Ja joprojām ir problēmas, sazinieties ar atbalstu pa e-pastu.
+Uz komentāriem PlayStore netiks sniegtas atbildes! Ja Jums ir problēmas, instalējot vai izmantojot c:geo, lūdzu, vispirms apskatīt mūsu FAQ: https://faq.cgeo.org Ja joprojām ir problēmas, sazinieties ar atbalstu pa e-pastu.
 
-Ja jūs vēlaties zināt, kāpēc c:geo ir nepieciešams prasīt atļauju, lūdzu, pārbaudiet http://www.cgeo.org paskaidrojumam.
+Ja jūs vēlaties zināt, kāpēc c:geo ir nepieciešams prasīt atļauju, lūdzu, pārbaudiet https://www.cgeo.org paskaidrojumam.
 
 ## Español:
 
@@ -538,11 +538,11 @@ Puedes buscar y descubrir rastreables; gestionar tu inventario de rastreables, y
 
 ¡Los comentarios en la PlayStore no se pueden contestar!
 Si tienes algún problema al instalar o al usar c:geo, por favor lee primero nuestras Preguntas Frecuentes:
-http://faq.cgeo.org
+https://faq.cgeo.org
 Si aún así continúa el problema, contacta con nosotros vía email.
 
 
-Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a http://www.cgeo.org para ver la explicación.
+Si deseas saber por qué c:geo necesita los permisos solicitados, por favor ve a https://www.cgeo.org para ver la explicación.
 
 ## Русский:
 
@@ -579,10 +579,10 @@ c:geo это простой, но функциональный клиент дл
 
 Комментарии на Google Play останутся без ответа!
 Если у вас есть проблемы с установкой или использованием c:geo, пожалуйста, сначала прочитайте FAQ:
-http://faq.cgeo.org
+https://faq.cgeo.org
 Если проблема не решена, свяжитесь с нами по e-mail.
 
-Если вы хотите знать, зачем c:geo то или иное разрешение, зайдите на http://www.cgeo.org для объяснения.
+Если вы хотите знать, зачем c:geo то или иное разрешение, зайдите на https://www.cgeo.org для объяснения.
 
 
 ## Romanian:
@@ -620,11 +620,11 @@ Caută şi descoperă obiecte călătoare (trackables), gestionează-ţi inventa
 
 La comentariile din Magazinul Play nu se poate răspunde!
 Dacă ai probleme cu instalarea sau utilizarea aplicaţiei c:geo te rugăm să citeşti mai întâi întrebările frecvente (FAQ):
-http://faq.cgeo.org
+https://faq.cgeo.org
 Dacă ai probleme în continuare, contactează suportul tehnic prin email.
 
 
-Dacă doreşti să afli de ce are nevoie c:geo de permisiunile cerute, te rugăm să accesezi http://www.cgeo.org pentru explicaţii.
+Dacă doreşti să afli de ce are nevoie c:geo de permisiunile cerute, te rugăm să accesezi https://www.cgeo.org pentru explicaţii.
 
 
 ## Chinese 中文:
@@ -653,7 +653,7 @@ c:geo是一个既简单易用又功能强大的geocaching客户端，它还提�
 搜索并且发现trackable，管理你自己的trackable清单并且在发布日志时将trackable放置到cache中。
 
 在PlayStore上的评论将不会被回复！如果您在安装和使用c:geo时发现问题，请到我们的FAQ论坛上寻找答案。如果仍然有问题，请通过邮件寻求帮助。
-希望了解c:geo所需权限的详情和原因，请到 http://www.cgeo.org 获得解释。
+希望了解c:geo所需权限的详情和原因，请到 https://www.cgeo.org 获得解释。
 
 ---
 - Published english, french, swedish on 08.01.2013
