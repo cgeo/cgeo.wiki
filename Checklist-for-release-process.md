@@ -19,7 +19,7 @@ It can be used as a template to be inserted into a "Next release" issue on Githu
 - [ ] Trigger notification to status.cgeo.org via CI server once the release is available on Google Play
 - [ ] Post release info to Facebook 
 - [ ] Post release info to G+ 
-- [ ] Post release info to Twitter (via @SammysHP)
+- [ ] Post release info to Twitter
 
 ## Release checklist for staged release:
 
