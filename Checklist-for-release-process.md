@@ -40,7 +40,7 @@ In case of Go:
 - [ ] Trigger notification to status.cgeo.org via CI server a few hours after increasing the publish percentage
 - [ ] Post release info to Facebook 
 - [ ] Post release info to G+ 
-- [ ] Post release info to Twitter (via @SammysHP)
+- [ ] Post release info to Twitter 
 
 In case of NoGo:
 - [ ] Stop publish on Google Play
