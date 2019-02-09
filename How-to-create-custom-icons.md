@@ -3,6 +3,8 @@ Sometimes we may need an icon that is not available from the Android sources. Th
 ## Find some icons
 Don't try to create something from scratch. There is enough out there, which has suitable licenses. Even just googling "map layer icon" will return matching images.
 
+The [google material web page](https://material.io/tools/icons/) presents many icons licensed by "Apache license version 2.0".
+
 Make sure the selected icon can be used (CC license, freeware or the like) and has transparency.
 
 ## Convert to action bar icon
