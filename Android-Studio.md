@@ -1,6 +1,9 @@
-Android Studio (or IntelliJ IDEA)
+Make sure to use Java 8 (JDK) for your IDE and build process. 
+Android Studio will download Open JDK automatically during setup.
 
-* Install git first. (Windows users may want to look here: https://gitforwindows.org/)
+Install git. Windows users may want to look here: https://gitforwindows.org/.
+
+**Android Studio (or IntelliJ IDEA)**
 
 * Install Android Studio from https://developer.android.com/sdk/index.html.
 
