@@ -1,4 +1,7 @@
 Development
+ * [[Development Environment|IDE]]
+   * [[Android Studio |Android-studio]]
+   * [[Eclipse (old) |Eclipse]]
  * [[Coding Conventions|Coding-Conventions]]
  * [[Git Introduction|git-beginners]]
  * [[Creating custom Android icons|How-to-create-custom-icons]]
