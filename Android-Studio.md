@@ -1,5 +1,5 @@
 Make sure to use Java 8 (JDK) for your IDE and build process. 
-Android Studio will download Open JDK automatically during setup.
+Android Studio will download OpenJDK automatically during setup.
 
 Install git. Windows users may want to look here: https://gitforwindows.org/.
 
@@ -9,9 +9,7 @@ Install git. Windows users may want to look here: https://gitforwindows.org/.
 
 * On first start, follow the setup wizard using default options.
 
-* When asked what project to start with, configure git first (set path to git executable), then choose to clone a project from version control, and choose github afterwards. Enter "https://github.com/cgeo/cgeo" (*) as base URL and supply your credentials.
-
-* (*) If you plan to actively contribute, use the path to your fork of c:geo instead
+* When asked what project to start with, configure git first (set path to git executable), then choose to clone a project from version control, and choose github afterwards. Enter `https://github.com/cgeo/cgeo` as base URL and supply your credentials. If you plan to actively contribute, use the path to your fork of c:geo instead.
 
 * Android Studio should detect that gradle is used for building cgeo. If it complains that this is not a gradle project, then close the project. Choose "Import project" and select the build.gradle or settings.gradle in the root directory of the git repository.
 
