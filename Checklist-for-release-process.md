@@ -15,7 +15,6 @@ It can be used as a template to be inserted into a "Next release" issue on Githu
 - [ ] Tag the release on Github
 - [ ] Publish the release on Github including upload of ```cgeo-release.apk``` to Github
 - [ ] Publish release on F-Droid 
-- [ ] Rename/Create milestones on Github
 - [ ] Trigger notification to status.cgeo.org via CI server once the release is available on Google Play
 - [ ] Post release info to Facebook 
 - [ ] Post release info to Twitter
@@ -29,7 +28,6 @@ It can be used as a template to be inserted into a "Next release" issue on Githu
 - [ ] Upload and publish ```cgeo-release.apk``` to Google Play to xx% of users (staged release)
 - [ ] Tag the release on Github
 - [ ] Publish the release on Github including upload of ```cgeo-release.apk``` to Github
-- [ ] Rename/Create milestones on Github
 - [ ] Regularly check Google Play crash reports, support mail, etc. and react accordingly
 - [ ] Go/NoGo decision
 
