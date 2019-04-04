@@ -18,7 +18,6 @@ It can be used as a template to be inserted into a "Next release" issue on Githu
 - [ ] Rename/Create milestones on Github
 - [ ] Trigger notification to status.cgeo.org via CI server once the release is available on Google Play
 - [ ] Post release info to Facebook 
-- [ ] Post release info to G+ 
 - [ ] Post release info to Twitter
 
 ## Release checklist for staged release:
@@ -39,7 +38,6 @@ In case of Go:
 - [ ] Publish release on F-Droid 
 - [ ] Trigger notification to status.cgeo.org via CI server a few hours after increasing the publish percentage
 - [ ] Post release info to Facebook 
-- [ ] Post release info to G+ 
 - [ ] Post release info to Twitter 
 
 In case of NoGo:
