@@ -20,6 +20,11 @@ The only exception from this way of documenting the changes is needed when a new
 
 In fact, all releases are cut from the `release` branch. When we want to do a feature-full release, we first fast-forward the `release` branch to the head of the `master` branch. Note that since `release` is always merged back into `master`, we have a guarantee that merging `master` into `release` will result into a fast-forward operation.
 
+```
+$ git checkout release
+$ git merge --ff-only origin/master
+```
+
 Additionally, after merging `master` into `release`, the content of `changelog_master.xml` must be merged into `changelog_release.xml` then reset (all this in the `release` branch).
 
 ### Practical example
