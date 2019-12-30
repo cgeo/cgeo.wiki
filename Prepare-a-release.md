@@ -114,7 +114,6 @@ The mainline F-Droid repository, need to be triggered to publish the latest rele
 ### Update Github releases and milestones
 
 1. Create a new release on https://github.com/cgeo/cgeo/releases. Use the tag from above and upload the new APK file. This is important as we use the link https://github.com/cgeo/cgeo/releases/latest in our app, and this automatically points to the latest uploaded APK.
-1. Locate the [milestone](https://github.com/cgeo/cgeo/milestones) matching the branch used for this build, e.g. either the "master branch" or "release branch" milestone. Rename it to "YYYY.MM.DD" to indicate the release date (see [closed milestones](https://github.com/cgeo/cgeo/milestones?state=closed) for some examples). Create a new "master branch" or "release branch" milestone with a target date some time in the future. Move all open issues from the renamed milestone to the new milestone. Github will automatically show the renamed milestone as closed now, because it contains no open issues anymore.
 
 ### Special for legacy release
 
