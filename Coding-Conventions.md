@@ -17,6 +17,8 @@ cgeo.*
 
 android.*
 
+androidx.*
+
 java.*
 
 javax.*
