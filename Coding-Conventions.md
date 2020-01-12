@@ -26,6 +26,6 @@ javax.*
 everything else
 ```
 
-Static imports will go first.
+Static imports will go under the non static imports within the blocks.
 
 However, a file should not be modified solely for the purpose of fixing imports order.
