@@ -7,7 +7,6 @@ Development
  * [[Creating custom Android icons|How-to-create-custom-icons]]
  * [[How to do a bugfix|How-to-get-a-bug-fix-into-the-release]]
  * [[Translation|Translation-(L18N)]]
-   * [[Translation workflow|Translation-worklow]
  * [[Release Preparation|Prepare-a-release]]
    * [[Checklist for releases|Checklist-for-release-process]]
  * [[Playstore app description|App-description-for-PlayStore]]
