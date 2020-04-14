@@ -6,6 +6,8 @@ cgeo/cgeo uses English as source language. Thus all new strings need to be imple
 For localization into other languages we make use of [Crowdin](https://crowdin.com) as a collaboration platform for contribution of translations. This integration provides the localized strings back into to the cgeo/cgeo repository (e.g. to `/main/res/values-<android_language_code>/string*.xml`).
 Additionally arbitrary other files of the repository could optionally be included (such as changelogs, etc.) for localization. This is not in use at this moment.
 
+Some strings (e. g.: program names, URI, unit values) should not be translated. Those strings are to be stored in `/main/res/values/strings_not_translatable.xml` and marked with `translatable="false"`.
+
 This wiki article describes the workflow from/to Crowdin as well as the needed related actions on the cgeo/cgeo repository on Github.
 The last chapter describes the technical setup of the integration between our Github repository and Crowdin for future reference.
 
