@@ -53,7 +53,12 @@ The pull request needs to be reviewed and merged manually by a member of the tea
 After merging the changes of `l10n_master` into `master` the `l10n_master` branch needs to be deleted, to allow Crowdin to recreate it on the next push event based on current state of `master` and base the commits against the most current state (including the already merged translations). 
 The deletion of the `l10n_master` branch can be done easily during merge via the Github UI directly after merging the pull request (a delete button is shown). 
 
-## How to setup Crowdin integration
+## Translation to new languages
+
+Upon e.g. user request translation to new languages can be enabled as follows:
+1. Enable the target language on Crowdin, so that translation work can be started. Note: It should be checked, whether a remapping of the language code is required as Android might require another code than the standard code, which Crowdin uses. A language mapping can be defined in the Crowdin project settings.
+2. As soon as first translations to the new language are proofread, Crowdin will push them to Github.
+3. As the project rule is, that new languages shall only be included if they have a minimum of approx. 50% translations, the languages to be included are defined in `resConfigs` in `build.gradle`. This line needs to be adapted to include the new language.
 
 This chapter provides a short description of how the integration between Github and Crowdin was configured for this project for future reference. Individual members/contributors do **not** need to establish such integration individually.
 
