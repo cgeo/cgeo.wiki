@@ -58,7 +58,7 @@ The deletion of the `l10n_master` branch can be done easily during merge via the
 Upon e.g. user request translation to new languages can be enabled as follows:
 1. Enable the target language on Crowdin, so that translation work can be started. Note: It should be checked, whether a remapping of the language code is required as Android might require another code than the standard code, which Crowdin uses. A language mapping can be defined in the Crowdin project settings.
 2. As soon as first translations to the new language are proofread, Crowdin will push them to Github.
-3. As the project rule is, that new languages shall only be included if they have a minimum of approx. 50% translations, the languages to be included are defined in `resConfigs` in `build.gradle`. This line needs to be adapted to include the new language.
+3. As the project rule is, that new languages shall only be included if they have a minimum of approx. 50% translations, the languages to be included are defined in `resConfigs` in `build.gradle`. This line needs to be adapted to finally include the new language into the compiled app.
 
 ## How to setup Crowdin integration
 
