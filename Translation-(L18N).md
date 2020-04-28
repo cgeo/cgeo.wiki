@@ -60,6 +60,8 @@ Upon e.g. user request translation to new languages can be enabled as follows:
 2. As soon as first translations to the new language are proofread, Crowdin will push them to Github.
 3. As the project rule is, that new languages shall only be included if they have a minimum of approx. 50% translations, the languages to be included are defined in `resConfigs` in `build.gradle`. This line needs to be adapted to include the new language.
 
+## How to setup Crowdin integration
+
 This chapter provides a short description of how the integration between Github and Crowdin was configured for this project for future reference. Individual members/contributors do **not** need to establish such integration individually.
 
 Prerequisites:
