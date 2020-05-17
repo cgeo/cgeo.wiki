@@ -16,6 +16,7 @@ Development
  * [[c:geo notifications|Notification-system]]
  * [[Presenting a demo]]
  * [[Screen densities]]
+ * [[Playstore-statistics]]
 
 Usage
  * [[Creating offline maps|How-to-create-your-own-offline-maps]]
