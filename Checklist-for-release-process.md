@@ -7,7 +7,6 @@ It can be used as a template to be inserted into a "Next release" issue on Githu
 
 ## Release checklist for full release:
 
-- [ ] Check/Import incoming Translations from Crowdin
 - [ ] Check/Insert correct version name as headline in ```changelog-release.xml```
 - [ ] Build release on CI server
 - [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
