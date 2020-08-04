@@ -8,7 +8,7 @@ It can be used as a template to be inserted into a "Next release" issue on Githu
 ## Release checklist for full release:
 
 - [ ] Check/Insert correct version name as headline in ```changelog-release.xml``` 
-_(Be aware, that Github release tags always take the newest tagged commits as latest release, independently of its branch. So if you e.g. have to tag a release for legacy and normal release, make sure to change the changelog of the normal release as last step)_
+_(Be aware, that Github release tags always take the newest tagged commits as latest release, independently of its branch. So if you e.g. have to tag a release for legacy and normal release, make sure to change the changelog of the normal release as last step. If you only want to release a legacy version, you seem to have no solution to keep the normal release as "latest release" on Github...to be solved)_
 - [ ] Build release on CI server
 - [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
 - [ ] Upload and publish ```cgeo-release.apk``` to Google Play
