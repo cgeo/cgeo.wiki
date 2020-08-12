@@ -70,7 +70,7 @@ Prerequisites:
 
 Actions on Github:
 - In order to start the integration the Github user needs to have owner privileges on the repository. Crowdin will only allow setting up an integration for the repository owner. Therefore `cgeo-ci-bot` needs to be declared as member of the c:geo organization temporarily until the setup is completed. 
-- An access token for the user `cgeo-ci-bit` has to be generated in the Github user settings. This will be used on Crowdin to establish the communication link.
+- An access token for the user `cgeo-ci-bit` has to be generated in the Github user settings (settings: `repo, user, write:repo_hook`). This will be used on Crowdin to establish the communication link.
 
 Actions on Crowdin:
 - The integration can be set up in Project Settings - Integrations on Crowdin. Select the option to use an access token and provide the user access token derived for `cgeo-ci-bot`.
