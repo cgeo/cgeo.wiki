@@ -5,7 +5,7 @@ Development
  * [[Coding Conventions|Coding-Conventions]]
  * [[Git Introduction|git-beginners]]
  * [[Creating custom Android icons|How-to-create-custom-icons]]
- * [[How to do a bugfix|How-to-get-a-bug-fix-into-the-release]]
+ * [[How to do a release bugfix|How-to-get-a-bug-fix-into-the-release]]
  * [[Translation|Translation-(L18N)]]
  * [[Release Preparation|Prepare-a-release]]
    * [[Checklist for releases|Checklist-for-release-process]]
