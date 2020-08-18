@@ -8,19 +8,18 @@ Do you want to [[join the team]] of developers/tester of cgeo? We have a set of 
 
 If you are not used to git, don't fear, we have some guidelines for [[git beginners]]. When writing code for the project, you should know which branch to target, therefore please check [[how to get a bug fix into the release]].
 
-Some major ideas that will take some time to implement and therefore fall out of the category 'issue' are recorded here as [[Things To Do and Future Ideas]]. Please have a look at the [[Request-For-Comments]] page and leave your comments there.
-
-c:geo internationalization and localization are done at [Crowdin](https://crowdin.net/project/cgeo) and anyone can contribute.
+Some major ideas that will take some time to implement and therefore fall out of the category 'issue' are recorded here as [[Things To Do and Future Ideas]]. Please have a look at the [[Request-For-Co
+mments]] page and leave your comments there.
 
 ## Release time
 
 From time to time, we [[release a new version|Prepare a release]] on the PlayStore.
 
-## Translations used in PlayStore
+## Translations
 
-We use the wiki for coordination of the PlayStore translations. Contributions to those are always welcome. There are three pages:
-* [[App-description-for-PlayStore]]: This is the text we use on PlayStore to describe c:geo.
-* [[Contacts-Plugin-description-for-PlayStore]]: This is the text we use on PlayStore to describe the c:geo contacts plugin.
+Translation of the strings used in the c:geo app and plugins as well as the Playstore descriptions are handled via [Crowdin](https://crowdin.com/project/cgeo).
+
+The Crowdin integration is described here: [[Translation-(L18N)]].
 
 ## Notifications to the users
 
