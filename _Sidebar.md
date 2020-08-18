@@ -12,8 +12,6 @@ Development
  * [[Translation|Translation-(L18N)]]
  * [[Release Preparation|Prepare-a-release]]
    * [[Checklist for releases|Checklist-for-release-process]]
- * [[Playstore app description|App-description-for-PlayStore]]
-   * [[Contacts Plugin|Contacts-Plugin-description-for-PlayStore]]
  * [[Continuous Integration|Jenkins-configuration]]
    * [[BuildHive]]
  * [[c:geo notifications|Notification-system]]
