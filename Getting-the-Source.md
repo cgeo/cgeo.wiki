@@ -7,9 +7,10 @@ To check everything worked as expected:
 
 `>git remote -v`
 
-`  origin	https://github.com/<your_userid>/cgeo.git (fetch)`
-`  origin	https://github.com/<your_userid>/cgeo.git (push)`
-
+~~~
+  origin	https://github.com/<your_userid>/cgeo.git (fetch)
+  origin	https://github.com/<your_userid>/cgeo.git (push)
+~~~
 Specify a new remote upstream repository that will be synced with the fork:
 
 `>git remote add upstream https://github.com/cgeo/cgeo.git`
@@ -17,12 +18,12 @@ Specify a new remote upstream repository that will be synced with the fork:
 Check the response:
 
 `>git remote -v`
-
-`  origin	https://github.com/<your_userid>/cgeo.git (fetch)`
-`  origin	https://github.com/<your_userid>/cgeo.git (push)`
-`  upstream	https://github.com/cgeo/cgeo.git (fetch)`
-`  upstream	https://github.com/cgeo/cgeo.git (push)`
-
+~~~
+  origin	https://github.com/<your_userid>/cgeo.git (fetch)
+  origin	https://github.com/<your_userid>/cgeo.git (push)
+  upstream	https://github.com/cgeo/cgeo.git (fetch)
+  upstream	https://github.com/cgeo/cgeo.git (push)
+~~~
 As a next step, setup your API keys, as described [here](https://github.com/cgeo/cgeo/blob/master/README.md) under "API Key Installation".
 Once this is done, you can do your first Gradle Build in Android Studio:
 
