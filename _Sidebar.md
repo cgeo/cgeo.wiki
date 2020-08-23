@@ -7,6 +7,7 @@ Development
    * [[Eclipse (old) |Eclipse]]
  * [[Coding Conventions|Coding-Conventions]]
  * [[Git Introduction|git-beginners]]
+ * [[Getting the Source|Getting the Source]]
  * [[Creating custom Android icons|How-to-create-custom-icons]]
  * [[How to do a release bugfix|How-to-get-a-bug-fix-into-the-release]]
  * [[Translation|Translation-(L18N)]]
