@@ -46,6 +46,11 @@ You have to do this one time only to set up your development environment. You wi
     * If you want to use `ssh`: `git remote add upstream git@github.com:cgeo/cgeo.git`
     * If you want to use `https`: `git remote add upstream https://github.com/cgeo/cgeo.git`
 
+Optional initial settings:
+* For Windows: set Notepad++ as git editor instead of `vim`: `git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"`
+* For interactive rebase: set other message format (->esp includes author!): `git config --global rebase.instructionFormat "(%an <%ae>) %s"`  
+* Sets globally that every pull request is doing a rebase by default: `git config --global pull.rebase true`
+
 ## Working on an issue:
 
 On start:
