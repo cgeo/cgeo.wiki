@@ -35,6 +35,7 @@ You have to do this one time only to set up your development environment. You wi
   * **Fork** the cgeo repository:
     * Go to the cgeo project (https://github.com/cgeo/cgeo) and click `Fork` in the upper right.
     * For details see [fork a repo](http://help.github.com/fork-a-repo/). Just do the fork online!
+
 **On your local machine:**
 * make sure `git` is installed. See [github set up](http://help.github.com/win-set-up-git/) for details.
 * open a `git-bash` and navigate to your root development folder (e.g. `d:\dev`)
