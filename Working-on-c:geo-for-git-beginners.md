@@ -1,32 +1,50 @@
-This describes the development setup and workflow for c:geo for a git beginner audience. Git experts may choose different settings at one point or another of course
+This describes the development setup and workflow for c:geo for a git beginner audience. Git experts may choose different settings at one point or another of course.
+
+Note: The following examples in this guide assume that you have a GitHub user called **bruno**, your local c:geo repository is stored in a folder called **d:\dev\cgeo** and you want to develop something new for c:geo called **coolfeature**.
+
+## c:geo Standard development Workflow
+The standard workflow for working on c:geo uses a couple of assumptions / prerequisites:
+- You have forked the original c:geo repository (eg. in my case from `cgeo/cgeo` to `moving-bits/cgeo`) - see below in "Initial Setup of environment" section
+- Every work is done on a local copy of your fork.
+- You do not commit changes directly to the c:geo repo, but to your fork.
+- And then create a PR in c:geo using GitHub web page.
+
+The following tries to guide you through the different steps and names a couple of useful git commands. It assumes you are using a git command line tool, but most steps can be done using some sort of GUI (e.g. Android Studio) as well.
 
 ## Fundamentals: what is git, what is GitHub
-**git** is a version-control system. When installed locally, it manages the content of a root folder with all its files and (sub)folders as a so-called repository. Git is distributed, meaning that each installation manages its own repositories, but those repositories can be synced with each other. Basic concepts:
+**git** is a version-control system. When installed locally, it manages the content of a root folder with all its files and (sub)folders as a so-called repository. Git is distributed, meaning that each installation manages its own repositories, but those repositories can be synced with each other. Basic concepts are:
 * A **commit** is a set of changes to files (adding, modifying or deleting files) which moves the underlying repository from one version to the next. It can be seen like a transaction to the repository
 * A **branch** is a way to isolate different units of work in one repository from each other. A central branch called `master` contains the most up-to-date integrated state of the software. When you work on an issue, you will usually create a dedicated branch for it, work on it and at a later point merge it back to the `master`. By creating (`branch`) and switching (`checkout`) between branches you can also work in parallel on multiple issues within the same repository.
 * Repositories and branches are synchronized with each other using commands like `push`, `pull` and `rebase`. Since git is a distributed VCS this is very important.
 
-**GitHub** is a free cloud service to host remote git repositories. It is specifically designed to aid distributed software development projects like c:geo. It specifically adds to git a lot of very cool features:#
+**GitHub** is a free cloud service to host remote git repositories. It is specifically designed to aid distributed software development projects like c:geo. It adds to git a lot of very cool features:
 * **Git Management GUI**: since GitHub is in the cloud, you cannot use command line arguments like your local repositories. Thus a GUI is provided
 * **User Management**: GitHub adds the possibility to manage users for repositories, assigning roles and give permissions (e.g. to merge) only to specific people.
 * **Pull Requests**: instead of directly merging stuff into repositories, using PR a user can request that a change is merged. Around the PR concept, things like permission control, automated code checks and peer code reviews are taking place
 * **Lots of other project development tools** like issue tracker or a project wiki are provided as well
 
-## Standard workflow
-The standard workflow for working on c:geo uses a couple of assumptions / prerequisites:
-- You have forked the original c:geo repository (eg. in my case from `cgeo/cgeo` to `moving-bits/cgeo`) - see below in the "One time task for setting up your local environment" section
-- Every work is done on a local copy of your fork.
-- You do not commit changes directly to the c:geo repo, but to your fork.
-- And then create a PR in c:geo using GitHub web page.
+## Initial Setup of environment 
+You have to do this one time only to set up your development environment
 
-The following tries to guide you through the different steps and names a couple of useful git commands. It assumes you are using a git command line tool, but most steps can be done using some sort of GUI as well.
+* On GitHub
+  * create an account at GitHub
+  * If you want to use `ssh` later instead of `https` (optional but recommended): set up or check your ssh settings. See [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) for details  
+  * **Fork** the cgeo repository:
+    * Go to the cgeo project (https://github.com/cgeo/cgeo) and click `Fork` in the upper right.
+    * For details see [fork a repo](http://help.github.com/fork-a-repo/). Just do the fork online!
+* On your local machine
+  * make sure `git` is installed. See [github set up](http://help.github.com/win-set-up-git/) for details.
+  * open a `git-bash` and navigate to your root development folder (e.g. `d:\dev`)
+  * Clone your forked repo: 
+    * If you want to use `ssh`: `git clone git@github.com:bruno/cgeo.git` 
+    * If you want to use `https`: `git clone https://github.com/bruno/cgeo.git`
+  * (the last step automatically created the standard alias `origin` for this remote repository)
+  * Create alias `upstream` for the cgeo main repo: 
+    * If you want to use `ssh`: `git remote add upstream git@github.com:cgeo/cgeo.git`
+    * If you want to use `https`: `git remote add upstream https://github.com/cgeo/cgeo.git`
 
-## One time task for setting up your local environment
-* start with this two pages: [github set up](http://help.github.com/win-set-up-git/) and [fork a repo](http://help.github.com/fork-a-repo/). Just do the fork online!
-  * set up: Attention: you don't have to remove your .ssh directory, you can use your existing keys
-  * Step 3 is `git remote add upstream git@github.com:cgeo/cgeo.git`
-  * _origin_ is the fork on github (your remote repo on github)
-  * _upstream_ is the cgeo main repo
+You have now created a development environment consisting of three git repositories (one local, two in GitHub) which looks as follows:
+
 
 ## Refreshing your local environment
 Do this regularly to stay up-to-date with the server's code.
