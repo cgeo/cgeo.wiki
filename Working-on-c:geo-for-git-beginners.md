@@ -29,24 +29,24 @@ You have to do this one time only to set up your development environment. You wi
 * **Your personal fork/copy of c:geo main repo on GitHub** _(e.g. bruno/cgeo)_: this will be used by you to issue pull requests to c:geo main repo
 * **A local clone/copy of your personal copy of c:geo on GitHub** _(e.g. at `d:/dev/cgeo`)_: this is your local copy to really work on the code
 
-* On GitHub
-  * create an account at GitHub
-  * If you want to use `ssh` later instead of `https` (optional but recommended): set up or check your ssh settings. See [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) for details  
+**On GitHub:**
+* create an account at GitHub
+* If you want to use `ssh` later instead of `https` (optional but recommended): set up or check your ssh settings. See [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh) for details  
   * **Fork** the cgeo repository:
     * Go to the cgeo project (https://github.com/cgeo/cgeo) and click `Fork` in the upper right.
     * For details see [fork a repo](http://help.github.com/fork-a-repo/). Just do the fork online!
-* On your local machine
-  * make sure `git` is installed. See [github set up](http://help.github.com/win-set-up-git/) for details.
-  * open a `git-bash` and navigate to your root development folder (e.g. `d:\dev`)
-  * Clone your forked repo: 
-    * If you want to use `ssh`: `git clone git@github.com:bruno/cgeo.git` 
-    * If you want to use `https`: `git clone https://github.com/bruno/cgeo.git`
-  * (the last step automatically created the standard alias `origin` for this remote repository)
-  * Create alias `upstream` for the cgeo main repo: 
-    * If you want to use `ssh`: `git remote add upstream git@github.com:cgeo/cgeo.git`
-    * If you want to use `https`: `git remote add upstream https://github.com/cgeo/cgeo.git`
+**On your local machine:**
+* make sure `git` is installed. See [github set up](http://help.github.com/win-set-up-git/) for details.
+* open a `git-bash` and navigate to your root development folder (e.g. `d:\dev`)
+* Clone your forked repo: 
+  * If you want to use `ssh`: `git clone git@github.com:bruno/cgeo.git` 
+  * If you want to use `https`: `git clone https://github.com/bruno/cgeo.git`
+* (the last step automatically created the standard alias `origin` for this remote repository)
+* Create alias `upstream` for the cgeo main repo: 
+  * If you want to use `ssh`: `git remote add upstream git@github.com:cgeo/cgeo.git`
+  * If you want to use `https`: `git remote add upstream https://github.com/cgeo/cgeo.git`
 
-Optional initial settings:
+**Optional initial settings:**
 * For Windows: set Notepad++ as git editor instead of `vim`: `git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"`
 * For interactive rebase: set other message format (->esp includes author!): `git config --global rebase.instructionFormat "(%an <%ae>) %s"`  
 * Sets globally that every pull request is doing a rebase by default: `git config --global pull.rebase true`
