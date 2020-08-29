@@ -1,3 +1,17 @@
+This describes the development setup and workflow for c:geo for a git beginner audience. Git experts may choose different settings at one point or another of course
+
+## Fundamentals: what is git, what is GitHub
+**git** is a version-control system. When installed locally, it manages the content of a root folder with all its files and (sub)folders as a so-called repository. Git is distributed, meaning that each installation manages its own repositories, but those repositories can be synced with each other. Basic concepts:
+* A **commit** is a set of changes to files (adding, modifying or deleting files) which moves the underlying repository from one version to the next. It can be seen like a transaction to the repository
+* A **branch** is a way to isolate different units of work in one repository from each other. A central branch called `master` contains the most up-to-date integrated state of the software. When you work on an issue, you will usually create a dedicated branch for it, work on it and at a later point merge it back to the `master`. By creating (`branch`) and switching (`checkout`) between branches you can also work in parallel on multiple issues within the same repository.
+* Repositories and branches are synchronized with each other using commands like `push`, `pull` and `rebase`. Since git is a distributed VCS this is very important.
+
+**GitHub** is a free cloud service to host remote git repositories. It is specifically designed to aid distributed software development projects like c:geo. It specifically adds to git a lot of very cool features:#
+* **Git Management GUI**: since GitHub is in the cloud, you cannot use command line arguments like your local repositories. Thus a GUI is provided
+* **User Management**: GitHub adds the possibility to manage users for repositories, assigning roles and give permissions (e.g. to merge) only to specific people.
+* **Pull Requests**: instead of directly merging stuff into repositories, using PR a user can request that a change is merged. Around the PR concept, things like permission control, automated code checks and peer code reviews are taking place
+* **Lots of other project development tools** like issue tracker or a project wiki are provided as well
+
 ## Standard workflow
 The standard workflow for working on c:geo uses a couple of assumptions / prerequisites:
 - You have forked the original c:geo repository (eg. in my case from `cgeo/cgeo` to `moving-bits/cgeo`) - see below in the "One time task for setting up your local environment" section
