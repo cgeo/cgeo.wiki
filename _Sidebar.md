@@ -6,7 +6,7 @@ Development
    * [[Android Studio |Android-studio]]
    * [[Eclipse (old) |Eclipse]]
  * [[Coding Conventions|Coding-Conventions]]
- * [[Git Introduction|git-beginners]]
+ * [[Working on c:geo for git beginners|Working-on-c:geo-for-git-beginners]]
  * [[Getting the Source|Getting the Source]]
  * [[Creating custom Android icons|How-to-create-custom-icons]]
  * [[How to do a release bugfix|How-to-get-a-bug-fix-into-the-release]]
