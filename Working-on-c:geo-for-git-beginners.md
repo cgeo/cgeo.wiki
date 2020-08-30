@@ -149,16 +149,13 @@ Warning: interactive rebase is a powerful tool, but when used wrong it can resul
 To squash all commits of one of your branches into one:
 * **Refresh your local environment**
 * Change to branch: `git switch <branchname>`
-* Check how many commits are on that branch:
-  * Either: `git log` -> count the number of commits in the log on your branch
-  * Or: `git status` -> there is a number in the status how many commits this branch is AHEAD of master.
-* Start interactive rebase: `git rebase -i HEAD~x` (where `x` is the number of commits the branch is ahead of master)
+* Start interactive rebase: `git rebase -i --keep-base --fork-point master`
 * -> Git will open a text editor LISTING all these commits, with the word `pick` at the beginning of the line
 * Change the word `pick` to `squash` (or `s`) for all lines EXCEPT THE FIRST ONE (leave `pick` there) and close the editor
 * -> Git will open another text editor asking you for a new commit message for the new squashed commit
 * Enter/change the suggested message and close the editor
 * -> Git will conclude the squash
-* Issue `git log` -> you should only see one commit instead of the x commits before there
+* Issue `git log` -> you should only see one commit for `<branchname>`
 * Push this to your origin: `git push --force-with-lease`
 
 Some notes:
