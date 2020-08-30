@@ -136,8 +136,8 @@ You can resolve the conflicts in different ways:
 Either way, after resolving all conflicts, continue rebase with:
 * `git rebase --continue`.
 
-Finally, when everything's ready, you can re-push to the server. As you have changed an existing commit, a regular `git push` will fail. You will have to add the `--force` parameter to overwrite the existing commit:
-  * `git push --force`
+Finally, when everything's ready, you can re-push to the server. As you have changed an existing commit, a regular `git push` will fail. You will have to add the `--force-with-lease` parameter to overwrite the existing commit:
+  * `git push --force-with-lease`
 
 ## Squashing commits / interactive rebase
 When you work on an issue in your branch, you can commit as often as you like and that is totally fine. However, when this branch is merged in the end into the c:geo master, then all these commits will be visible in the c:geo master history for all times. This is usually fine when the number of commits is low and they have meaningful messages/changes in them. However, sometimes it happens that there are many commits with messages like `Make CI happy` or `save local work to server`, which are relevant for your development but should maybe not end up in public history of c:geo master.
@@ -159,7 +159,7 @@ To squash all commits of one of your branches into one:
 * Enter/change the suggested message and close the editor
 * -> Git will conclude the squash
 * Issue `git log` -> you should only see one commit instead of the x commits before there
-* Push this to your origin: `git push --force`
+* Push this to your origin: `git push --force-with-lease`
 
 Some notes:
 * Interactive rebase has lots of more options, most of them explained in the text files git opens in the editor
