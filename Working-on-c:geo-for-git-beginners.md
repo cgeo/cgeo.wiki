@@ -18,7 +18,7 @@ The following tries to guide you through the different steps and name a couple o
 ## Fundamentals: what is git, what is GitHub
 **git** is a version-control system. When installed locally, it manages the content of a root folder with all its files and (sub)folders as a so-called repository. Git is distributed, meaning that each installation manages its own repositories, but those repositories can be synced with each other. Basic concepts are:
 * A **commit** is a set of changes to files (adding, modifying or deleting files) which moves the underlying repository from one version to the next. It can be seen like a transaction to the repository
-* A **branch** is a way to isolate different units of work in one repository from each other. A central branch called `master` contains the most up-to-date integrated state of the software. When you work on an issue, you will usually create a dedicated branch for it, work on it and at a later point merge it back to the `master`. By creating (`branch`) and switching (`checkout`) between branches you can also work in parallel on multiple issues within the same repository.
+* A **branch** is a way to isolate different units of work in one repository from each other. A central branch called `master` contains the most up-to-date integrated state of the software. When you work on an issue, you will usually create a dedicated branch for it, work on it and at a later point merge it back to the `master`. By creating (`branch`) and switching (`switch`) between branches you can also work in parallel on multiple issues within the same repository.
 * Repositories and branches are synchronized with each other using commands like `push`, `pull` and `rebase`. Since git is a distributed VCS this is very important.
 
 **GitHub** is a free cloud service to host remote git repositories. It is specifically designed to aid distributed software development projects like c:geo. It adds to git a lot of very cool features:
@@ -61,9 +61,9 @@ You have to do this one time only to set up your development environment. You wi
 On start:
 * **Refresh your local environment** (see follow-up section)
 * Checkout the branch you want to use as a base for your development. Normally this is the `master` branch.
-  * `git checkout master`
+  * `git switch master`
 * create a branch for your development:
-  * `git checkout -b <branchname>`
+  * `git switch -c <branchname>`
   * A typical naming convention for `<branchname>` is to use `issue_xxxx` with `xxxx` being the issue number of the related GitHub issue your are working on. But that's optional, and you're free to use a different naming.
 
 Now start coding on your issues. Whenever you feel you have achieved something worth saving, commit it and save it also to your personal GitHub fork of c:geo
@@ -98,15 +98,15 @@ Do this regularly to stay up-to-date with the server's code.
 * fetch the most recent changes from the upstream repository to the local copy of your fork:
   * `git fetch upstream`
 * rebase your local and fork master branch to have the same contents as the upstream master branch:
-  * `git checkout master`
+  * `git switch master`
   * `git pull --rebase upstream master`
   * `git push origin master`
 * Rebase your local working branch with the refreshed master:
-  * `git checkout <branchname>`
+  * `git switch <branchname>`
   * `git rebase master`
   * Note: this step may result in merge conflicts. See section "Rebasing a branch and handling merge conflicts" if this happens.
 * If you're working with `release` branch as well, repeat the last steps for release branch:
-  * `git checkout release`
+  * `git switch release`
   * `git pull --rebase upstream release`
 
 
@@ -114,7 +114,7 @@ Do this regularly to stay up-to-date with the server's code.
 The base of your branch is the branch you have been on when you created your new branch, and with the state it then had. Sometimes it is necessary to update that base, e.g. when you have conflicting changes signalled by GitHub. To resolve this, you need to do a so called "rebase" to your base branch.
 * refresh your local environment as described above
 * change to the branch you want to rebase:
-  * `git checkout <issue_xxxx>`
+  * `git switch <issue_xxxx>`
 * rebase the branch (in this case to `master`):
   * `git rebase upstream/master`
 
@@ -148,7 +148,7 @@ Warning: interactive rebase is a powerful tool, but when used wrong it can resul
 
 To squash all commits of one of your branches into one:
 * **Refresh your local environment**
-* Change to branch: `git checkout <branchname>`
+* Change to branch: `git switch <branchname>`
 * Check how many commits are on that branch:
   * Either: `git log` -> count the number of commits in the log on your branch
   * Or: `git status` -> there is a number in the status how many commits this branch is AHEAD of master.
@@ -182,4 +182,4 @@ Some notes:
   * Delete remote branch:
     * `git push -d origin <branchname>`
   * Undelete a deleted branch:
-    * `git checkout -b <branchname> <sha>` (`<sha>` being the checksum determined by `git reflog`)
+    * `git switch -c <branchname> <sha>` (`<sha>` being the checksum determined by `git reflog`)
