@@ -13,7 +13,7 @@ Some conventions we use:
 - Use rebase wherever possible (e.g. always use `pull --rebase` over pure `pull`). This is to avoid merge commits.
 - If possible, squash non-meaningful commits before issuing a Pull Request (e.g. commits removing typos or to fix CI issues). This is to avoid overly large and meaningless commit history in `master` branch.
 
-The following tries to guide you through the different steps and name a couple of useful git commands. It assumes you are using a git command line tool, but most steps can be done using some sort of GUI (e.g. Android Studio) as well (see menu `VCS -> Git`).
+The following tries to guide you through the different steps and name a couple of useful git commands. It assumes you are using a git command line tool, but most steps can be done using some sort of GUI (e.g. Android Studio) as well (see menu `VCS → Git`).
 
 ## Fundamentals: what is git, what is GitHub
 **git** is a version-control system. When installed locally, it manages the content of a root folder with all its files and (sub)folders as a so-called repository. Git is distributed, meaning that each installation manages its own repositories, but those repositories can be synced with each other. Basic concepts are:
@@ -124,7 +124,7 @@ Sometimes there may be conflicting changes which prevent an automatic merging by
 
 You can resolve the conflicts in different ways:
 * Way 1: Using Android Studio
-  * Open Android Studio, navigate to `VCS -> Git -> Resolve Conflicts`
+  * Open Android Studio, navigate to `VCS → Git → Resolve Conflicts`
   * You will get a list of all files with merge conflicts. Choose one and select `merge`
   * In the following three-parted screen (left: your version, right: server version, middle: merged version), use the tools to resolve conflicts
   * Click `Merge` to conclude merge. AS will  automatically issue `git add` for you in the back
@@ -150,12 +150,12 @@ To squash all commits of one of your branches into one:
 * **Refresh your local environment**
 * Change to branch: `git switch <branchname>`
 * Start interactive rebase: `git rebase -i --keep-base --fork-point master`
-* -> Git will open a text editor LISTING all these commits, with the word `pick` at the beginning of the line
+* → Git will open a text editor LISTING all these commits, with the word `pick` at the beginning of the line
 * Change the word `pick` to `squash` (or `s`) for all lines EXCEPT THE FIRST ONE (leave `pick` there) and close the editor
-* -> Git will open another text editor asking you for a new commit message for the new squashed commit
+* → Git will open another text editor asking you for a new commit message for the new squashed commit
 * Enter/change the suggested message and close the editor
-* -> Git will conclude the squash
-* Issue `git log` -> you should only see one commit for `<branchname>`
+* → Git will conclude the squash
+* Issue `git log` → you should only see one commit for `<branchname>`
 * Push this to your origin: `git push --force-with-lease`
 
 Some notes:
