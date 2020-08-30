@@ -1,15 +1,19 @@
-This describes the development setup and workflow for c:geo for a git beginner audience. Git experts may choose different settings at one point or another of course.
+This describes the development setup and workflow for c:geo for a git beginner audience. Git experts may choose different settings at one point or another of course, but please also follow the **c:geo Standard Development Workflow** (see next section).
 
 Note: The following examples in this guide assume that you have a GitHub user called **bruno** and your local c:geo repository is stored in a folder called **d:\dev\cgeo**.
 
-## c:geo Standard development Workflow
+## c:geo Standard Development Workflow
 The standard workflow for working on c:geo uses a couple of assumptions / prerequisites:
-- You have forked the original c:geo repository (eg. in my case from `cgeo/cgeo` to `moving-bits/cgeo`) - see below in "Initial Setup of environment" section
+- You have forked the original c:geo repository (eg. from `cgeo/cgeo` to `bruno/cgeo`) - see below in "Initial Setup of environment" section
 - Every work is done on a local copy of your fork.
 - You do not commit changes directly to the c:geo repo, but to your fork.
 - And then create a PR in c:geo using GitHub web page.
 
-The following tries to guide you through the different steps and names a couple of useful git commands. It assumes you are using a git command line tool, but most steps can be done using some sort of GUI (e.g. Android Studio) as well.
+Some conventions we use:
+- Use rebase wherever possible (e.g always use `pull --rebase` over pure `pull`). This is to avoid merge commits. 
+- If possible, squash non-meaningful commits before issuing a Pull Request (e.g. commits removing typos or to fix CI issues). This is to avoid overly large and meaningless commit history in `master` branch.  
+
+The following tries to guide you through the different steps and name a couple of useful git commands. It assumes you are using a git command line tool, but most steps can be done using some sort of GUI (e.g. Android Studio) as wellc(see menu `VCS -> Git`).
 
 ## Fundamentals: what is git, what is GitHub
 **git** is a version-control system. When installed locally, it manages the content of a root folder with all its files and (sub)folders as a so-called repository. Git is distributed, meaning that each installation manages its own repositories, but those repositories can be synced with each other. Basic concepts are:
