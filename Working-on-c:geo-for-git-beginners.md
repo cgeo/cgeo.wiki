@@ -29,7 +29,7 @@ The following tries to guide you through the different steps and name a couple o
 
 ## Initial Setup of environment
 You have to do this one time only to set up your development environment. You will set up an environment consisting of three git repositories:
-* **C:Geo main repository** _(https://github.com/cgeo/cgeo)_: the main repository for the c:geo project
+* **c:geo main repository** _(https://github.com/cgeo/cgeo)_: the main repository for the c:geo project
 * **Your personal fork/copy of c:geo main repository on GitHub** _(e.g. bruno/cgeo)_: this will be used by you to issue pull requests to c:geo main repository
 * **A local clone/copy of your personal copy of c:geo on GitHub** _(e.g. at `d:/dev/cgeo`)_: this is your local copy to really work on the code
 
