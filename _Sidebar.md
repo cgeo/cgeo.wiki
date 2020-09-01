@@ -30,3 +30,6 @@ Technical documentation
  * [[GPS low power mode|Low-power-mode]]
  * [[DB Schema|db-schema]]
  * [[Disk Usage Structure|Disk-usage-structure]]
+
+Misc
+ * [[Project-roots-and-history]]
