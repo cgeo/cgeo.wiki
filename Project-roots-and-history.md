@@ -15,3 +15,4 @@ Some other links commenting early versions of c:geo:
 * Interview with c:geo-developer @samueltardieu (27.5.2013): https://geocaching-tof.fr/2013/05/27/cgeo-interview/ (French)
 * Opensource announcement of cgeo by its original developer https://web.archive.org/web/20110629093854/http://post.carnero.cc/cgeo
 
+(Information on this page was originally collected here: https://github.com/cgeo/cgeo/issues/8904)
