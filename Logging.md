@@ -1,7 +1,7 @@
 # How to write logs as a developer
 `c:geo`, as many apps, does not maintain its own log files but uses Androids build-in logging facilities instead via class `android.util.Log`. Logs can then be read using `logcat`. The Android logging system is explained e.g. here: https://developer.android.com/studio/debug/am-logcat 
 
-However, c:geo developers should **not ** call methods of the Android Log class directly but use methods of c:geo's own Logging class instead: 
+However, c:geo developers should **not** call methods of the Android Log class directly but use methods of c:geo's own Logging class instead: 
 
 `cgeo.geocaching.utils.Log`
 
