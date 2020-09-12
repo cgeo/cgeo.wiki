@@ -20,7 +20,39 @@ Logging can be configured in two ways:
 
 To configure logging via file, you have to place a text file named `log-properties.txt` into you local `cgeo/logfiles` directory. This file is read on c:geo startup ONLY as a Java Properties file. It lets you configure the following log options:
 
+| Property Name        | Meaning           | Allowed Values  | Default value | Debug Mode |
+| ------------- | ------------- | ----- |
+| `logging.minlevel`           | Minimum log level to forward to logcat           | `NONE`,`ERROR`,`WARN`,`INFO`,`DEBUG`,`VERBOSE` | `WARN` | `DEBUG` |  
+| `logging.throwonerror`       | Whether to throw exception on logged ERROR       | `true`, `false`                                | `false`| `true`  |
+| `logging.mincallerinfolevel` | Minimum log level at which to append caller info | `NONE`,`ERROR`,`WARN`,`INFO`,`DEBUG`,`VERBOSE` | `NONE` | `NONE`  |
+| `logging.callerinfomaxdepth` | For caller Info: how deep to trace up the stack  | Positive integer (1 - x)                       | 4      | 4       |
 
+The following rules apply:
+* If there is no `log-properties.txt` present then
+   * If **Debug Mode** is **Off** then the values in column `Default value` apply
+   * If **Debug Mode** is **On** then the values in column `Debug Mode` apply
+* If `log-properties.txt` is present then for each of the properties defined in that file:
+   * If **Debug Mode** is **Off** then setting in the file overwrites the default value
+   * If **Debug Mode** is **On** then the "Maximum" of the settings is applied. For example if `logging.minlevel` is set to `ERROR` but Debug Mode is on then `DEBUG` will be used. If however `logging.minlevel` is set to `VERBOSE` and Debug Mode is on then `VERBOSE` will be used.
 
+The following example `log-properties.txt` would produce the same logging as default, but would additionally log INFO messages and add caller info with depth 2 to WARN and ERROR messages:
+```
+logging.minlevel=INFO
+logging.mincallerinfolevel=WARN
+logging.callerinfomaxdepth=2
+```
+
+The following example `log-properties.txt` would produce an extremely fine-grained logging (all info VERBOSE, deep stack trace):
+```
+logging.minlevel=VERBOSE
+logging.mincallerinfolevel=VERBOSE
+logging.throwonerror=false
+logging.callerinfomaxdepth=10
+```
+
+A note to the caller info: this is kind of a "compressed Java Stack Trace" where for each "level" only the Class Name (without package), Method name, and (Codefile) Line Number is remained and different levels are separated with `/`. An example: assuming the method `Log.i` would be called in the following Stack Trace:
+
+Then the resulting "caller info" in the log (assuming a callerinfomaxdepth of 4) would be: `{}` 
+  
 # How to use logging in end user support
 
