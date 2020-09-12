@@ -12,6 +12,16 @@ The `Log` class provides static methods `Log.e`, `Log.w`, `Log.i`, `Log.d` and `
 * Depending on logging configuration, only certain severity levels of logging are forwarded to logcat
 * Depending on logging configuration, exceptions may be thrown (ending c:geo) when an error message is logged
 
+# How to read log messages
+
+A c:geo log message in c:geo looks somewhat like this (if the necessary log config options are turned on, see next section):
+
+```
+2020-09-12 18:33:17.696 22664-22664/cgeo.geocaching I/cgeo: [main] [DB] Current Database Version: 85 {DataStore$DbHelper.onOpen:1345/SQLiteOpenHelper.getDatabaseLocked:428/SQLiteOpenHelper.getWritableDatabase:317/DataStore.init:641}
+<----- Timestamp -----> <-- PIDs -> <-- AppName --> L <tag> <thrd> <--------- log message ---------> <------------------ caller info ------------------>
+ 
+```
+
 # How to configure logging
 
 Logging can be configured in two ways:
