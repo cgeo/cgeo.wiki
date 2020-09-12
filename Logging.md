@@ -17,10 +17,24 @@ The `Log` class provides static methods `Log.e`, `Log.w`, `Log.i`, `Log.d` and `
 A c:geo log message in c:geo looks somewhat like this (if the necessary log config options are turned on, see next section):
 
 ```
-2020-09-12 18:33:17.696 22664-22664/cgeo.geocaching I/cgeo: [main] [DB] Current Database Version: 85 {DataStore$DbHelper.onOpen:1345/SQLiteOpenHelper.getDatabaseLocked:428/SQLiteOpenHelper.getWritableDatabase:317/DataStore.init:641}
-<----- Timestamp -----> <-- PIDs -> <-- AppName --> L <tag> <thrd> <--------- log message ---------> <------------------ caller info ------------------>
- 
+2020-09-12 18:33:17.696 22664-22664/cgeo.geocaching I/cgeo: [main] [DB] Current Database Version: 85 --{DataStore$DbHelper.onOpen:1345/SQLiteOpenHelper.getDatabaseLocked:428/SQLiteOpenHelper.getWritableDatabase:317/DataStore.init:641}
+<----- Timestamp -----> <-- PIDs -> <-- AppName --> L <tag> <thrd> <--------- log message ---------> <------- caller info ------------------------------------------->
 ```
+Depending on the used logcat viewer, the format/order of the message parts might differ but you should always be able to identify them.
+
+The following parts are added by the Android system itself:
+* Timestamp: timestamp of the log message 
+* PIDs: process ids identifying the process from which the log was issued
+* AppName: name/identifier of the application which sent the log
+* L: Log Level as a single uppercase letter (I=INFO and so on)
+* tag: an identifier which can be used by logging system to further cluster messages. Always `cgeo` for c:geo log messages
+
+The following parts are added by c:geo:
+* log message: the string log message which you passed when calling one of the `Log` methods
+* thrd: name of the Thread where the message was issued
+* caller info: Caller Stack Trace, allowing you to see from which code part the log message was issued
+
+A note to the caller info: this is kind of a "compressed Java Stack Trace" where for each "level" only the Class Name (without package), Method name, and (Codefile) Line Number is remained and different levels are separated with `/`. In the example above, this means that log call was issued from Java Class `DBHelper` (subclass of `DataStore`) in method `onOpen`, and that this call can be found in the corresponding code file (most likely `DataStore.java`) at line 1345. This method was in turn reached by a call to `onOpen` out of cllass/method `SQLiteOpenHelper.getDatabaseLocked` from corresponding code line 428, and so on. 
 
 # How to configure logging
 
@@ -60,9 +74,7 @@ logging.throwonerror=false
 logging.callerinfomaxdepth=10
 ```
 
-A note to the caller info: this is kind of a "compressed Java Stack Trace" where for each "level" only the Class Name (without package), Method name, and (Codefile) Line Number is remained and different levels are separated with `/`. An example: assuming the method `Log.i` would be called in the following Stack Trace:
 
-Then the resulting "caller info" in the log (assuming a callerinfomaxdepth of 4) would be: `{}` 
   
 # How to use logging in end user support
 
