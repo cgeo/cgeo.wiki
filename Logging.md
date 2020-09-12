@@ -8,13 +8,14 @@ However, c:geo developers should **not **call methods of the Android Log class d
 The `Log` class provides static methods `Log.e`, `Log.w`, `Log.i`, `Log.d` and `Log.v` to log messages for the different supported android log levels `ERROR`, `WARN`, `INFO`, `DEBUG` and `VERBOSE`. The following functionality is added by `cgeo.geocaching.utils.Log`:
 * the TAG `cgeo` is added to all log messages
 * Thread name is added to all log messages
-* Depending on logging configuration (see next section) caller stack information is added to log messages
-* Depending on logging configuration, only certain severity levels of logging are forwarded to logcat
-* Depending on logging configuration, exceptions may be thrown (ending c:geo) when an error message is logged
+* Depending on logging configuration (see next sections):
+  * Only certain severity levels of logging are forwarded to logcat
+  * Caller stack information is added to log messages
+  * Exceptions may be thrown (ending c:geo) when an error message is logged
 
 # How to read log messages
 
-A c:geo log message in c:geo looks somewhat like this (if the necessary log config options are turned on, see next section):
+A c:geo log message without exception in c:geo looks somewhat like this (if the necessary log config options are turned on, see next section):
 
 ```
 2020-09-12 18:33:17.696 22664-22664/cgeo.geocaching I/cgeo: [main] [DB] Current Database Version: 85 --{DataStore$DbHelper.onOpen:1345/SQLiteOpenHelper.getDatabaseLocked:428/SQLiteOpenHelper.getWritableDatabase:317/DataStore.init:641}
@@ -23,18 +24,20 @@ A c:geo log message in c:geo looks somewhat like this (if the necessary log conf
 Depending on the used logcat viewer, the format/order of the message parts might differ but you should always be able to identify them.
 
 The following parts are added by the Android system itself:
-* Timestamp: timestamp of the log message 
-* PIDs: process ids identifying the process from which the log was issued
-* AppName: name/identifier of the application which sent the log
-* L: Log Level as a single uppercase letter (I=INFO and so on)
-* tag: an identifier which can be used by logging system to further cluster messages. Always `cgeo` for c:geo log messages
+* **Timestamp**: timestamp of the log message 
+* **PIDs**: process ids identifying the process from which the log was issued
+* **AppName**: name/identifier of the application which sent the log
+* **L**: Log Level as a single uppercase letter (I=INFO and so on)
+* **tag**: an identifier which can be used by logging system to further cluster messages. Always `cgeo` for c:geo log messages
 
 The following parts are added by c:geo:
-* log message: the string log message which you passed when calling one of the `Log` methods
-* thrd: name of the Thread where the message was issued
-* caller info: Caller Stack Trace, allowing you to see from which code part the log message was issued
+* **log message**: the string log message which you passed when calling one of the `Log` methods
+* **thrd**: name of the Thread where the message was issued
+* **caller info**: Caller Stack Trace, allowing you to see from which code part the log message was issued
 
 A note to the caller info: this is kind of a "compressed Java Stack Trace" where for each "level" only the Class Name (without package), Method name, and (Codefile) Line Number is remained and different levels are separated with `/`. In the example above, this means that log call was issued from Java Class `DBHelper` (subclass of `DataStore`) in method `onOpen`, and that this call can be found in the corresponding code file (most likely `DataStore.java`) at line 1345. This method was in turn reached by a call to `onOpen` out of cllass/method `SQLiteOpenHelper.getDatabaseLocked` from corresponding code line 428, and so on. 
+
+A log message WITH exception is handled in the same way as above. Additionally, the exception stack trace is written to logcat.
 
 # How to configure logging
 
