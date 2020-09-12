@@ -21,7 +21,7 @@ Logging can be configured in two ways:
 To configure logging via file, you have to place a text file named `log-properties.txt` into you local `cgeo/logfiles` directory. This file is read on c:geo startup ONLY as a Java Properties file. It lets you configure the following log options:
 
 | Property Name        | Meaning           | Allowed Values  | Default value | Debug Mode |
-| ------------- | ------------- | ----- |
+| ------------- | ------------- | ----- |----- |----- |
 | `logging.minlevel`           | Minimum log level to forward to logcat           | `NONE`,`ERROR`,`WARN`,`INFO`,`DEBUG`,`VERBOSE` | `WARN` | `DEBUG` |  
 | `logging.throwonerror`       | Whether to throw exception on logged ERROR       | `true`, `false`                                | `false`| `true`  |
 | `logging.mincallerinfolevel` | Minimum log level at which to append caller info | `NONE`,`ERROR`,`WARN`,`INFO`,`DEBUG`,`VERBOSE` | `NONE` | `NONE`  |
