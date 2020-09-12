@@ -19,6 +19,7 @@ Development
  * [[Presenting a demo]]
  * [[Screen densities]]
  * [[Playstore-statistics]]
+ * [[Logging]]
 
 Usage
  * [[Creating offline maps|How-to-create-your-own-offline-maps]]
