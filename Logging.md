@@ -73,8 +73,11 @@ logging.mincallerinfolevel=VERBOSE
 logging.throwonerror=false
 logging.callerinfomaxdepth=10
 ```
-
-
   
 # How to use logging in end user support
 
+If someone reports a problem (via support or github issue) and you want to analyze the problem further using log information you have the following options:
+
+* To get a local log file: ask the user to go to `Settings-> System -> Generate logfile` and click it. Advise him to generate either the standard logfile (contains only log messages from c:geo itself) or Extended logfile (contains also log messages from other apps -> often helpful for context analysis). The user will automatically get the option to send such a logfile to support
+* If the granularity of the log file is not enough in standard mode: ask the user to turn on `Debug mode`, let him/her rerun the situation producing the problem and let him/her then send the logfile to you
+* If even a Debug Mode log is not fine-grained enough, OR the user cannot even start the system: provide him a prepared `log-properties.txt`, advise him/her to put it in directory `cgeo/logfiles`, let him/her restart c:geo and then reproduce the problem.
