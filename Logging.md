@@ -60,6 +60,7 @@ The following rules apply:
    * If **Debug Mode** is **On** then the "Maximum" of the settings is applied. For example if `logging.minlevel` is set to `ERROR` but Debug Mode is on then `DEBUG` will be used. If however `logging.minlevel` is set to `VERBOSE` and Debug Mode is on then `VERBOSE` will be used.
 
 The following example `log-properties.txt` would produce the same logging as default, but would additionally log INFO messages and add caller info with depth 2 to WARN and ERROR messages:
+
 [log-properties.txt](https://github.com/cgeo/cgeo/files/5213103/log-properties.txt)
 ```
 logging.minlevel=INFO
@@ -68,6 +69,7 @@ logging.callerinfomaxdepth=2
 ```
 
 The following example `log-properties.txt` would produce an extremely fine-grained logging (all info VERBOSE, deep stack trace):
+
 [log-properties.txt](https://github.com/cgeo/cgeo/files/5213102/log-properties.txt)
 ```
 logging.minlevel=VERBOSE
@@ -81,6 +83,7 @@ logging.callerinfomaxdepth=10
 If someone reports a problem (via support or github issue) and you want to analyze the problem further using log information you have the following options:
 
 Guide the user to the `Settings-> System -> Debug information` section:
+
 ![](https://user-images.githubusercontent.com/6909759/93002439-684b6780-f537-11ea-848a-56f239dfc1cd.png)
 
 * To get a local log file: ask the user to click `Generate logfile`. Advise him to generate either the standard logfile (contains only log messages from c:geo itself) or Extended logfile (contains also log messages from other apps -> often helpful for context analysis). The user will automatically get the option to send such a logfile to support
