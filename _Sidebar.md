@@ -4,7 +4,6 @@ Information
 Development
  * [[Development Environment|IDE]]
    * [[Android Studio |Android-studio]]
-   * [[Eclipse (old) |Eclipse]]
  * [[Coding Conventions|Coding-Conventions]]
  * [[Working on c:geo for git beginners|Working-on-c:geo-for-git-beginners]]
  * [[Getting the Source|Getting the Source]]
