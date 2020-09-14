@@ -17,3 +17,18 @@ Unfortunately you will only see empty boxes in the preview with these settings, 
 
 ## Copyright notice
 After adding and using the icon, don't forget to append the correct copyright notice in the `strings_not_translatable.xml` file.
+
+# Alternative
+
+Since the above way does not seem to work any more (it seems the Android Asset Studio has changed), an alternative way is needed. The following solution has been found using GIMP (TODO: currently in german):
+
+* Ebene duplizieren
+* Duplizierte Ebene invertieren
+* Die schwarze Ebene in den Hintergrund schieben
+* (die schwarze Ebene ist immer noch ausgewählt)
+* Filter Verzerren > Verteilen. Weniger Transparent auswählen und filter mit Standard Einstellungen bestätigen
+* Filter paar mal wiederholen (Strg + F)
+* Wenn der Rahmen die gewollte Breite hat, Filter > Gauß'sche Unschärfe
+* Ebenen zusammenführen
+* Deckkraft der Ebene auf 60% setzen
+* Fertig! Jetzt natürlich noch als PNG exportieren...
