@@ -20,15 +20,19 @@ After adding and using the icon, don't forget to append the correct copyright no
 
 # Alternative
 
-Since the above way does not seem to work any more (it seems the Android Asset Studio has changed), an alternative way is needed. The following solution has been found using GIMP (TODO: currently in german):
+Since the above way does not seem to work any more (it seems the Android Asset Studio has changed), an alternative way is needed. The following solution has been found using GIMP (v2.10.20 for Windows):
 
-* Ebene duplizieren
-* Duplizierte Ebene invertieren
-* Die schwarze Ebene in den Hintergrund schieben
-* (die schwarze Ebene ist immer noch ausgewählt)
-* Filter Verzerren > Verteilen. Weniger Transparent auswählen und filter mit Standard Einstellungen bestätigen
-* Filter paar mal wiederholen (Strg + F)
-* Wenn der Rahmen die gewollte Breite hat, Filter > Gauß'sche Unschärfe
-* Ebenen zusammenführen
-* Deckkraft der Ebene auf 60% setzen
-* Fertig! Jetzt natürlich noch als PNG exportieren...
+* Assumption is that you use a logo painted in pure black or pure white color, ideally a SVG file or a png file
+* Open Image. If it is a SVG and icon is meant for image button or similar: scale to e.g. 240x240px
+* Duplicate Layer (Menü `Layer -> Duplicate Layer` / german: Menü `Ebene -> Duplizieren`)
+* Invert colors for the new layer (Menü `Colors -> Invert` / german: Menü `Farben -> Invertieren`). You now have a "black" and a "white" layer with same icon in it.
+* Put the black layer to the background. (in layer view in down-right corner, grab black layer with left mouse button and move to bottom). Now the "white" layer should be visible and completely hide the "black" layer
+* Ensure that black layer is still selected
+* Choose `Filters -> Distort -> Value Propagation` (german: `Filter -> Verzerren -> Werte verteilen`), select `Mode = More Opaque` (german: `Modus = Deckender`), leave all other values and click `Ok` -> this should lead to a very small black "line" surrounding the white icon parts. 
+* Repeat the last step by pressing `Strg + F` a few times until the line is "thick" enough (for a 240x240px, this should be about 6 times)
+* Make the thing less sharp. Choose `Filters -> Blur -> Gaussian Blur` (german: `Filter -> Weichzeichnen -> Gaußscher Weichzeichner`)
+* Merge the layers: right-click on one of the layers in bottom-right corner and choose `Merge visible layers` (german: `Ebenen zusammenführen`)
+* Right over the layers in bottom-right corner, set `Opacity` (german: `Deckkraft`) to 60% 
+* Scale down to target resolution. For icon buttons this would be 48x48px (`Image -> Scale Image`)
+* Gimp work is done! Maybe save to Gimp file format for later reuse, but this is optional.
+* Export to PNG and store in folder `drawables/hdpi`. You can now reference it from code with `R.drawable.<iconfile-name>`
