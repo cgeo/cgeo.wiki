@@ -13,7 +13,7 @@ Development
  * [[Release Preparation|Prepare-a-release]]
    * [[Checklist for releases|Checklist-for-release-process]]
  * [[Continuous Integration|Jenkins-configuration]]
-   * [[BuildHive]]
+   * [[BuildHive (disabled since 2014)]]
  * [[c:geo notifications|Notification-system]]
  * [[Presenting a demo]]
  * [[Screen densities]]
