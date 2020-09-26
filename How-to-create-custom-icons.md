@@ -25,7 +25,7 @@ Assumption is that you use a logo painted in pure black or pure white color, ide
 * Prepare image: c:geo icons usually have a "transparent margin" of about minimum-10% around them. If you source image does not have that:
   * `Image -> Crop to content` -> this will reduce the image size to the actual content.
   * Open `Image -> Canvas Size`
-     * Take the higher value of Width and Height and add about 20% (this will result in about at least 10% free space on each side of the icon). Example: if the original image is of size `204x198px`, then put it to about `240x240px`
+     * Take the higher value of Width and Height and add about 35-40% (this will result in about at least 10% free space on each side of the icon). Example: if the original image is of size `204x198px`, then put it to about `280x280px`
      * Click `Center` to adjust `x/y` values (icon will then be centered inside new canvas)
      * For option `Resize layers`, choose `All layers` (this will resize the layers as well. If you forget this, you can do it afterwards with `Layers -> Layer to image size` as well)
 * Duplicate Layer (Menü `Layer -> Duplicate Layer` / german: Menü `Ebene -> Duplizieren`)
