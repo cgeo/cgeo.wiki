@@ -11,6 +11,7 @@ The CI executes different "build stages", and depending on which stage fails the
 * Install APK in emulator and run Android instrumented tests
 
 #Jenkins configuration
+
 ## 2 executors, 1 emulator
 
 Jenkins is configured with 2 executors. This allows to run multiple jobs in parallel (which is necessary for having nested jobs, where one master job invokes different child jobs). As there is only 1 Android emulator, we cannot run multiple Android tests in parallel. Therefore each job accessing the emulator must have these settings active:
