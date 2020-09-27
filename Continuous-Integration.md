@@ -1,5 +1,5 @@
 The Continuous Integration will start a built with every [[commit]].
-The last results can be seen [https://ci.cgeo.org/job/cgeo%20Continuous%20integration/|here].
+The last results can be seen [here](https://ci.cgeo.org/job/cgeo%20Continuous%20integration/).
 Result is a cgeo-debug.apk (without key for google maps).
 Even a failed build may have an apk file.
 The CI executes different "build stages", and depending on which stage fails there might be build results available from previous stage.
