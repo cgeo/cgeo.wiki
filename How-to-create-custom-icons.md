@@ -15,11 +15,11 @@ The following icon sources can be recommended and are already added to the `stri
 
 We are still using old menu icons in our action bar. Those menu icons use different opacity (60%) than the Holo dark and Holo light action bar icons.
 
-Currently, icons are stored as PNG in c:geo. There is a pending discussion whether to switch icons to SVG-style icons, see e.g. [#9088](https://github.com/cgeo/cgeo/issues/9088)
+**Important:** Currently, icons are mainly stored as PNG in c:geo. There is a pending discussion whether to switch icons to SVG-style icons, see e.g. [#9088](https://github.com/cgeo/cgeo/issues/9088)
 
 ## Convert image to PNG action bar icon using GIMP
 
-Since the above way does not seem to work any more (it seems the Android Asset Studio has changed), an alternative way is needed. The following solution has been found using GIMP (v2.10.20 for Windows):
+The following solution has been tested using GIMP (v2.10.20 for Windows):
 
 Assumption is that you use a logo painted in pure black or pure white color, ideally a SVG file or a png file
 
