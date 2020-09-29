@@ -12,10 +12,12 @@ The following icon sources can be recommended and are already added to the `stri
 * [Android Icons](https://androidicons.com/)
 
 # Convert to action bar icon
+
 We are still using old menu icons in our action bar. Those menu icons use different opacity (60%) than the Holo dark and Holo light action bar icons.
 
+Currently, icons are stored as PNG in c:geo. There is a pending discussion whether to switch icons to SVG-style icons, see e.g. [#9088](https://github.com/cgeo/cgeo/issues/9088)
 
-## Convert image to action bar icon using GIMP
+## Convert image to PNG action bar icon using GIMP
 
 Since the above way does not seem to work any more (it seems the Android Asset Studio has changed), an alternative way is needed. The following solution has been found using GIMP (v2.10.20 for Windows):
 
@@ -37,9 +39,14 @@ Assumption is that you use a logo painted in pure black or pure white color, ide
 * Make the thing less sharp. Choose `Filters -> Blur -> Gaussian Blur` (german: `Filter -> Weichzeichnen -> Gaußscher Weichzeichner`)
 * Merge the layers: right-click on one of the layers in bottom-right corner and choose `Merge visible layers` (german: `Ebenen zusammenführen`)
 * Right over the layers in bottom-right corner, set `Opacity` (german: `Deckkraft`) to 60% 
-* Scale down to target resolution. For icon buttons this would be 48x48px (`Image -> Scale Image`)
-* Gimp work is done! Maybe save to Gimp file format for later reuse, but this is optional.
-* Export to PNG and store in folder `drawables/hdpi`. You can now reference it from code with `R.drawable.<iconfile-name>`
+* Optional: this would be a good point to SAVE the image for later usage/rework in GIMP format somewhere. 
+* Create target resolution PNGs out of the GIMP picture:
+  * To allow Android to optimize image for different screen resolution, the same PNG should be stored in different px-sizes in different subfolders of `res/drawable-x` (where `x` is `hdpi`, `xx-hdpi` and others), but always with the same file name
+  * For icons you should create a name like `ic_menu_(something).png` (e.g. `ic_menu_copy.png`), create a 48x48px PNG version in `res/drawable-hdpi` and a 96x96px-version in `res/drawable-xxhdpi`
+  * To create ONE target resolution PNG:
+    * Scale down to target resolution (`Image -> Scale Image`)
+    * Export to PNG and store in target `drawables`-folder. (You can now reference it from code with `R.drawable.<iconfile-name>`)
+    * To store another target resolution, **revert** now the last scale image action (Strg+Z) and rescale to next resolution
 
 ## Convert to action bar icon using Android Asset Studio
 
