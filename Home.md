@@ -13,7 +13,7 @@ mments]] page and leave your comments there.
 
 ## Release time
 
-From time to time, we [[release a new version|Prepare a release]] on the PlayStore.
+From time to time (2018-20: 1-4 month distance), we [[release a new version|Prepare a release]] on the PlayStore.
 
 ## Translations
 
