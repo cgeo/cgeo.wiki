@@ -12,7 +12,7 @@ Used Android directories:
 | 2     | Internal Storage | /sdcard/Android/data/cgeo.geocaching/files, /storage/emulated/0/Android/data/cgeo.geocaching/files, /mnt/sdcard/Android/data/cgeo.geocaching/files   | Context.getExternalFilesDir(null)                                             | ✔                   | ✔                       |
 | 3     | External Storage | /sdcard/cgeo                                   | Environment.getExternalStorageDirectory() + "cgeo"                            | ✔                   | ❌                       |
 | 4     | Pictures         | /sdcard/Pictures/cgeo                          | Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES) | ✔                   | ❌                       |
-| 5     | External SD Card | /storage/extSdCard/Android/data/cgeo.geocaching/files, /storage/sdcard1/Android/data/cgeo.geocaching/files | Context.getExternalFilesDirs(null)[1+]                                        | ✔                   | ✔                       |
+| 5     | External SD Card | /storage/extSdCard/Android/data/cgeo.geocaching/files, /storage/sdcard1/Android/data/cgeo.geocaching/files, /storage/1234-ABCD/Android/data/cgeo.geocaching/files | Context.getExternalFilesDirs(null)[1+]                                        | ✔                   | ✔                       |
 
 ## Database
 There are two options to store the c:geo database depending on user setting:
