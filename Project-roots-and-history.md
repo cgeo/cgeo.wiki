@@ -17,7 +17,7 @@ Some other links commenting early versions of c:geo:
 
 Here are some screenshots from one of the very first versions of c:geo:
 
-|![Screenshot 1](https://user-images.githubusercontent.com/64581222/96255443-35bde000-0fb7-11eb-95bd-7deec285c5db.jpg)|![Screenshot 2](https://user-images.githubusercontent.com/64581222/96255455-39516700-0fb7-11eb-92cf-dab3e6fe5fc7.jpg)|
+|![Screenshot 1](https://user-images.githubusercontent.com/64581222/96255443-35bde000-0fb7-11eb-95bd-7deec285c5db.jpg | width=100)|![Screenshot 2](https://user-images.githubusercontent.com/64581222/96255455-39516700-0fb7-11eb-92cf-dab3e6fe5fc7.jpg | width=100)|
 |![Screenshot 3](https://user-images.githubusercontent.com/64581222/96255458-3b1b2a80-0fb7-11eb-9d6d-60cb8a1ded28.jpg)|![Screenshot 4](https://user-images.githubusercontent.com/64581222/96255459-3c4c5780-0fb7-11eb-90a9-6fbca83b7520.jpg)|
 |![Screenshot 5](https://user-images.githubusercontent.com/64581222/96255465-3e161b00-0fb7-11eb-8205-c8c084fb8c57.jpg) | |
 
