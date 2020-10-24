@@ -29,6 +29,19 @@ _In case your problem deals especially with GPS it should of course stay turned 
 
 7. Don't forget to switch of "Debug logging" in c:geo after you finished.
 
+# Update 2020
+Meanwhile there are exended possibilities within c:geo.
+To activate: 
+Create a file log.properties in a directory logfiles under your main cgeo directory with the following content:
+logging.minlevel=DEBUG
+logging.mincallerinfolevel=WARN
+logging.throwonerror=false
+(This is to activate a certain log level in c:geo. File can (and should) be deleted or renamed after the issue has been resolved.)
+activate logging using Settings => System => Debug
+Then restart c:geo until the error happens.
+When finshed go to Settings => System => Generate logfile
+You should now have a couple of log files in the "logfiles" directory beneath your c:geo directory, their filenames starting either with "logfile" or with "login". Please send those files to our support e-mail address
+
 ## Important note: 
 Logs you sent to the developers will not be archived, published, redistributed... or anything else. They will just be read by the developers, analyzed and deleted afterwards.
 In case we need to redistribute your log (e.g. on our bugtracker) we will ask for your agreement in beforehand and take appropriate steps to remove any personal information before redistribution.
