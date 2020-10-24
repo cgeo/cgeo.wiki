@@ -32,15 +32,19 @@ _In case your problem deals especially with GPS it should of course stay turned 
 # Update 2020
 Meanwhile there are exended possibilities within c:geo.
 To activate: 
-Create a file log.properties in a directory logfiles under your main cgeo directory with the following content:
+
+1. Create a file log.properties in a directory logfiles under your main cgeo directory with the following content:
 logging.minlevel=DEBUG
 logging.mincallerinfolevel=WARN
 logging.throwonerror=false
 (This is to activate a certain log level in c:geo. File can (and should) be deleted or renamed after the issue has been resolved.)
 activate logging using Settings => System => Debug
-Then restart c:geo until the error happens.
-When finshed go to Settings => System => Generate logfile
-You should now have a couple of log files in the "logfiles" directory beneath your c:geo directory, their filenames starting either with "logfile" or with "login". Please send those files to our support e-mail address
+
+2. Then restart c:geo until the error happens.
+
+3. When finshed go to Settings => System => Generate logfile
+
+4. You should now have a couple of log files in the "logfiles" directory beneath your c:geo directory, their filenames starting either with "logfile" or with "login". Please send those files to our support e-mail address
 
 ## Important note: 
 Logs you sent to the developers will not be archived, published, redistributed... or anything else. They will just be read by the developers, analyzed and deleted afterwards.
