@@ -31,7 +31,6 @@ Contributors can create an account on Crowdin (free of charge) or authorize with
 |Owner|Owners have full control of the Crowdin project. They can administrate all settings, provide translations, set proofreadings for all languages.|Can be assigned/invited by other owners.|
 
 **Important:**
-
 As only proofread translations will be contained in the sync workflow from Crowdin (project setting) this is the quality gate for incoming translations into the project. Therefore proofreaders should be carefully selected.
 
 ## Sync Workflow
@@ -67,8 +66,8 @@ As Crowdin delivers all needed translations to each branch, there is no technica
 Therefore we defined a dedicated "dummy" merge strategy (which does nothing) in our `.gitconfig` and applied this merge strategy to all translated files in our `.gitattributes`. 
 If merge conflicts apply this will automatically exclude these files from the merge (they will remain unchanged on the target branch). If no merge conflicts apply the files will however be merged normally.
 
-**Important:**
-
+**Important:
+For security reasons git will not automatically evaluate and use the content of the `.gitconfig` stored in our repository. All contributors, who directly merge branches on the cgeo/cgeo repository need to execute `git config --local include.path ../.gitconfig` once for their cloned local repository to allow git to evaluate and use the configuration in `.gitconfig`.**
 
 
 ## Translation to new languages
