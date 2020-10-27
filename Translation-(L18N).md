@@ -61,9 +61,14 @@ Due to our repository settings the deletion of the `l10n_*` branches should be d
 
 ### Conflict handling between branches
 
-We regularly merge changes on `release` back into `master` due to our branch and release strategy (see xxx). As translated files might be modified on both branches these merges might produce conflicts.
-In order to avoid this we implemented the following method, which should avoid all such conflicts:
+As we regularly merge changes on `release` back into `master` due to our branch and release strategy (see xxx) and translated files might be modified on both branches these merges will result in conflicts.
+In order to avoid this we implemented the following method:
 As Crowdin delivers all needed translations to each branch, there is no technical need to merge strings translated on `release` back into `master`.
+Therefore we defined a dedicated "dummy" merge strategy (which does nothing) in our `.gitconfig` and applied this merge strategy to all translated files in our `.gitattributes`. 
+If merge conflicts apply this will automatically exclude these files from the merge (they will remain unchanged on the target branch). If no merge conflicts apply the files will however be merged normally.
+
+**Important:**
+
 
 
 ## Translation to new languages
