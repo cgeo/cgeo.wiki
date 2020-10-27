@@ -7,6 +7,8 @@ For localization into other languages we make use of [Crowdin](https://crowdin.c
 
 Additionally arbitrary other files of the repository could optionally be included (such as changelogs, etc.) for localization. This is currently used for the translation of the Play Store app description (Source: `/main/project/playstore/description/_source/*.txt` , Translation: `/main/project/playstore/description/translation/<language name>/*.txt`).
 
+The Crowdin integration is enabled for branches `master` and `release` as while `release` is periodically synced (fast-forwarded) to the head of `master` it might still be necessary to use different strings on both branches (e.g. in case a string is removed from 'master' but needs change on `release`). Furthermore the support of both branches allows to include late incoming translations into a new bugfix release (as these bugfix releases are usually done from `release` without prior merging of `master` onto `release`).
+
 Some strings (e. g.: program names, URI, unit values) should not be translated. Those strings are to be stored in `/main/res/values/strings_not_translatable.xml` and marked with `translatable="false"`.
 
 This wiki article describes the workflow from/to Crowdin as well as the needed related actions on the cgeo/cgeo repository on Github.
@@ -38,21 +40,31 @@ For all automated actions described below, Crowdin is configured to use the Gith
 
 ### New source files to Crowdin
 
-New strings added into the files `/main/res/values/strings.xml` and `/cgeo-contacts/res/values/string.xml` will automatically be fetched by Crowdin on each commit to the `master` branch of the cgeo/cgeo repository (a max. 10 minute delay might apply). 
+The following applies for branches `master` and `release`.
+
+New strings added into the files `/main/res/values/strings.xml` and `/cgeo-contacts/res/values/string.xml` will automatically be fetched by Crowdin on each commit to the relevant branches of the cgeo/cgeo repository (a max. 10 minute delay might apply). 
 After being fetched by Crowdin the source strings will be visible in the project and available for translation without need of any manual action.
 
 The according configuration is stored in `config.yml` in the root directory of the `master` branch and can be changed in case of need to include more files and/or directories. Alternatively it is possible to use an GUI based configuration approach in the Crowdin project settings, which will then push a new `config.yml` to our repository.
 
+Crowdin will automatically handle duplicated strings between the branches (which is the normal case as the strings on our branches are rather similar) such that duplicated strings will get the same translation (only need to be translated once by contributors on Crowdin) applied to both branches.
+
 ### New translations from Crowdin
 
-Crowdin will push all new proofread translation to the branch `l10n_master` of the cgeo/cgeo repository once every 24 hours (configurable in the Crowdin project settings). Individual commits will be created by Crowdin for each file and language changed. Additionally a pull request will be automatically created to merge `l10n_master` into `master`. Subsequent translations coming in at a later point of time will be added to `l10n_master` and therefore also added to the existing open pull request.
+Crowdin will push all new proofread translation to the branches `l10n_master` / `l10n_release` of the cgeo/cgeo repository once every 24 hours (configurable in the Crowdin project settings). Individual commits will be created by Crowdin for each file and language changed. Additionally pull requests will be automatically created to merge `l10n_master` / `l10n_release` into `master` / `release`. Subsequent translations coming in at a later point of time will be added to related `l10n_*` branch and therefore also added to the existing open pull requests for each branch.
 
-The pull request needs to be reviewed and merged manually by a member of the team. In order to minimize the amount of commits on our `master` branch, the pull request should be squashed during merge (Github UI function).
+The pull requests needs to be reviewed and merged manually by a member of the team. In order to minimize the amount of commits on our branches, the pull requests should be squashed during merge (Github UI function).
 
 **Important:**
+After merging the changes of `l10n_*`  these branches needs to be deleted, to allow Crowdin to recreate it on the next push event based on current state of our head branches and base the commits against the most current state (including the already merged translations). 
+Due to our repository settings the deletion of the `l10n_*` branches should be done automatically after merging, else it can be done easily via the Github UI directly after merging the pull request (a delete button is shown). 
 
-After merging the changes of `l10n_master` into `master` the `l10n_master` branch needs to be deleted, to allow Crowdin to recreate it on the next push event based on current state of `master` and base the commits against the most current state (including the already merged translations). 
-The deletion of the `l10n_master` branch can be done easily during merge via the Github UI directly after merging the pull request (a delete button is shown). 
+### Conflict handling between branches
+
+We regularly merge changes on `release` back into `master` due to our branch and release strategy (see xxx). As translated files might be modified on both branches these merges might produce conflicts.
+In order to avoid this we implemented the following method, which should avoid all such conflicts:
+As Crowdin delivers all needed translations to each branch, there is no technical need to merge strings translated on `release` back into `master`.
+
 
 ## Translation to new languages
 
