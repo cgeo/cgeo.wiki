@@ -22,7 +22,7 @@ Development
 
 Usage
  * [[Creating offline maps|How-to-create-your-own-offline-maps]]
- * [[Debug logging functionality in c:geo|Debug-logging-functionality]]
+ * [[Send a debug log to the develoeprs|Send-log-to-developers]]
  * [['New Map' feature description]]
 
 Technical documentation
