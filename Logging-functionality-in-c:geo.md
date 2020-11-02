@@ -49,10 +49,6 @@ In some cases the support team may send this file to you (which might contain di
 
 4. You should now have a couple of log files in the "logfiles" directory beneath your c:geo directory, their filenames starting either with "logfile" or with "login". Please send those files to our support e-mail address
 
+5. Rename or delete the `log-properties.txt` to deactivate the logging.
 
-(This is to activate a certain log level in c:geo. File can (and should) be deleted or renamed after the issue has been resolved.)
-activate logging using Settings => System => Debug
-
-## Important note: 
-Logs you sent to the developers will not be archived, published, redistributed... or anything else. They will just be read by the developers, analyzed and deleted afterwards.
-In case we need to redistribute your log (e.g. on our bugtracker) we will ask for your agreement in beforehand and take appropriate steps to remove any personal information before redistribution.
+**TO BE CLARIFIED (Remark:Lars):** Can this file be used to generate a logfile if c:geo cannot be started or at least the user is unable to use the "Generate logfile" and/or "Enable debug logging" function? Otherwise I do not understand the advantage ot it?!
