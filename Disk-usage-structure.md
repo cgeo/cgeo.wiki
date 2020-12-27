@@ -30,10 +30,16 @@ We have three options implemented:
 - `<1>/GeocacheData/` (fallback if neither emulated nor real sdcard is available)
 
 ## Backup
-Backups should be easily accessible by the user, therefore we store them in a visible directory `<3>/cgeo/backup/cgeo.sqlite`.
+Backups should be easily accessible by the user, therefore we store them in a visible directory, in subdirs of `<3>/cgeo/backup/` named by date & time (format: `YYYY-MM-DD HH-MM`). Backup file of database will be named `cgeo.sqlite`, backup of program settings `cgeo-settings.xml`.
 
 ## GPX Import/Export
 The default directory for GPX export/import targets a subdirectory of `<3>/cgeo/` namely `gpx` in order to have everything at a single place. Still the user should be able to select his preferred directory.
+
+## Logfiles
+Logfiles created by using one of the debug functions in c:geo are stored in `<3>/cgeo/logfiles/`.
+
+## Offline map files
+If no user-defined map directory is set, a downloaded offline map file will be stored in `<3>/cgeo/maps/`.
 
 ## Field note export
 Field notes are exported to `<3>/cgeo/field-notes/`.
