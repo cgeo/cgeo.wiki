@@ -62,16 +62,44 @@ All methods of reading and writing local data to android can be classified with 
 
 Also, many methods differentiate on where the data is actually stored. This might be:
 * **internal** storage: this is typically placed in build-in memory of the device and can be considered "stable" (it is always there)
-* **external** storage: typically plaved on an SD card, data placed here might or might not be available since SD cards can be removed from device
+* **external** storage: typically plaved on an SD card, data placed here might or might not be available since SD cards can be removed from device. NOrmally SD card is emulated on internal storage if not available though.
 
 ## Files
 
 The classical Java `File `interface is the traditional and most familiar way to access data. Android provides various methods to get locations of standard folders. Starting with API21 and enforced with API30, Android does no longer allow accessing public data using File API. Private data however can still be accessed. This policy is the reason for most of the deprecations of some very useful methods in the following list.
 
 |  # | Accessed directory                 | API method                         | Public? | External/Internal | Deprecation status
-|----|------------------------------------|--------------------------------------------|---------|----------|----|
-| F1 | Private internal App storage space | Context.getFilesDir()                      | ❌ | internal | ok |
-| F2 | Private internal App storage space | Context.getExternalFilesDir()              | ✔ -API28, ❌ API29+ | external| ok |
-| F3 | Public external Storage Space      | Environment.getExternalStorageDirectory()  | ✔ -API28, ❌ API29+ | external| ❌ Deprecated for API29+ |
+|----|------------------------------------|------------------------------------------------|---------|----------|----|
+| F1 | Private internal App storage space | Context.getFilesDir()                          | ❌ | internal | ok |
+| F2 | Private internal App storage space | Context.getExternalFilesDir()                  | ✔ -API28, ❌ API29+ | external| ok |
+| F3 | Public external Storage Space      | Environment.getExternalStorageDirectory()      | ✔ -API28, ❌ API29+ | external| ❌ Deprecated for API29+ |
+| F4 | Public external media files        | Environment.getExternalStoragePublicDirectory()| ✔ | external | ❌ Deprecated for API29+, but surprisingly still working even in API30 |
+
+In summary, Android still encourages the use of Files for all app-private data while it is pushing apps to use either SAF or MediaStore API for all public data. As an example here is the documentation of one of the methods above: https://developer.android.com/training/data-storage/shared/media
+
+## Storage Access Framework: Scoped storage
+
+The Storage Access Framework is meant for usage of public data shared between applications. Its idea is to let the user select explicitely files or directories she wants to share with the app. This is done using Intents where the most important ones are:
+* `Intent#ACTION_OPEN_DOCUMENT`: opens a single document/file for read
+* `Intent#ACTION_CREATE_DOCUMENT`: creates a new document where the application can then write to 
+* `Intent#ACTION_OPEN_DOCUMENT_TREE`: opens a whole directory for read and/or write
+All file/directory selection is done in the intent, the app just gets an Uri in return which can then be accessed using the SAF API. A most interesting feature of SAF is that permissions granted to the app by the user using the aboive intent can be persisted by the app (and are thus also available after restart). However, it is always the user who was to explicitely grant these permissions at least one time using the mentioned intents.
+
+This also means that when using SAF the app can't control the file/folder structure used by the user any more. Only inside a directory where access was granted via `Intent#ACTION_OPEN_DOCUMENT_TREE` the app can create structures freely.
+
+More information can be found here: https://developer.android.com/preview/privacy/storage
+
+## MediaStore API
+
+The MediaStoreAPI is a way to access the common media collections maintained in an android system (Images, Videos, Music, Documents and so on). Each such collection has an Uri to access it with which can be retrieved using the class MediaStore. For example, the uri representing the "Documents" collection stored on external storage can be retrieved via `MediaStore.Files.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)`.
+
+Once we have such an Uri, the collection can be accessed using SQL-like commands (insert, query, update, delete) via a ContentResolver. More information about the API can be found here: https://developer.android.com/training/data-storage/shared/media
+
+Some notes about this API:
+* API is "collection-oriented", not "folder-structure-oriented". Relevant Collections are e.g. "Files" (=Documents or Downloads) or "Images" (=Pictures or DCIM)
+* Can be accessed in a SQL-Database-like fashion (insert, query, update, delete commands)
+* BUT: does not allow the application to structure collection beyond a "system folder" structure (choosing is limited to e.g. selection "Pictures" or "DCIM for images or "Documents" or "Downloads" for Documents, via REL_PATH, starting with SDK29 only)
+* only allows to access files written by cgeo itself (this restriction would be fine of course)
+
                                                          
 
