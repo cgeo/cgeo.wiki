@@ -68,12 +68,12 @@ Also, many methods differentiate on where the data is actually stored. This migh
 
 The classical Java `File `interface is the traditional and most familiar way to access data. Android provides various methods to get locations of standard folders. Starting with API21 and enforced with API30, Android does no longer allow accessing public data using File API. Private data however can still be accessed. This policy is the reason for most of the deprecations of some very useful methods in the following list.
 
-|  # | Accessed directory                 | API method                         | Public? | External/Internal | Deprecation status
-|----|------------------------------------|------------------------------------------------|---------|----------|----|
-| F1 | Private internal App storage space | Context.getFilesDir()                          | ❌ | internal | ok |
-| F2 | Private internal App storage space | Context.getExternalFilesDir()                  | ✔ -API28, ❌ API29+ | external| ok |
-| F3 | Public external Storage Space      | Environment.getExternalStorageDirectory()      | ✔ -API28, ❌ API29+ | external| ❌ Deprecated for API29+ |
-| F4 | Public external media files        | Environment.getExternalStoragePublicDirectory()| ✔ | external | ❌ Deprecated for API29+, but surprisingly still working even in API30 |
+|  #           | Accessed directory                 | API method                         | Public? | External/Internal | Deprecation status
+|--------------|------------------------------------|------------------------------------------------|---------|----------|----|
+| **Ctx.Int**  | Private internal App storage space | Context.getFilesDir()                          | ❌ | internal | ✔ ok to use |
+| **Ctx.Ext**  | Private internal App storage space | Context.getExternalFilesDir()                  | ✔ -API28, ❌ API29+ | external| ✔ ok to use |
+| **Env.Ext**  | Public external Storage Space      | Environment.getExternalStorageDirectory()      | ✔ -API28, ❌ API29+ | external| ❌ Depr API29+ |
+| `Env.ExtPub` | Public external media files        | Environment.getExternalStoragePublicDirectory()| ✔ | external | ❌ Deprecated for API29+, but surprisingly still working even in API30 |
 
 In summary, Android still encourages the use of Files for all app-private data while it is pushing apps to use either SAF or MediaStore API for all public data. As an example here is the documentation of one of the methods above: https://developer.android.com/training/data-storage/shared/media
 
