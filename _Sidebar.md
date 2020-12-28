@@ -30,6 +30,7 @@ Technical documentation
  * [[GPS low power mode|Low-power-mode]]
  * [[DB Schema|db-schema]]
  * [[Disk Usage Structure|Disk-usage-structure]]
+   * [[Migration to Android 11|Disk-Usage-migration-towards-Android-11]]
 
 Misc
  * [[Project roots and history]]
