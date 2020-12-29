@@ -2,6 +2,28 @@
 
 ## Active device installs
 
+## 29.12.2020
+
+Version	API	User	Percentage
+Android 11	30	50.018	5,9%
+Android 10	29	427.688	50,2%
+Android 9	28	154.199	18,1%
+Android 8.1	27	26.196	3,1%
+Android 8.0	26	80.062	9,4%
+Android 7.1	25	17.432	2,0%
+Android 7	24	41.215	4,8%
+Android 6	23	27.614	3,2%
+Android 5.1	22	8.384	1,0%
+Android 5	21	6.461	0,8%
+Android 4.4	19	8.520	1,0%
+Android 4.3	18	870	0,1%
+Android 4.2	17	1.679	0,2%
+Android 4.1	16	1.493	0,2%
+Android 4.0.3-4.0.4	15	99	0,0%
+older		208	0,0%
+
+
+
 ### 14.05.2020
 
 Version | Percentage | Devices 
