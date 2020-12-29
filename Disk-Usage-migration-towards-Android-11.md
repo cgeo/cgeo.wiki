@@ -29,10 +29,10 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 
 | Component | Implementation Status | Unit test status |
 |-----------|-----------------------|------------------|
-|PublicLocal* & FolderLocation | implemented to support FILE/SAF/SUbfolders, not yet MediaStore. Supports user-defined dir with default as fallback. All file handling methods implemented (create, delete, list, write/read). Copy function for migration prepated | building up |
+|PublicLocal* & FolderLocation | implemented to support FILE/SAF/SUbfolders, not yet MediaStore. Supports user-defined dir with default as fallback. All file handling methods implemented (create, delete, list, write/read). Bulk-copy/move/delete for migration is implemented | done |
 |Offline Map refactoring | done | no tests available | 
 | ImageUtils refactoring | - (needs to be converted from File usage to Stream/Uri usage) | - | 
-| Other Utils | Created: UriUtils, FileNameCreator | building up |
+| Other Utils | Created: UriUtils, FileNameCreator | done |
 | Integration in Settings | done for Offline Maps and Base Dir | - |
 | Integration in c:geo wizard | - | - |
-| Migration routines | only copy routine | - |
+| Migration routines | copy/move routine ready | - |
