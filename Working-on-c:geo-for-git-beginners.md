@@ -163,6 +163,9 @@ Some notes:
 * Interactive rebase rewrites git history. This is only save when used on branches/repositories where you are the single user
 
 ## Other useful commands
+
+This is a more or less unsorted list of useful git commands
+
 * Show differences:
   * check what a `git commit` would upload / what did you do since your last commit:
     * `git diff`
@@ -180,3 +183,5 @@ Some notes:
     * `git push -d origin <branchname>`
   * Undelete a deleted branch:
     * `git switch -c <branchname> <sha>` (`<sha>` being the checksum determined by `git reflog`)
+* reflog
+  * pretty formatted reflog:  `git reflog --format='%C(auto)%h %<|(20)%gd %C(blue)%cr%C(reset) %C(red)%an%C(reset) %gs (%s)'`
