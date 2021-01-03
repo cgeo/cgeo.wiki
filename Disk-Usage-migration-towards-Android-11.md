@@ -4,7 +4,10 @@ The current state is stored on branch `storage_framework`. Status is as of 28.12
 
 Abbrevations are used as defined in Disk Usage Wiki page here: https://github.com/cgeo/cgeo/wiki/Disk-usage-structure 
 
-# Public Folders
+
+# Implementation state
+
+## Public Folders
 
 
 | Folder | Implementation Status | Test Status |
@@ -18,14 +21,14 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | maps | done | sometests done by moving-bits | 
 | _themes | - | - |
 
-# Public file selection
+## Public file selection
 
 | Use Case| Implementation Status | Test Status |
 |--------|-----------------------|-------------|
 | GPX import   | Framework ready, but not yet integrated | - | 
 | Log images   | n/a: Selection already via Intent | - |
 
-# Frameworks and technical components
+## Frameworks and technical components
 
 | Component | Implementation Status | Unit test status |
 |-----------|-----------------------|------------------|
