@@ -9,13 +9,13 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 
 | Folder | Implementation Status | Test Status |
 |--------|-----------------------|-------------|
-| base   | SAF selection via Settings, default/fallback to Files:Env.ExtPub (Documents/cgeo). Currently SAF usage is optional, not mandatory | some tests done by moving-bits | 
-| backup (special case: has subfolders) | - | - |
-| gpx        | - | - |
-| logfiles   | logfiles fully implemented (incl. sharing by email), heap dump not yet implemented | some tests done by moving-bits |
+| base   | done                  | some tests done by moving-bits | 
+| backup | - | - |
+| gpx    | - | - |
+| logfiles   | done for logfiles | some tests done by moving-bits |
 | field-notes | - | - |
-| Pictures/cgeo (for offline log images) | - (ImageUtils must be converted first, migration concept necessary) | - |
-| maps | SAF selection via Settings, default/fallback to BASE/maps, fully implemented inc. Map Download | sometests done by moving-bits | 
+| Log images| - (ImageUtils must be converted first, migration concept necessary) | - |
+| maps | done | sometests done by moving-bits | 
 | _themes | - | - |
 
 # Public file selection
@@ -36,3 +36,51 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | Integration in Settings | done for Offline Maps and Base Dir | - |
 | Integration in c:geo wizard | - | - |
 | Migration routines | copy/move routine ready | - |
+
+# Concepts
+
+## Principal concept
+
+* Each public folder is in principal user-definable by the end user. However, this option is only offered so far for directories BASE, OFFLINE_MAPS and OFFLINE_MAPS_THEMES. 
+* Default-Locations
+  * Default-Locations cannot be SAF/Documents-based because those have to be explicitely selected. So they are file-based.
+  * All folders have a sensible "default" setting which is taken in case the user has not done her own selection OR the currently user-defined location is not accessible. 
+  * Folders may have multiple default options. In this case the first default which is still accessible is used. That way we can "gracefully" migrate away from the existing "/cgeo" base folder while still providing access to it as long as Android 11 permits. 
+  * If none of the default options is accessible then a folder in the PRIVATE cgeo section is chosen as a last-resort
+* User-defined locations
+  * If the user self-selects a user-defined folder, it is always a SAF/Document-based folders
+  * For legacy-reasons user-defined location may be a file-based location (in case of existing settings for offline-maps/-themes dir not yet changed by user)
+* Migration
+  * On each user-initiated folder-change she is offered with the option to move or copy files from old folder to new one.
+  * This, combined with the default-mechanism to legacy-folders above, gives full migratability to users
+
+## Folder defaults
+
+| Folder      | Default(s)                          | Special  |
+|-------------|-------------------------------------|----------|
+| base        | file:/cgeo,  file://documents/cgeo  | - | 
+| backup      | <base>/backup                       | - |
+| gpx         | <base>/gpx                          | - |
+| logfiles    | <base>/logfiles                     | - |
+| field-notes | <base>/field-notes                  | - |
+| Log images  | TODO: maybe MediaStoreAPI?          | - |
+| maps        | <base>/maps                         | May also be user-defined based on legacy setting from < API30 |
+| map themes  | <base>/themes                       | May also be user-defined based on legacy setting from < API30 |
+
+## Folder Selection
+
+The following images shows the dialog sequence of a user changing his "base" folder from the old legacy "/cgeo" to a user-selected dir. The user chooses to copy the content of the old folder to the new one.
+
+![image](https://user-images.githubusercontent.com/6909759/103482685-8688ec00-4de2-11eb-8fb1-29f621e6b07a.png)
+
+![image](https://user-images.githubusercontent.com/6909759/103482720-b801b780-4de2-11eb-9bc2-b561da64a994.png)
+
+![image](https://user-images.githubusercontent.com/6909759/103482728-c9e35a80-4de2-11eb-8ca1-b0982ff8b558.png)
+
+## Migration
+
+On startup, c:geo checks whether the BASE directory is set to a user-defined, accessible location. If not the following dialog is displayed (where "ok" leads to folder selection for directory "base"). However, a change is not further enforced.
+
+![image](https://user-images.githubusercontent.com/6909759/103482677-71ac5880-4de2-11eb-8a63-b0f6a82285a2.png)
+
+Base dir can always be changed in Settings -> System
