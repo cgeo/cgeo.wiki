@@ -25,8 +25,10 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 
 | Use Case| Implementation Status | Test Status |
 |--------|-----------------------|-------------|
-| GPX import   | Framework ready, but not yet integrated | - | 
-| Log images   | n/a: Selection already via Intent | - |
+| GPX import   | done | - | 
+| Track   | framework ready | - | 
+| Individual Route  | framework ready | - | 
+| Log images   | not necessary, already done | - |
 
 ## Frameworks and technical components
 
