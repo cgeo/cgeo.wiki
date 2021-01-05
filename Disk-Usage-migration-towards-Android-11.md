@@ -15,11 +15,11 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | base   | done                  | some tests done by moving-bits | 
 | backup | - | - |
 | gpx    | - | - |
-| logfiles   | done for logfiles | some tests done by moving-bits |
+| logfiles   | done | some tests done by moving-bits |
 | field-notes | - | - |
 | Log images| - (ImageUtils must be converted first, migration concept necessary) | - |
 | maps | done | sometests done by moving-bits | 
-| _themes | - | - |
+| _themes | TODO: migration from file-based themes to Stream-based themes necessary | - |
 
 ## Public file selection
 
