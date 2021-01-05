@@ -36,11 +36,12 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 |-----------|-----------------------|------------------|
 |PublicLocal* & FolderLocation | implemented to support FILE/SAF/SUbfolders, not yet MediaStore. Supports user-defined dir with default as fallback. All file handling methods implemented (create, delete, list, write/read). Bulk-copy/move/delete for migration is implemented | done |
 |Offline Map refactoring | done | no tests available | 
+| Map Theme refactoring | - (needs to be converted from File usage to Stream/Uri usage) | - | 
 | ImageUtils refactoring | - (needs to be converted from File usage to Stream/Uri usage) | - | 
 | Other Utils | Created: UriUtils, FileNameCreator | done |
-| Integration in Settings | done for Offline Maps and Base Dir | - |
+| Integration in Settings | done for Offline Maps, Base Dir, test dir | - |
 | Integration in c:geo wizard | - | - |
-| Migration routines | copy/move routine ready | - |
+| Migration routines | done | - |
 
 # Concepts
 
@@ -59,20 +60,31 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
   * On each user-initiated folder-change she is offered with the option to move or copy files from old folder to new one.
   * This, combined with the default-mechanism to legacy-folders above, gives full migratability to users
 
-## Folder defaults
+## Folder selection
 
-| Folder      | Default(s)                          | Special  |
-|-------------|-------------------------------------|----------|
-| base        | file:/cgeo,  file://documents/cgeo  | - | 
-| backup      | <base>/backup                       | - |
-| gpx         | <base>/gpx                          | - |
-| logfiles    | <base>/logfiles                     | - |
-| field-notes | <base>/field-notes                  | - |
-| Log images  | TODO: maybe MediaStoreAPI?          | - |
-| maps        | <base>/maps                         | May also be user-defined based on legacy setting from < API30 |
-| map themes  | <base>/themes                       | May also be user-defined based on legacy setting from < API30 |
+| Folder         | Persistent/Transient | Default(s)                          | Special  |
+|----------------|----------------------|-------------------------------------|----------|
+| base           | P                    | file:/cgeo,  file://documents/cgeo  | - | 
+| backup         | P                    | <base>/backup                       | - |
+| gpx export     | P                    | <base>/gpx                          | Has legacy user-defined value. |
+| gpx import     | P                    | <base>/gpx                          | Has legacy user-defined value. Needed as "initial dir" for gpx import |
+| logfiles       | P                    | <base>/logfiles                     | Stores logfiles, heap dump, LogWriter-files and log configuration |
+| field-notes    | P                    | <base>/field-notes                  | - |
+| Log images     | P                    | TODO: maybe MediaStoreAPI?          | - |
+| maps           | P                    | <base>/maps                         | Has legacy user-defined value |
+| map themes     | P                    | <base>/themes                       | Has legacy user-defined value |
+| backup restore | T                    | subdirs of "backup"                 | Initial dir: backup dir. Needed to restore other backup than default |
 
-## Folder Selection
+## Single File Selection
+
+| Single File    | Persistent/Transient | Initial dir on select    |
+|----------------|----------------------|--------------------------|
+| GPX import     | T                    | gpx import               |
+| Track          | P                    | gpx import               |
+| Ind. Route     | P                    | gpx import               |
+| Log image      | T                    | none (decided by system) |
+
+## Persistent Folder Selection
 
 The following images shows the dialog sequence of a user changing his "base" folder from the old legacy "/cgeo" to a user-selected dir. The user chooses to copy the content of the old folder to the new one.
 
