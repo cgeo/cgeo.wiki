@@ -66,8 +66,7 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 |----------------|----------------------|-------------------------------------|----------|
 | base           | P                    | file:/cgeo,  file://documents/cgeo  | - | 
 | backup         | P                    | <base>/backup                       | - |
-| gpx export     | P                    | <base>/gpx                          | Has legacy user-defined value. |
-| gpx import     | P                    | <base>/gpx                          | Has legacy user-defined value. Needed as "initial dir" for gpx import |
+| gpx            | P                    | <base>/gpx                          | Has legacy user-defined value, mergind legacy gpxexport and gpximport. used also for exports of tracks, ind routes and trailhistory |
 | logfiles       | P                    | <base>/logfiles                     | Stores logfiles, heap dump, LogWriter-files and log configuration |
 | field-notes    | P                    | <base>/field-notes                  | - |
 | Log images     | P                    | TODO: maybe MediaStoreAPI?          | - |
