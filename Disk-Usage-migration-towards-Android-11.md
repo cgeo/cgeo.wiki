@@ -64,14 +64,14 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 
 | Folder         | Persistent/Transient | Default(s)                          | Special  |
 |----------------|----------------------|-------------------------------------|----------|
-| base           | P                    | file:/cgeo,  file://documents/cgeo  | - | 
+| base           | P, configurable      | file:/cgeo,  file://documents/cgeo  | - | 
 | backup         | P                    | <base>/backup                       | - |
-| gpx            | P                    | <base>/gpx                          | Has legacy user-defined value, mergind legacy gpxexport and gpximport. used also for exports of tracks, ind routes and trailhistory |
+| gpx            | P, configurable      | <base>/gpx                          | gpx import and gpx export are merged into one dir. dir is used as initial dir for gpx import, also for exports of cache-gpx, tracks, ind routes and trailhistory. Has legacy user-defined value: legacy gpx-import is preferred over gpx-export if both are set.  |
 | logfiles       | P                    | <base>/logfiles                     | Stores logfiles, heap dump, LogWriter-files and log configuration |
 | field-notes    | P                    | <base>/field-notes                  | - |
 | Log images     | P                    | TODO: maybe MediaStoreAPI?          | - |
-| maps           | P                    | <base>/maps                         | Has legacy user-defined value |
-| map themes     | P                    | <base>/themes                       | Has legacy user-defined value |
+| maps           | P, configurable      | <base>/maps                         | Has legacy user-defined value |
+| map themes     | P, configurable      | <base>/themes                       | Has legacy user-defined value |
 | backup restore | T                    | subdirs of "backup"                 | Initial dir: backup dir. Needed to restore other backup than default |
 
 ## Single File Selection
