@@ -81,7 +81,7 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 |----------------|----------------------|--------------------------|
 | GPX import     | T                    | gpx import               |
 | Track          | P                    | gpx import               |
-| Ind. Route     | P                    | gpx import               |
+| Ind. Route     | T                    | gpx import               |
 | Log image      | T                    | none (decided by system) |
 
 ## Persistent Folder Selection
