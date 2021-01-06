@@ -13,7 +13,7 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | Folder | Implementation Status | Test Status |
 |--------|-----------------------|-------------|
 | base   | done                  | some tests done by moving-bits | 
-| backup | - | - |
+| backup | done | - |
 | gpx    | - | - |
 | logfiles   | done | some tests done by moving-bits |
 | field-notes | - | - |
