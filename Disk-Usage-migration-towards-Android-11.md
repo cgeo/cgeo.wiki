@@ -84,7 +84,7 @@ Each folder has one of three "Types"
 | maps               | U    | <base>/maps                         | Has legacy user-defined value |
 | map themes         | U    | <base>/themes                       | Has legacy user-defined value |
 | backup restore     | T    | subdirs of "backup"                 | Init dir: backup. Needed to restore other backup than default |
-|Spoilers?           | D    | <base>/GeocachePhotos               | What is this? Is this needed? Contains Spoilers from OC and SU |
+|Spoilers?           | D    | <base>/GeocachePhotos               | What is this? Is this needed? Contains Spoilers from OC and SU  Edit Lars: Needed: https://manual.cgeo.org/en/spoilersync |
 | Test Folder        | U    | (none)                              | Special folder used for unit testing of SAF framework. Only visible in Debug-mode |
 
 ## Single File Selection
