@@ -21,7 +21,7 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | maps | done | sometests done by moving-bits | 
 | _themes | - (Prep in master necessary: migration from file-based themes to Stream-based themes) | - |
 |Spoilers?| ? is this needed (GeocachePhotos) | - |
-|Unit Test| done | done (via unit tests) |
+|Test Folder| done | done (via unit tests) |
 
 ## Public file selection
 
