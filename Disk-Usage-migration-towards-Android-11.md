@@ -48,33 +48,42 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 
 ## Principal concept
 
+The concept of a "persistable" Folder is introduced (class "PersistableFolder"). For each "public folder" an (enum) instance of this class is created
 * Each public folder is in principal user-definable by the end user. However, this option is only offered so far for directories BASE, OFFLINE_MAPS and OFFLINE_MAPS_THEMES. 
-* Default-Locations
-  * Default-Locations cannot be SAF/Documents-based because those have to be explicitely selected. So they are file-based.
+* Each public folder has a Default-Location which is used when the user has not (or cannot) select an own location
+  * Default-Locations cannot be SAF/Documents-based because those have to be explicitely selected. So they are either file-based or based on another public folder's location (which in turn may be SAF-based).
   * All folders have a sensible "default" setting which is taken in case the user has not done her own selection OR the currently user-defined location is not accessible. 
   * Folders may have multiple default options. In this case the first default which is still accessible is used. That way we can "gracefully" migrate away from the existing "/cgeo" base folder while still providing access to it as long as Android 11 permits. 
-  * If none of the default options is accessible then a folder in the PRIVATE cgeo section is chosen as a last-resort
-* User-defined locations
+  * If none of the default options is accessible then a folder in the PRIVATE cgeo section is chosen as a last-resort. This way it is ensured that each public folder is always accessible to c:geo
+* Each folder MAY store a User-defined location as well. This is a location which was explicitely selected by user using SAF dialogs.
   * If the user self-selects a user-defined folder, it is always a SAF/Document-based folders
-  * For legacy-reasons user-defined location may be a file-based location (in case of existing settings for offline-maps/-themes dir not yet changed by user)
+  * For legacy-reasons user-defined location may be file-based locations too (in case of existing settings for offline-maps/-themes dir not yet changed by user), but those are then only assigend by system (not by user).
 * Migration
-  * On each user-initiated folder-change she is offered with the option to move or copy files from old folder to new one.
+  * On each user-initiated folder-change , the user gets the option to move or copy files from old folder to new one. Default is "do nothing" (TODO: other values may be discussed, "Move" was suggested)
   * This, combined with the default-mechanism to legacy-folders above, gives full migratability to users
+  * On each c:geo startup, it is checked whether the BASE-folder is used-defined AND accessible. If not, a reminder is triggered to the user to change this.
+  * This startup reminder shall be integrated into the Installation Wizard
 
 ## Folder selection
 
-| Folder             | Persistent/Transient | Default(s)                          | Special  |
+Each folder has one of three "Types"
+* T (transient): folder is selected on-the-fly by user, used for single use case and then forgotten
+* D (defaulted): folder has a fixed default value which can not be overridden by user
+* U (user-selectable): folder can be freely selected by user, but has a default location as fallback in case the user doesn't do that
+
+
+| Folder             | Type | Default(s)                          | Special  |
 |--------------------|----------------------|-------------------------------------|----------|
-| base               | P, configurable      | file:/cgeo,  file://documents/cgeo  | - | 
-| backup             | P                    | <base>/backup                       | - |
-| gpx                | P, configurable      | <base>/gpx                          | gpx import and gpx export are merged into one dir. dir is used as initial dir for gpx import, also for exports of cache-gpx, tracks, ind routes and trailhistory. Has legacy user-defined value: legacy gpx-import is preferred over gpx-export if both are set.  |
-| logfiles           | P                    | <base>/logfiles                     | Stores logfiles, heap dump, LogWriter-files and log configuration |
-| field-notes        | P                    | <base>/field-notes                  | - |
-| Offline Log images | P                    | TODO: maybe MediaStoreAPI?          | - |
-| maps               | P, configurable      | <base>/maps                         | Has legacy user-defined value |
-| map themes         | P, configurable      | <base>/themes                       | Has legacy user-defined value |
-| backup restore     | T                    | subdirs of "backup"                 | Init dir: backup. Needed to restore other backup than default |
-|Spoilers?           | P                    | <base>/GeocachePhotos               | What is this? Is this needed? Contains Spoilers from OC and SU |
+| base               | U    | file:/cgeo,  file://documents/cgeo  | - | 
+| backup             | D    | <base>/backup                       | - |
+| gpx                | U    | <base>/gpx                          | gpx import and gpx export are merged into one dir. dir is used as initial dir for gpx import, also for exports of cache-gpx, tracks, ind routes and trailhistory. Has legacy user-defined value: legacy gpx-import is preferred over gpx-export if both are set.  |
+| logfiles           | D    | <base>/logfiles                     | Stores logfiles, heap dump, LogWriter-files and log configuration |
+| field-notes        | D    | <base>/field-notes                  | - |
+| Offline Log images | D    | TODO: maybe MediaStoreAPI?          | - |
+| maps               | U    | <base>/maps                         | Has legacy user-defined value |
+| map themes         | U    | <base>/themes                       | Has legacy user-defined value |
+| backup restore     | T    | subdirs of "backup"                 | Init dir: backup. Needed to restore other backup than default |
+|Spoilers?           | D    | <base>/GeocachePhotos               | What is this? Is this needed? Contains Spoilers from OC and SU |
 
 ## Single File Selection
 
