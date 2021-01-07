@@ -17,9 +17,10 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | gpx    | done  | - |
 | logfiles   | done | some tests done by moving-bits |
 | field-notes | - | - |
-| Log images| - (Prep in master necessary: ImageUtils must be converted to stream-based) | - |
+| Offline Log images| - (Prep in master necessary: ImageUtils must be converted to stream-based) | - |
 | maps | done | sometests done by moving-bits | 
 | _themes | - (Prep in master necessary: migration from file-based themes to Stream-based themes) | - |
+|Spoilers?| ? is this needed (GeocachePhotos) | - |
 
 ## Public file selection
 
@@ -73,6 +74,7 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | maps           | P, configurable      | <base>/maps                         | Has legacy user-defined value |
 | map themes     | P, configurable      | <base>/themes                       | Has legacy user-defined value |
 | backup restore | T                    | subdirs of "backup"                 | Initial dir: backup dir. Needed to restore other backup than default |
+|Spoilers?       | P                    | <base>/GeocachePhotos               | What is this? Is this needed? Contains Spoilers from OC and SU |
 
 ## Single File Selection
 
