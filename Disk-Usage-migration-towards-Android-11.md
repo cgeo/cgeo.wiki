@@ -13,13 +13,13 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | Folder | Implementation Status | Test Status |
 |--------|-----------------------|-------------|
 | base   | done                  | some tests done by moving-bits | 
-| backup | done | - |
-| gpx    | - | - |
+| backup | - (Preparation in master necessary) | - |
+| gpx    | done  | - |
 | logfiles   | done | some tests done by moving-bits |
 | field-notes | - | - |
-| Log images| - (ImageUtils must be converted first, migration concept necessary) | - |
+| Log images| - (Prep in master necessary: ImageUtils must be converted to stream-based) | - |
 | maps | done | sometests done by moving-bits | 
-| _themes | TODO: migration from file-based themes to Stream-based themes necessary | - |
+| _themes | - (Prep in master necessary: migration from file-based themes to Stream-based themes) | - |
 
 ## Public file selection
 
