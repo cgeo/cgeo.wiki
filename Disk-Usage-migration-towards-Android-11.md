@@ -20,7 +20,7 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | Offline Log images| - (Prep in master necessary: ImageUtils must be converted to stream-based) | - |
 | maps | done | sometests done by moving-bits | 
 | _themes | - (Prep in master necessary: migration from file-based themes to Stream-based themes) | - |
-|Spoilers?| ? is this needed (GeocachePhotos) | - |
+|Spoilers?| ? is this needed (GeocachePhotos) Edit Lars: Needed: https://manual.cgeo.org/en/spoilersync| - |
 |Test Folder| done | done (via unit tests) |
 
 ## Public file selection
