@@ -113,3 +113,68 @@ On startup, c:geo checks whether the BASE directory is set to a user-defined, ac
 ![image](https://user-images.githubusercontent.com/6909759/103482677-71ac5880-4de2-11eb-8a63-b0f6a82285a2.png)
 
 Base dir can always be changed in Settings -> System
+
+# Using the framework
+
+All Framework classes can be found in package `cgeo.geocaching.storage`. 
+
+* A File or Directory in SAF is represented by its Uri (`android.net.Uri`). 
+* To unify Folder handling though, directories were further abstracted in the new class `cgeo.geocaching.storage.Folder`
+* All public folders have an instance in the enum `PersistableFolder`
+* To read from or write into files, methods readFromUri resp writeToUri of class ContentStorage are used
+
+A code example showing basic function usage can be found in test class `cgeo.geocaching.storage.ContentStorageTest`, method `testSimpleExample`
+
+
+```java
+    public void testSimpleExample() throws IOException {
+
+        //This is a simple example for usage of contentstore
+
+        //List the content of the LOGFILES directory, write for each file its name, size and whether it is a directory
+        final List<ContentStorage.FileInformation> files = ContentStorage.get().list(PersistableFolder.LOGFILES);
+        for (ContentStorage.FileInformation file : files) {
+            Log.i("  File: " + file.name + ", size: " + file.size + ", isDir: " + file.isDirectory);
+        }
+
+        //Create a new subfolder with name "my-unittest-subfolder" in LOGFILES
+        final Folder mysubfolder = Folder.fromPersistableFolder(PersistableFolder.LOGFILES, "my-unittest-subfolder");
+        ContentStorage.get().ensureFolder(mysubfolder, true);
+
+        //Create a new file in this subfolder
+        final Uri myNewFile = ContentStorage.get().create(mysubfolder, "myNewFile.txt"); //in prod code: check for null!
+
+        //write something to that new File
+        Writer writer = null;
+        try {
+            final OutputStream os = ContentStorage.get().openForWrite(myNewFile); //in prod code: check for null!
+            writer = new OutputStreamWriter(os, "UTF-8");
+            writer.write("This is a test");
+
+        } finally {
+            IOUtils.closeQuietly(writer);
+        }
+
+        //read the same file out again
+        BufferedReader reader = null;
+        try {
+            final InputStream is = ContentStorage.get().openForRead(myNewFile); //in prod code: check for null!
+            reader = new BufferedReader(new InputStreamReader(is, "UTF-8"));
+            final String line = reader.readLine();
+            assertThat(line).isEqualTo("This is a test");
+
+        } finally {
+            IOUtils.closeQuietly(reader);
+        }
+
+        //delete the created file
+        ContentStorage.get().delete(myNewFile);
+
+        //delete the created folder
+        ContentStorage.get().delete(mysubfolder.getUri());
+
+        //check out the other functions of ContentStorage
+        //More complex operations (e.g. copyAll, deleteAll) can be found in class FolderUtils.
+        
+    }
+```
