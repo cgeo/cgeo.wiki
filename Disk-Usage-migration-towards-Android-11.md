@@ -21,6 +21,7 @@ Abbrevations are used as defined in Disk Usage Wiki page here: https://github.co
 | maps | done | sometests done by moving-bits | 
 | _themes | - (Prep in master necessary: migration from file-based themes to Stream-based themes) | - |
 |Spoilers?| ? is this needed (GeocachePhotos) | - |
+|Unit Test| done | done (via unit tests) |
 
 ## Public file selection
 
@@ -84,6 +85,7 @@ Each folder has one of three "Types"
 | map themes         | U    | <base>/themes                       | Has legacy user-defined value |
 | backup restore     | T    | subdirs of "backup"                 | Init dir: backup. Needed to restore other backup than default |
 |Spoilers?           | D    | <base>/GeocachePhotos               | What is this? Is this needed? Contains Spoilers from OC and SU |
+| Test Folder        | U    | (none)                              | Special folder used for unit testing of SAF framework. Only visible in Debug-mode |
 
 ## Single File Selection
 
