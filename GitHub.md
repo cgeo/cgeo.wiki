@@ -23,6 +23,8 @@ https://app.codacy.com/organizations/gh/cgeo/repositories
 The dependabot is a GitHub service, There are no external ressources.
 To configure dependabot see https://docs.github.com/en/free-pro-team@latest/github/administering-a-repository/keeping-your-dependencies-updated-automatically.
 
+The configuration file can be checked at https://dependabot.com/docs/config-file/validator/.
+
 You can trigger Dependabot actions by commenting on PR:
 - `@dependabot rebase` will rebase the PR
 - `@dependabot recreate` will recreate the PR, overwriting any edits that have been made to it
