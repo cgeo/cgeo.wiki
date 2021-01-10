@@ -7,11 +7,11 @@ Therefore you need an account there to participate in the development.
 
 The c:geo uses an own build environment. It is based on Jenkins. You can found it at https://ci.cgeo.org .
 
-Integrated in GitHub is also a translation system with crowdin, see https://github.com/cgeo/cgeo/wiki/Translation-%28L18N%29.
+Integrated in GitHub is also a translation system with **crowdin**, see https://github.com/cgeo/cgeo/wiki/Translation-%28L18N%29.
 
-A code quality check is integrated in GitHub with Codacy. Details see below.
+A code quality check is integrated in GitHub with **Codacy**. Details see below.
 
-To easier see which dependencies where changed we integrated dependabot. Details see below.
+To easier see which dependencies where changed we integrated **dependabot**. Details see below.
 
 ## Codacy
 
