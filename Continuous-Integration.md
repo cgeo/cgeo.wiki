@@ -22,3 +22,13 @@ Jenkins is configured with 2 executors. This allows to run multiple jobs in para
 ## Don't restart Jenkins
 
 Jenkins can generally be restarted from the web page. This should not be done, as the installation is somewhat special. Restarts should therefore always be done by mucek4 from the terminal.
+
+# Jenkins Plugins
+
+## GitHub Pull Request Builder Plugin
+
+We implemented in our CI the GitHub Pull Request Builder Plugin.
+
+When a new pull request is opened in the project and the author of the pull request isn't whitelisted, builder will ask **`Can one of the admins verify this patch?`**. One of the admins can comment **`ok to test`** to accept this pull request for testing, **`test this please`** for one time test run and **`add to whitelist`** to add the author to the whitelist.
+For more details see https://github.com/jenkinsci/ghprb-plugin/blob/master/README.md .
+
