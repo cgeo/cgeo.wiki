@@ -30,5 +30,6 @@ You can trigger Dependabot actions by commenting on PR:
 - `@dependabot recreate` will recreate the PR, overwriting any edits that have been made to it
 - `@dependabot reopen` will reopen this PR if it is closed
 
+While it is also possible to add dependencies to the ignore-list via `@dependabot ignore this dependency` we decided to "forbid" this command. Please rather change the configuration file instead, so that we can easily see which dependencies are currently ignored.
 
 
