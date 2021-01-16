@@ -100,9 +100,19 @@ Each folder has one of three "Types"
 
 The following images shows the dialog sequence of a user changing his "base" folder from the old legacy "/cgeo" to a user-selected dir. The user chooses to copy the content of the old folder to the new one.
 
-![image](https://user-images.githubusercontent.com/6909759/103482685-8688ec00-4de2-11eb-8fb1-29f621e6b07a.png)
+If the user currently has the default option selected:
+
+![image](https://user-images.githubusercontent.com/6909759/104809232-0a33d700-57ec-11eb-83fd-d4156ee69d41.png)
+
+If the user currently has NOT the default option selected:
+
+![image](https://user-images.githubusercontent.com/6909759/104809242-1ae44d00-57ec-11eb-8788-347a4d5282d3.png)
+
+If user selects 'pick folder':
 
 ![image](https://user-images.githubusercontent.com/6909759/103482720-b801b780-4de2-11eb-9bc2-b561da64a994.png)
+
+If user has chosen copy or move option:
 
 ![image](https://user-images.githubusercontent.com/6909759/103482728-c9e35a80-4de2-11eb-8ca1-b0982ff8b558.png)
 
@@ -111,6 +121,10 @@ The following images shows the dialog sequence of a user changing his "base" fol
 On startup, c:geo checks whether the BASE directory is set to a user-defined, accessible location. If not the following dialog is displayed (where "ok" leads to folder selection for directory "base"). However, a change is not further enforced.
 
 ![image](https://user-images.githubusercontent.com/6909759/103482677-71ac5880-4de2-11eb-8a63-b0f6a82285a2.png)
+
+Clicking 'ok' leads to:
+
+![image](https://user-images.githubusercontent.com/6909759/104809255-3a7b7580-57ec-11eb-9fad-c19132ef2e0c.png)
 
 Base dir can always be changed in Settings -> System
 
