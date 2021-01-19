@@ -183,5 +183,7 @@ This is a more or less unsorted list of useful git commands
     * `git push -d origin <branchname>`
   * Undelete a deleted branch:
     * `git switch -c <branchname> <sha>` (`<sha>` being the checksum determined by `git reflog`)
+  * Retarget a branch from master to release
+    * `git rebase --onto release master` Afterwards, you need `git push --force-with-lease` to push the changes
 * reflog
   * pretty formatted reflog:  `git reflog --format='%C(auto)%h %<|(20)%gd %C(blue)%cr%C(reset) %C(red)%an%C(reset) %gs (%s)'`
