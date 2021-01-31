@@ -51,6 +51,10 @@ You have to do this one time only to set up your development environment. You wi
   * If you want to use `ssh`: `git remote add upstream git@github.com:cgeo/cgeo.git`
   * If you want to use `https`: `git remote add upstream https://github.com/cgeo/cgeo.git`
 
+Note that https will be desupported in 2021, so consider setting up ssh right from the start.
+
+In case you have to deal with multiple users on github using different ssh configs, check out this link: https://gist.github.com/jexchan/2351996
+
 **Optional initial settings:**
 * For Windows: set Notepad++ as git editor instead of `vim`: `git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -notabbar -nosession -noPlugin"`
 * For interactive rebase: set other message format (→ esp. includes author!): `git config --global rebase.instructionFormat "(%an <%ae>) %s"`
