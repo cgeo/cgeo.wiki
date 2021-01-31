@@ -45,7 +45,7 @@ You have to do this one time only to set up your development environment. You wi
 * open a `git-bash` and navigate to your root development folder (e.g. `d:\dev`)
 * Clone your forked repository:
   * If you want to use `ssh`: `git clone git@github.com:bruno/cgeo.git`
-  * If you want to use `https`: `git clone https://github.com/bruno/cgeo.git`
+  * If you want to use `https` (**Update**: note that `https` will be desupported by GitHub in August 2021, so rather use `ssh`): `git clone https://github.com/bruno/cgeo.git`
 * (the last step automatically created the standard alias `origin` for this remote repository)
 * Create alias `upstream` for the c:geo main repository:
   * If you want to use `ssh`: `git remote add upstream git@github.com:cgeo/cgeo.git`
