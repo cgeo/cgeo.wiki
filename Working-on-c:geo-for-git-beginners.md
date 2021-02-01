@@ -195,4 +195,4 @@ This is a more or less unsorted list of useful git commands
 
 
 ---
-To ignore the translation files while merging branches, you need to accept the `.gitconfig` configuration with running the following command in you're local cgeo repo: `git config --local include.path ../.gitconfig`
+To ignore the translation files while merging branches, you need to accept the `.gitconfig` configuration with running the following command in you're local cgeo repo: `git config --local include.path ../.gitconfig` (See issue [#9259](https://github.com/cgeo/cgeo/issues/9259))
