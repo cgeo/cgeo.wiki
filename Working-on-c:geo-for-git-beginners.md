@@ -191,3 +191,8 @@ This is a more or less unsorted list of useful git commands
     * `git rebase --onto release master` Afterwards, you need `git push --force-with-lease` to push the changes
 * reflog
   * pretty formatted reflog:  `git reflog --format='%C(auto)%h %<|(20)%gd %C(blue)%cr%C(reset) %C(red)%an%C(reset) %gs (%s)'`
+
+
+
+---
+To ignore the translation files while merging branches, you need to accept the `.gitconfig` configuration with running the following command in you're local cgeo repo: `git config --local include.path ../.gitconfig`
