@@ -53,6 +53,7 @@ To configure logging via file, you have to place a text file named `log-properti
 | `logging.throwonerror`       | Whether to throw exception on logged ERROR       | `true`, `false`                                | `false`| `true`  |
 | `logging.mincallerinfolevel` | Minimum log level at which to append caller info | `NONE`,`ERROR`,`WARN`,`INFO`,`DEBUG`,`VERBOSE` | `NONE` | `NONE`  |
 | `logging.callerinfomaxdepth` | For caller Info: how deep to trace up the stack  | Positive integer (1 - x)                       | 4      | 4       |
+| `logging.logfile`            | If present and set to non-empty value, then log info is (in addition to logcat) written to a log file in logfiles folder | String defining name of logfile written. Example: value `test` results in a logfile named `cgeo-log-test-(timestamp).txt` | (empty) | (empty) |
 
 The following rules apply:
 * If there is no `log-properties.txt` present then
