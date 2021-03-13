@@ -69,6 +69,19 @@ If merge conflicts apply this will automatically exclude these files from the me
 **Important:**
 For security reasons git will not automatically evaluate and use the content of the `.gitconfig` stored in our repository. All contributors, who directly merge branches on the cgeo/cgeo repository need to execute `git config --local include.path ../.gitconfig` once for their cloned local repository to allow git to evaluate and use the configuration in `.gitconfig`.
 
+### Manual upload of translation from Github to Crowdin
+
+In order to prevent accidental overwriting of translation contributions, the automated workflow (as described above) does not touch translated strings on Crowdin. In special cases however (e.g. a batch change to existing translations has been done) it might be necessary to back-sync translations from Github to Crowdin. This means, that translated strings existing in our repository shall be uploaded to Crowdin.
+
+This action can be triggered on demand on Crowdin by user with manager role as follows:
+- Open project settings
+- Select Integrations / Github
+- Click on the drop down arrow next to "Sync now" and select "Upload translations"
+- In the following window you have two options:
+  - Allow target translation to match source = This should be deactivated, as this will skip translations that match the original strings, as well as translations that are identical to the existing ones during the upload. Checking this option will (potentially) overwrite everything on Crowdin with our repository content (not tested yet).
+  - Approve added translations = This should be activated, as only approved translations are delivered via the normal translation workflow later on. Additionally translations coming from the repository can be considered approved.
+- Start the process by selecting "Upload" and give some minutes time to sync.
+- To verify the process select "Sync now" afterwards. There should not be any diff/PR from Crowdin to Github (except unrelated user contributions since last sync) if the process was successful.
 
 ## Translation to new languages
 
