@@ -83,6 +83,10 @@ This action can be triggered on demand on Crowdin by user with manager role as f
 - Start the process by selecting "Upload" and give some minutes time to sync.
 - To verify the process select "Sync now" afterwards. There should not be any diff/PR from Crowdin to Github (except unrelated user contributions since last sync) if the process was successful.
 
+**Important:**
+On the last occasion, where we tried this procedure, it resulted in problems with our `app_description*.txt` files due to conflicting auto-segmentation (meaning: some wrong segements were generated in the files, causing repeated or missing text blocks in the files). 
+The mess was cleaned up manually. This is most likely a bug in Crowdin. It needs to be evaluated how this could be avoided (e.g. selective upload, remove files from sync config before uploading).
+
 ## Translation to new languages
 
 Upon e.g. user request translation to new languages can be enabled as follows:
