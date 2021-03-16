@@ -1,6 +1,6 @@
 This is the current status of migration of disk usage for Android 11 where direct usage of public folders using File API is no longer allowed.
 
-Status is as of 10.3.21. SAF is available on master branch.
+Status is as of 16.03.21: SAF is available on release branch and related issues should be fixed there.
 
 Implementation status is tracked in GitHub project: https://github.com/cgeo/cgeo/projects/17 
 
