@@ -49,7 +49,7 @@ Lint is not executed as part of the normal build. You can however start it local
 
 Lint divides errors by severity in "Error", "Warning" and "Information". c:geo is configured such that the existence of lint errors with severity "Error" will fail the build on CI/Jenkins (see below). 
 
-However, at the time this was enforced, there were already around 80 "Error" level warnings active with c:geo. Those are listed in a file `main/lint-baseline-xml` and are automatically excluded from the server's decision to fail the build. It is the target of c:geo that this file becomes empty over time!
+However, at the time this was enforced, there were already around 80 "Error" level warnings active with c:geo. Those are listed in a file `main/lint-baseline.xml` and are automatically excluded from the server's decision to fail the build. It is the target of c:geo that this file becomes empty over time!
 
 Should there ever be a need to recreate the file `main/lint-baseline-xml`, proceeed as follows:
 * Make sure your local build fulfills all relevant code quality criterias (e.g. clean, fresh master)
