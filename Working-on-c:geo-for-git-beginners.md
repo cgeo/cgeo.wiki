@@ -181,8 +181,8 @@ This is a more or less unsorted list of useful git commands
   * List branches:
     * `git branch`
   * Delete local branch:
-    * `git branch -d <branchname>
-    * `git branch -D <branchname>
+    * `git branch -d <branchname>`
+    * `git branch -D <branchname>`
   * Delete remote branch:
     * `git push -d origin <branchname>`
   * Undelete a deleted branch:
