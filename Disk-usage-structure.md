@@ -11,7 +11,7 @@ Used Android directories:
 | 1     | System Internal  | /data/data/cgeo.geocaching                     | Context.getFilesDir()                                                         | ❌                   | ✔                       |
 | 2     | Internal Storage | /sdcard/Android/data/cgeo.geocaching/files, /storage/emulated/0/Android/data/cgeo.geocaching/files, /mnt/sdcard/Android/data/cgeo.geocaching/files   | Context.getExternalFilesDir(null)                                             | ✔                   | ✔                       |
 | 3     | External Storage | /sdcard/cgeo                                   | **Deprecated - To be replaced by using SAF** (Legacy: Environment.getExternalStorageDirectory() + "cgeo"                        | ✔                   | ❌                       |
-| 4     | Pictures         | /sdcard/Pictures/cgeo                          | no longer used since version 2021.04.15 (SAF) (before: Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES)) | ✔                   | ❌                       |
+| 4     | Pictures         | /sdcard/Pictures/cgeo                          | **no longer used since version 2021.04.15 (SAF)** (before: Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES)) | ✔                   | ❌                       |
 | 5     | External SD Card | /storage/extSdCard/Android/data/cgeo.geocaching/files, /storage/sdcard1/Android/data/cgeo.geocaching/files, /storage/1234-ABCD/Android/data/cgeo.geocaching/files | Context.getExternalFilesDirs(null)[1+]                                        | ✔                   | ✔                       |
 
 # How different data is stored
