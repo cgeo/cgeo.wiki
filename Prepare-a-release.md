@@ -1,14 +1,14 @@
 There exist two kinds of releases: bugfix releases, with no new features, and plain releases, with new features, refactorings, etc.
 
 ## Maintaining the changelog between releases
-Changes which are done on the `release` branch (classic bugfixes) which is always merged into the `master` branch need to be documented in the `changelog_release.xml` on the `release` branch only.
+Changes which are done on the `release` branch (classic bugfixes) which is always merged into the `master` branch need to be documented in the `/main/res/raw/changelog_release.md` on the `release` branch only.
 
-Changes which are done on the `master` branch only (e.g. new features) need to be documented in the `changelog_master.xml` on the `master` branch only.
+Changes which are done on the `master` branch only (e.g. new features) need to be documented in the `changelog_master.md` on the `master` branch only.
 
 Remark:
 
-Within the app we always display both files (`changelog_release.xml` and `changelog_master.xml`) as a complete changelog.
-As the `changelog_release.xml` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
+Within the app we always display both files (`changelog_release.md` and `changelog_master.md`) as a complete changelog.
+As the `changelog_release.md` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
 
 1. A build from `release` branch will only contain changes done on the `release` branch.
 
@@ -25,13 +25,13 @@ $ git checkout release
 $ git merge --ff-only origin/master
 ```
 
-Additionally, after merging `master` into `release`, the content of `changelog_master.xml` must be merged into `changelog_release.xml` then reset (all this in the `release` branch).
+Additionally, after merging `master` into `release`, the content of `changelog_master.md` must be merged into `changelog_release.md` then reset (all this in the `release` branch).
 
 ### Practical example
 
 Let's assume that we want to make a feature release. Before we start, we have:
 
-`changelog_release.xml` contains in both branches:
+`changelog_release.md` contains in both branches:
 
 ```
 Next bugfix release:
@@ -44,7 +44,7 @@ Release 2013.06.05:
 
 ```
 
-and `changelog_master.xml` (which is empty on the `release` branch) contains, in `master`:
+and `changelog_master.md` (which is empty on the `release` branch) contains, in `master`:
 
 ```
 Next feature release:
@@ -55,7 +55,7 @@ Next feature release:
 
 Then, after merging `master` into `release`, one would edit both files (manually) on the `release` branch so that they contain:
 
-`changelog_release.xml`
+`changelog_release.md`
 
 
 ```
@@ -67,14 +67,14 @@ Next feature release:
   . Bugfix 5
 ```
 
-and `changelog_master.xml` will contain nothing. This is expected, as this file must always be empty in the `release` branch.
+and `changelog_master.md` will contain nothing. This is expected, as this file must always be empty in the `release` branch.
 
 Then later, those files will be copied back into `master` during the next merge from `release` to `master`. This corresponds to the reality: no change is present in `master` at this time, as we just did a feature release.
 
 
 Remark:
 As might be seen in the example  above the agreement is, that on a feature release the history of bugfix releases already published before is removed and just the unreleased bugfixes are kept in the list of changes. Unreleased changes are usually titled `Next xxx release`.
-So at the end this means, that the manual merging in this case is that every change listed under `Next feature release` in `changelog_master.xml` needs to be added to the changes already listed under `Next bugfix release` in `changelos_release.xml`.
+So at the end this means, that the manual merging in this case is that every change listed under `Next feature release` in `changelog_master.md` needs to be added to the changes already listed under `Next bugfix release` in `changelos_release.md`.
 
 ## Release procedure
 
@@ -88,7 +88,7 @@ Once those conditions are met, various steps need to be done:
 
 ### Update translations, change log and version
 
-1. The release notes (in `changelog_release.xml`) must be updated by the Q&A team, from the output of `git shortlog --no-merges previoustag..release` where `previoustag` is the tag of the latest released version.
+1. The release notes (in `changelog_release.md`) must be updated by the Q&A team, from the output of `git shortlog --no-merges previoustag..release` where `previoustag` is the tag of the latest released version.
 1. [Optional] Import translations from crowdin using the scripts in the `crowdin` top-level directory. From the `main` directory, run `../crowdin/download release` and merge the `crowdin_translations` branch.
 1. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
 1. Tag the code used for the release version with a name like `market_20130605`. This corresponds to release whose version name is `2013.06.05` and version code is `20130605`.
