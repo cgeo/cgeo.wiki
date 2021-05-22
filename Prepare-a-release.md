@@ -74,7 +74,7 @@ Then later, those files will be copied back into `master` during the next merge 
 
 Remark:
 As might be seen in the example  above the agreement is, that on a feature release the history of bugfix releases already published before is removed and just the unreleased bugfixes are kept in the list of changes. Unreleased changes are usually titled `Next xxx release`.
-So at the end this means, that the manual merging in this case is that every change listed under `Next feature release` in `changelog_master.md` needs to be added to the changes already listed under `Next bugfix release` in `changelos_release.md`.
+So at the end this means, that the manual merging in this case is that every change listed under `Next feature release` in `changelog_master.md` needs to be added to the changes already listed under `Next bugfix release` in `changelog_release.md`.
 
 ## Release procedure
 
