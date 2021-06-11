@@ -15,7 +15,7 @@ As of June 2021 a major overhaul of the c:geo UI is ongoing. This page tries to 
 For now, let's start with what got changed with our base PR #10643 in contrast to older versions of c:geo:
 
 ## New base theme, and theme hierarchy reduced
-- Based c:geo main theme on `MaterialComponents.DayNight.DarkActionBar`, which, besides other things, means that there will be only one theme for both dark (night) and light (day) mode, and we even have the option to set changing themes to "automatically by system" (this part is not yet implemented). That also means, that a lot of theme checks (e. g.: `Settings.isLightSkin() ? R.style.light : R.style.dark`) are now obsolete!
+- Based c:geo main theme on `MaterialComponents.DayNight.DarkActionBar`, which, besides other things, means that there will be only one theme for both dark (night) and light (day) mode, and we even have the option to set changing themes to "automatically by system". That also means, that theme checks inside the java code (e.g.: `Settings.isLightSkin() ? R.style.light : R.style.dark`) shouldn't be implemented! See next section for more details...
 - Themes and theme hierarchy drastically reduced to a bare five themes:
   - `cgeo` - is the basic theme for all of c:geo, except the following
   - `cgeo.popup` - used for cache and waypoint popups from map (based on `cgeo`, but added transparency around the popup)
