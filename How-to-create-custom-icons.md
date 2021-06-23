@@ -10,14 +10,31 @@ IMPORTANT:
 The following icon sources can be recommended and are already added to the `strings_not_translatable.xml` file:
 * [google material web page](https://material.io/tools/icons/) (licensed by "Apache license version 2.0").
 * [Android Icons](https://androidicons.com/)
+* [Materialdesignicons](https://materialdesignicons.com/) (licensed by "Apache license version 2.0").
 
-# Convert to action bar icon
 
+**Important:** Currently, SVG are meanwhile used for most of the icons for buttons and action bar in c:geo (see [#9088](https://github.com/cgeo/cgeo/issues/9088).
+
+
+# Use of SVG
+If you use a svg for the icon, you don't need to create it in different resolutions. The svg (Scalable Vector Graphic) will be suitable for all resolutions.
+
+To use the SVG, create the android-xml-file out of the svg via android-studio import drawable
+
+![grafik](https://user-images.githubusercontent.com/70113341/123159283-21e34b80-d46d-11eb-8fc1-0e3c6bfe7118.png)
+
+Add a comment at top of the xml which indicates, from where the original file was taken.
+Put in the `vector`-section of the xml the `android:tint`-attribute with value `?android:textColorPrimary` to have it visualized in the correct color for action bar and buttons.
+
+![grafik](https://user-images.githubusercontent.com/70113341/123159916-e1380200-d46d-11eb-80b0-473154d8ba10.png)
+
+# Use of PNG
+## Convert to action bar icon 
 We are still using old menu icons in our action bar. Those menu icons use different opacity (60%) than the Holo dark and Holo light action bar icons.
 
 **Important:** Currently, icons are mainly stored as PNG in c:geo. There is a pending discussion whether to switch icons to SVG-style icons, see e.g. [#9088](https://github.com/cgeo/cgeo/issues/9088)
 
-## Convert image to PNG action bar icon using GIMP
+### Convert image to PNG action bar icon using GIMP
 
 The following solution has been tested using GIMP (v2.10.20 for Windows):
 
@@ -48,7 +65,7 @@ Assumption is that you use a logo painted in pure black or pure white color, ide
     * Export to PNG and store in target `drawables`-folder. (You can now reference it from code with `R.drawable.<iconfile-name>`)
     * To store another target resolution, **revert** now the last scale image action (Strg+Z) and rescale to next resolution
 
-## Convert to action bar icon using Android Asset Studio
+### Convert to action bar icon using Android Asset Studio
 
 Remark as of September 2020: this way does not seem to work any more since Android Asset Studio has changed its functions.
 
