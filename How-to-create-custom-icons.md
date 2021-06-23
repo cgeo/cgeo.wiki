@@ -13,7 +13,7 @@ The following icon sources can be recommended and are already added to the `stri
 * [Materialdesignicons](https://materialdesignicons.com/) (licensed by "Apache license version 2.0").
 
 
-**Important:** Currently, SVG are meanwhile used for most of the icons for buttons and action bar in c:geo (see [#9088](https://github.com/cgeo/cgeo/issues/9088).
+**Important:** Currently, SVG are meanwhile used for most of the icons for buttons and action bar in c:geo (see [#9088](https://github.com/cgeo/cgeo/issues/9088)).
 
 
 # Use of SVG
