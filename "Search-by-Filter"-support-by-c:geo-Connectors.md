@@ -9,7 +9,7 @@ The following table lists the online search capabilities of the different cachin
  | Name           | only whole words, pattern not supported       | yes, pattern supported                    | yes                     |
  | Cache Type     | yes                                           | yes                                       | -                       |                    
  | Cache Size     | yes                                           | yes                                       | -                       |                    
- | Distance       | yes, boxed only                               | yes                                       | yes, boxed and circular |                    
+ | Distance       | yes, boxed only                               | yes, boxed and circular                   | yes, boxed and circular |                    
  | Difficulty     | yes                                           | yes                                       | -                       |                    
  | Terrain        | yes                                           | yes                                       | -                       |                       
  | Favorites      | only minimum, only absolutes                  | only minimum                              | -                       |    
