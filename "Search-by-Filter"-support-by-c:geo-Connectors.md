@@ -15,7 +15,7 @@ The following table lists the online search capabilities of the different cachin
  | Favorites      | only minimum, only absolutes                  | only minimum                              | -                       |    
  | Status         | Own, Found, Disabled                          | Own, Found, Disabled, Archived            | -                       |   
  | Owner          | Exact User Id                                 | Exact user Id                             | yes                     |   
- | Found by       | Exact User Id, Only negation ("not found by") | Exact user Id, both positive and negation | yes                     |   
+ | Found by       | Exact User Id, Only negation ("not found by") | Exact user Id, both positive and negation | -                       |   
  | Placement date | yes                                           | no                                        | -                       |   
  | Attributes     | yes, but blocked by API for cgeo              | no                                        | -                       |   
  | Find Count     | no                                            | yes, min and max                          | -                       |   
