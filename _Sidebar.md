@@ -1,5 +1,6 @@
 Information
  * [[Android Version Matrix|Playstore-statistics]]
+ * [[Filter Support of Connectors|"Search-by-Filter"-support-by-c:geo-Connectors]]
 
 Development
  * [[Development Environment|IDE]]
