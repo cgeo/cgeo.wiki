@@ -1,6 +1,7 @@
 Information
  * [[Android Version Matrix|Playstore-statistics]]
  * [[Filter Support of Connectors|"Search-by-Filter"-support-by-c:geo-Connectors]]
+ * [[Supported geocaching platforms|Supported-geocaching-platforms]]
 
 Development
  * [[Development Environment|IDE]]
