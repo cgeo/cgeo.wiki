@@ -19,14 +19,17 @@ The following icon sources can be recommended and are already added to the `stri
 # Use of SVG
 If you use a svg for the icon, you don't need to create it in different resolutions. The svg (Scalable Vector Graphic) will be suitable for all resolutions.
 
-To use the SVG, create the android-xml-file out of the svg via android-studio import drawable
+* To use the SVG, create the android-xml-file out of the svg via android-studio import drawable
 
 ![grafik](https://user-images.githubusercontent.com/70113341/123159283-21e34b80-d46d-11eb-8fc1-0e3c6bfe7118.png)
 
-Add a comment at top of the xml which indicates, from where the original file was taken.
-Put in the `vector`-section of the xml the `android:tint`-attribute with value `?android:textColorPrimary` to have it visualized in the correct color for action bar and buttons.
+* **Add a comment at top of the xml which indicates, from where the original file was taken** (e.g. `<!-- taken from add_photo_alternate / material.io -->`).
+
+* Put in the `vector`-section of the xml the `android:tint`-attribute with value `?android:textColorPrimary` to have it visualized in the correct color for action bar and buttons.
 
 ![grafik](https://user-images.githubusercontent.com/70113341/123159916-e1380200-d46d-11eb-80b0-473154d8ba10.png)
+
+* Last but not least add the original svg to `project/rawimages/svg`.
 
 # Use of PNG
 ## Convert to action bar icon 
