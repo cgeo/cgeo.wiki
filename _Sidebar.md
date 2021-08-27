@@ -4,23 +4,25 @@ Information
  * [[Supported geocaching platforms|Supported-geocaching-platforms]]
 
 Development
+ * [Join-the-team]
  * [[Development Environment|IDE]]
    * [[Android Studio |Android-studio]]
+   * [[Eclipse---former-default-IDE,-now-no-longer-usable]]
+
  * [[GitHub|GitHub]]
  * [[Coding Conventions|Coding-Conventions]]
+ * [[Themes, styles and other conventions]]
  * [[Working on c:geo for git beginners|Working-on-c:geo-for-git-beginners]]
+   * [[git - How to do a release bugfix|How-to-get-a-bug-fix-into-the-release]]
  * [[Getting the Source|Getting the Source]]
  * [[Creating custom Android icons|How-to-create-custom-icons]]
- * [[How to do a release bugfix|How-to-get-a-bug-fix-into-the-release]]
  * [[Translation|Translation-(L18N)]]
  * [[Release Preparation|Prepare-a-release]]
    * [[Checklist for releases|Checklist-for-release-process]]
  * [[Continuous Integration]]
-   * [[BuildHive (disabled since 2014)]]
  * [[c:geo notifications|Notification-system]]
  * [[Presenting a demo]]
  * [[Screen densities]]
- * [[Playstore-statistics]]
  * [[Logging]]
 
 Usage
@@ -33,7 +35,12 @@ Technical documentation
  * [[GPS low power mode|Low-power-mode]]
  * [[DB Schema|db-schema]]
  * [[Disk Usage Structure|Disk-usage-structure]]
+   * [[Current-data-storage-usage]]
+   * [[Ideas-and-Migration-steps]]
    * [[Migration to Android 11|Disk-Usage-migration-towards-Android-11]]
 
 Misc
  * [[Project roots and history]]
+ * [[People who have worked on c:geo|People]]
+ * [[Request-For-Comments]]
+ * [[Things-To-Do-and-Future-Ideas]]
