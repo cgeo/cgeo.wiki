@@ -7,7 +7,6 @@ Development
  * [[Join the team|Join-the-team]]
  * [[Development Environment|IDE]]
    * [[Android Studio |Android-studio]]
-   * [[Eclipse---former-default-IDE,-now-no-longer-usable]]
  * [[GitHub|GitHub]]
  * [[Coding Conventions|Coding-Conventions]]
  * [[Themes, styles and other conventions]]
@@ -39,8 +38,9 @@ Technical documentation
 Misc
  * [[Project roots and history]]
  * [[People who have worked on c:geo|People]]
- * Outdated
+ * Outdated:
    * [[Request-For-Comments]]
    * [[Things-To-Do-and-Future-Ideas]]
    * [[Current-data-storage-usage]]
    * [[Ideas-and-Migration-steps]]
+   * [[working with Eclipse|Eclipse---former-default-IDE,-now-no-longer-usable]]
