@@ -9,7 +9,7 @@ Development
    * [[Android Studio |Android-studio]]
  * [[GitHub|GitHub]]
  * [[Coding conventions|Coding-Conventions]]
- * [[UI conventions|Themes, styles and other conventions]]
+ * [[design conventions|Themes, styles and other conventions]]
  * [[Working on c:geo for git beginners|Working-on-c:geo-for-git-beginners]]
    * [[git - Getting the Source|Getting the Source]]
    * [[git - How to do a release bugfix|How-to-get-a-bug-fix-into-the-release]]
