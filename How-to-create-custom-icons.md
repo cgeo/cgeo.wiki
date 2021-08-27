@@ -9,7 +9,6 @@ IMPORTANT:
 
 The following icon sources can be recommended and are already added to the `strings_not_translatable.xml` file:
 * [google material web page](https://material.io/tools/icons/) (licensed by "Apache license version 2.0").
-* [Android Icons](https://androidicons.com/)
 * [Materialdesignicons](https://materialdesignicons.com/) (licensed by "Apache license version 2.0").
 
 
