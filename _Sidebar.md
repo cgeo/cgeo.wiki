@@ -4,7 +4,7 @@ Information
  * [[Supported geocaching platforms|Supported-geocaching-platforms]]
 
 Development
- * [Join-the-team]
+ * [[Join-the-team]]
  * [[Development Environment|IDE]]
    * [[Android Studio |Android-studio]]
    * [[Eclipse---former-default-IDE,-now-no-longer-usable]]
