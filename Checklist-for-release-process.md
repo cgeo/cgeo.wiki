@@ -19,7 +19,7 @@ _Only relevant for combined legacy/normal releases: Be aware, that Github releas
 - [ ] Post release info to Facebook 
 - [ ] Post release info to Twitter
 
-## Release checklist for staged release:
+## Release checklist for staged release (currently only rarely used as we have beta states):
 
 - [ ] Check/Import incoming Translations from Crowdin
 - [ ] Check/Insert correct version name as headline in ```changelog-release.xml```
