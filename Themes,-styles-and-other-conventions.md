@@ -10,43 +10,6 @@ As of June 2021 a major overhaul of the c:geo UI is ongoing. This page tries to 
 
 _(to be continued)_
 
-## UI conventions
-_some of the following conventions are inspirited by [this article](https://uxmag.com/articles/quantifying-usability)_
-### show feedback
-- always give visual touch feedback if the view is clickable. If the view does not do this automatically, apply an `selectableItemBackground` to the view, e.g.:
-```
-android:background="?android:attr/selectableItemBackground"           // inside the whole view
-android:background="?android:attr/selectableItemBackgroundBorderless" // beyond the view borders
-```
-- UI should provide feedback about their current status. Users should never wonder what state the system is in.
-
-### no data loss
-- Dangerous actions should either support undo or display a "do you really want to do this?" dialog
-- But please try to speed up user workflows (see 'efficiency') - Providing undo instead of asking for confirmation is often the preferable solution.
-
-### consistency
-- similar actions should use the same views / viewgroups. Try to make components reusable!
-
-### minimalism
-- Layouts / Activities should be as simple as possible. We never really managed this in c:geo. Somehow our screens always get too complicated ;-)
-
-### understandability
-- don't use any form of implementation level terminology inside the UI
-
-### efficiency
-- default actions should be reachable in as fewer clicks as possible. Every additional click is somewhat annoying. 
-
-### avoid interruptions
-- In general, software should only speak when spoken to. So e.g. popup dialogs should only be shown if there was a user action before.
-
-### software should work
-Only release features when they are complete. It is better to not have a feature instead of having one that works poorly.
-
-### don't make everything configurable
-Do things automatically instead of offering configuration options. When people ask for a setting, find out what the root of the problem is and fix that instead.
-
----
-
 For now, let's start with what got changed with our base PR #10643 in contrast to older versions of c:geo:
 
 ## New base theme, and theme hierarchy reduced
@@ -73,3 +36,40 @@ For now, let's start with what got changed with our base PR #10643 in contrast t
   - `headingPrimary` is for headings (not toolbar!), and sometimes you might have use for a subheading, which would be `headingSecondary`
   - for the toolbar you can use `toolbarSingle` if there is a single line of text, and `toolbarPrimary` / `toolbarSecondary` if you have a two-liner
   - There are a few more for some special cases (e. g. wizard), but that's it so far - every text size is based on one of those, which gives a way more consistent look throughout the app
+
+---
+
+# UI conventions
+_some of the following conventions are inspirited by [this article](https://uxmag.com/articles/quantifying-usability)_
+### show feedback
+- always give visual touch feedback if the view is clickable. If the view does not do this automatically, apply an `selectableItemBackground` to the view, e.g.:
+```
+android:background="?android:attr/selectableItemBackground"           // inside the whole view
+android:background="?android:attr/selectableItemBackgroundBorderless" // beyond the view borders
+```
+- UI should provide feedback about their current status. Users should never wonder what state the system is in.
+
+### no data loss
+- Dangerous actions should either support undo or display a "do you really want to do this?" dialog
+- But we should try to speed up user workflows as well (see 'efficiency') - Providing undo instead of asking for confirmation is often the preferable solution.
+
+### efficiency
+- default actions should be reachable in as fewer clicks as possible. Every additional click is somewhat annoying. 
+
+### avoid interruptions
+- popup dialogs should only be shown if there was a user action before.
+- toasts are allowed to show up at any time, but always check users will really benefit or rather be confused by it.
+
+### consistency
+- similar actions should use the same views / viewgroups. Try to make components reusable!
+
+### minimalism
+- Layouts / Activities should be as simple as possible. We never really managed this in c:geo. Somehow our screens always get too complicated ;-)
+- Furthermore, don't use any form of implementation level terminology inside the UI. Software should be understandable for average users.
+
+### software should work
+- Only release features when they are complete. It is better to not have a feature instead of having one that works poorly.
+
+### don't make everything configurable
+- For sure, there are many different user cases and sometimes a setting is simply necessary. 
+- However, when people ask for a setting, try to find out the root of the problem and fix that instead.
