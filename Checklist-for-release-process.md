@@ -25,7 +25,7 @@ _Only relevant for combined legacy/normal releases: Be aware, that Github releas
 - [ ] Check/Insert correct version name as plain text in ```/main/res/raw/version_release.txt``` (using format `YYYY-MM-DD-RC`)
 - [ ] Build release on [CI server](https://ci.cgeo.org/job/cgeo%20release%20candidate/) (Download available after build from [here](https://download.cgeo.org/cgeo-RC.apk))
 - [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
-- [ ] Upload and publish ```cgeo-RC.apk``` to Google Play (Account required for the c:geo team Google Play account)
+- [ ] Upload and publish ```cgeo-RC.apk``` to Google Play (Channel/Release type: open test) (Account required for the c:geo team Google Play account)
 - [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play
 
 ## Release checklist for staged release (currently only rarely used as we have beta states):
