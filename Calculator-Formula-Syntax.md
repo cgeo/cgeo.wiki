@@ -39,7 +39,7 @@ Operator | Meaning | Example
 `/` | division operator, uses decimal division | `5/2` evaluates to `2.5`
 `%` | modulo operator, uses decimal modulo | `2.5%0.3` evaluates to `0.1`
 `^` | power operator | `3^3` evaluates to `27`
-`!` | factorial operator | `!4` evaluates to `24`
+`!` | factorial operator | `4!` evaluates to `24`
 
 # Functions
 
