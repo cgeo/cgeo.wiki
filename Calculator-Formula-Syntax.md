@@ -45,7 +45,7 @@ Operator | Meaning | Example
 
 Functions all start with a letter, contain only letters and digits and have a directly attached parameter list in parenthesis. Multiple parameters are separated using `;`.
 
-An example for a two-parameter function call is `rot('test',13)`.
+An example for a two-parameter function call is `rot('test'; 13)`.
 
 The following functions are defined
 
