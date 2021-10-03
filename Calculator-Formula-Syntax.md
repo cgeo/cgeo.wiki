@@ -63,15 +63,18 @@ Function | Description | Parameter1 | Parameter 2 | Example
 
 # Variables
 
-All alpha values which can't be evaluated to function names are considered to be variables. When a formula containing variables is evaluated, it needs to be given a value for each of the contained variables in order to be correctly evaluated.
+Variables are used in a formula as placeholders for values. When a formula containing a variable is evaluated, it needs to be passed a value for each of the contained variables in order to be correctly evaluated.
 
-Variable names are case sensitive. E.g. a variable `a` is different from a variable `A`.
+Variables in the formula should be prepended with `$`. For example, a variable named `Test` is referenced using expression `$Test`. The first char of a variable needs to be an alpha, remaining chars can be alpha or digits. Variable names are case sensitive. E.g. a variable `a` is different from a variable `A`.
+* Examples for legal variable declarations: `$Test`, `$T1`, `$t`, `$Tt123`
+* Examples for non-legal variable declarations: `$`, `$1a`, `$2`
 
-Variable names should be prepended with `$`. For example, a variable named `Test` is referenced using expression `$Test`.
-
-Special support is given for one-letter-variables: all single-letters are considered to be a variable, regardless of whether they are prepended with `$` or not.
-
-For example, the formula `A + $A * $Test -t` uses three variables named `A`, `Test` and `t`. The variable `A` is used in two places. Assuming `A=2`, `Test=3` and `t=1`, the example formula would evaluate to `7`.
+Special support is given for one-letter-variables: all single-letters not prepended with `$` are considered to be a variable, regardless of whether they are prepended with `$` or not. E.g. the expression `A + B` is considered to contain two variables `$A` and `$B`. This also works with concatenated single-letters e.g. `AA` is considered to contain one single-letter variable `A` which is present two times (with `A=2` the formula would evaluate to `22`)
+ 
+Some more complex examples:
+* The formula `A + $A * $Test - t` uses three variables named `A`, `Test` and `t`. The variable `A` is used in two places. Assuming `A=2`, `Test=3` and `t=1`, the formula would evaluate to `7`.
+* The formula `AA + b + $A1` uses three variables `A`, `b` and `A1`. Assuming `A=2`, `b=3` and `A1=4`, the formula would evaluate to `29` ( = 22 + 3 + 4)
+* The formula `AB(B+1)` uses two variables `A` and `B`. Assuming `A=2` and `B=3`, the formula would evaluate to `234` 
 
 # Concatenations
 
@@ -79,7 +82,7 @@ If multiple expressions are concatenated directly after another with no separati
 
 Concatenatable expressions include integer digits, variables and expressions in parenthesis.
 
-For example, the formula `AA(A+4)55$Test3` contains two variables `A` and `Test`. Assuming `A=9` and `Test=70`, it would evaluate to `991355703`.
+For example, the formula `AA(A+4)55$Test(3)` contains two variables `A` and `Test`. Assuming `A=9` and `Test=70`, it would evaluate to `991355703`.
 
 
 
