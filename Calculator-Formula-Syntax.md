@@ -45,21 +45,21 @@ Operator | Meaning | Example
 
 Functions all start with a letter, contain only letters and digits and have a directly attached parameter list in parenthesis. Multiple parameters are separated using `;`.
 
-An example for a two-parameter function call is `rot('test'; 13)`.
+An example for a one-parameter function call is `sin(90)`. An example for a two-parameter function call is `rot('test'; 13)`.
 
-The following functions are defined
+The following functions are defined:
 
-Function | Description | Parameter1 | Parameter 2 | Example
----|---|---|---|---
-`sqrt`|calculates square root of given parameter|numeric parameter|-|`sqrt(9)` evaluates to `3`
-`sin`/`cos`/`tan` | calculates sinus/cosinus/tangens of given parameter | numeric parameter in degree(!)| - | `sin(90)` evaluates to `1`
-`abs`| calculates absolute value | numeric parameter | - | `abs(-34)` evaluates to `34`
-`round`| rounds decimal values mathematically | value to round | - | `round(4.6)` evaluates to `5`
-`checksum`| calculates checksum of given numeric value | positive integer | - | `checksum(345)` evaluates to `12`
-`ichecksum`| calculates iterative checksum of given numeric value | positive integer | - | `ichecksum(345)` evaluates to `3`
-`lettervalue`| calculates lettervalue of given string value | string | - | `lettervalue('test')` evaluates to `64`
-`rot`| calculates rotated string of given string value | string | count to rotate by | `rot('abc'; 1)` evaluates to `'bcd'`
-`rot13`| calculates rotated-13 of given string value | string | - | `rot13('abc')` evaluates to `'nop'`
+Function | Synonyms | Description | Parameter1 | Parameter 2 | Example
+---|---|---|---|---|---
+`sqrt`|-|calculates square root of given parameter|numeric parameter|-|`sqrt(9)` evaluates to `3`
+`sin`/`cos`/`tan` |-| calculates sinus/cosinus/tangens of given parameter | numeric parameter in degree(!)| - | `sin(90)` evaluates to `1`
+`abs`|-| calculates absolute value | numeric parameter | - | `abs(-34)` evaluates to `34`
+`round`|-| rounds decimal values mathematically | value to round | - | `round(4.6)` evaluates to `5`
+`checksum`|`cs`| calculates checksum of given numeric value | positive integer | - | `checksum(345)` evaluates to `12`
+`ichecksum`|`ics`| calculates iterative checksum of given numeric value | positive integer | - | `ichecksum(345)` evaluates to `3`
+`lettervalue`|`lv`| calculates lettervalue of given string value | string | - | `lettervalue('test')` evaluates to `64`
+`rot`|-| calculates rotated string of given string value | string | count to rotate by | `rot('abc'; 1)` evaluates to `'bcd'`
+`rot13`|-| calculates rotated-13 of given string value | string | - | `rot13('abc')` evaluates to `'nop'`
 
 # Variables
 
