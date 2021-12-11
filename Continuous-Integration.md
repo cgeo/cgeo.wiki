@@ -64,7 +64,7 @@ In order to integrate these plugins into the Github workflow of this repository 
   - Payload URL: `https://ci.cgeo.org/ghprbhook/`
   - Content type: `application/json`
   - Secret: A self defined secret text to be stored on the CI side in a later step _(Mandatory since 11/2021 on Github)_
-  - Events: Individual - Pull Requests
+  - Events: Individual - Pull Request & Issue Comments
 * **C3:** Generate an [access token](https://github.com/settings/tokens) if not already existing (preferable using our dedicated `cgeo-ci-bot` bot account, who has appropriate access levels to the repository). The access token needs to following permissions:
   - admin:repo_hook
   - repo
@@ -105,11 +105,12 @@ On the [individual continous integration jobs](https://ci.cgeo.org/view/Continou
 - For section "Build Trigger" select one of the following
   - Choose `GitHub hook trigger for GITScm polling` for commit builds
   - Choose `Github Pull Request Builder` for PR builds and select the matching PR build plugin description (see above) to be used
+  - Activate `Use github hooks for build triggering` to use the webhook previously defined on Github
 
 ## Debugging
 
 If some of the automatism fails between Github and our CI these are the starting points you should check:
-- Check the [Jenkins log](https://ci.cgeo.org/log/all) on whether you see any authorization or webhook content problems. In normal status there should also always be some regular messages like `Pull request #xyz was updated on repo cgeo/cgeo but there aren't any new comments nor commits; that may mean that commit status was updated.`.
+- Check the [Jenkins log](https://ci.cgeo.org/log/all) on whether you see any authorization or webhook content problems. 
 - Check on the Github [webhook page](https://github.com/cgeo/cgeo/settings/hooks) whether webhooks got generated and delivered properly. You can use "Edit" on the relevant webhooks to see more details about deliveries, responses and you can also trigger a re-delivery from there.
 
 
