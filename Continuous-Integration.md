@@ -73,7 +73,7 @@ Store the access token into the [credential manager of our CI](https://ci.cgeo.o
 * Generate another [webhook](https://github.com/cgeo/cgeo/settings/hooks) for submitting push events to Jenkins:
   - Payload URL: `https://ci.cgeo.org/github-webhook/`
   - Content type: `application/json`
-  - Secret: You might reuse **C2* secret here _(not sure whether this is needed for that hook)_
+  - Secret: You might reuse **C2** secret here _(not sure whether this is needed for that hook)_
   - Event: Just the push event
 
 ### Jenkins setup
@@ -105,7 +105,7 @@ On the [individual continous integration jobs](https://ci.cgeo.org/view/Continou
 - For section "Build Trigger" select one of the following
   - Choose `GitHub hook trigger for GITScm polling` for commit builds
   - Choose `Github Pull Request Builder` for PR builds and select the matching PR build plugin description (see above) to be used
-  - Activate `Use github hooks for build triggering` to use the webhook previously defined on Github
+  - Activate `Use github hooks for build triggering` to use the webhook previously defined on Github. If you dont activate this option it will still work but only by regular polling (causing slight delays and might still miss events).
 
 ## Debugging
 
