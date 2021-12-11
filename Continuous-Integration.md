@@ -63,16 +63,25 @@ In order to integrate these plugins into the Github workflow of this repository 
 * **C2:** Generate a [webhook](https://github.com/cgeo/cgeo/settings/hooks) on Github with the following settings:
   - Payload URL: `https://ci.cgeo.org/ghprbhook/`
   - Content type: `application/json`
-  - Secret: A self defined secret text to be stored on the CI side in a later step (Mandatory since 11/2021 on Github)
+  - Secret: A self defined secret text to be stored on the CI side in a later step _(Mandatory since 11/2021 on Github)_
   - Event: Pull Requests
 * **C3:** Generate an [access token](https://github.com/settings/tokens) if not already existing (preferable using our dedicated `cgeo-ci-bot` bot account, who has appropriate access levels to the repository). The access token needs to following permissions:
   - admin:repo_hook
   - repo
   - repo:status
+  Store the access token into the [credential manager of our CI](https://ci.cgeo.org/credentials/).
 
-### Job configuration:
+### Jenkins setup
 
 #### Github server
+
+Go to the [Jenkins configuration page](https://ci.cgeo.org/configure) and configure the following:
+
+- Section "Github":
+  - Name: Choose a unique name
+  - API URL: `https://api.github.com`
+  - Credentials: **C3** (see above)
+
 
 
  
