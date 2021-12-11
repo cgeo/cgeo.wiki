@@ -3,7 +3,12 @@
 The Continuous Integration (CI) will start a build for every Pull Request issued. Build is re-triggered whenever a change to such a PR is pushed.
 Additionally the CI also starts a build for all pushed commits (either directly pushed by authorized team members or due to merging a PR).
 
-The result of such PR build runs will be visible within the individual PR ("checks" section) and in the [list of open PR](https://github.com/cgeo/cgeo/pulls) by an orange circle (build running), a green tick mark (build passed) or a red cross (build failed). Same applies for the commit builds on the [commit history list](https://github.com/cgeo/cgeo/commits/).
+The result of such PR build runs will be visible within the individual PR ("checks" section) and in the [list of open PR](https://github.com/cgeo/cgeo/pulls). Same applies for the commit builds on the [commit history list](https://github.com/cgeo/cgeo/commits/).
+
+The build result is visualized as follows:
+- Orange circle = Build pending/running
+- Green tick mark = Build passed
+- Red cross = Build failed
 
 Clicking on the related icons or links will directly ope the build result on our [CI server](https://ci.cgeo.org). The last results can be seen [here](https://ci.cgeo.org/view/Continous%20Integration/).
 
