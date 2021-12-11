@@ -1,4 +1,6 @@
-The Continuous Integration will start a built for every Pull Request issued. Build is re-triggered whenever a change to such a PR is pushed.
+## Fundamentals
+
+The Continuous Integration (CI) will start a built for every Pull Request issued. Build is re-triggered whenever a change to such a PR is pushed.
 
 The last results can be seen [here](https://ci.cgeo.org/view/Continous%20Integration/).
 Among defining the status of the Pull Request, each such build also produces a debug APK for install: `cgeo-debug.apk` (without key for google maps).
