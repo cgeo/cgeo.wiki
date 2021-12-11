@@ -56,7 +56,7 @@ This section describes how to setup the integration between Github and our CI (a
 _Note:_
 _The PR Builder Plugin and the commit builder can automatically manage the below mentioned webhooks. This however was found not working lately (not further investigated), therefore the configuration guide below describes the manual setup of webhooks._
 
-### Credentials
+### Credentials between Github and CI
 
 In order to integrate these plugins into the Github workflow of this repository the following steps need to be taken:
 * **C1:** Generate a SSH key pair for our bot user `cgeo-ci-bot` and store the public key on the [SSH-key store](https://github.com/settings/keys) of this user on Github and store the private key in the [credential manager of our CI](https://ci.cgeo.org/credentials/) _(Using authorization is mandatory since 11/2021 to pull from Github using the Github API)_
@@ -90,15 +90,16 @@ Go to the [Jenkins configuration page](https://ci.cgeo.org/configure) and config
 
 ### Job specific configuration
 
-On the individual continous integration jobs the following needs to be configured:
+On the [individual continous integration jobs](https://ci.cgeo.org/view/Continous%20Integration/) the following needs to be configured:
 
 - Section "Source Code Management"
   - Choose `Git` as SCM tool
   - Repository URL: `git@github.com:cgeo/cgeo.git`
   - Credentials: **C1** (see above)
-- Section "Build Trigger"
+
+- For section "Build Trigger" select one of the following
   - Choose `GitHub hook trigger for GITScm polling` for commit builds
-  - Choose `Github Pull Request Builder` for PR builds and select the amtching PR build plugin description (see above) to be used
+  - Choose `Github Pull Request Builder` for PR builds and select the matching PR build plugin description (see above) to be used
 
 
 
