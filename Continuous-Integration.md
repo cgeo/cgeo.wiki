@@ -40,6 +40,8 @@ Jenkins can generally be restarted from the web page. This should not be done, a
 
 We implemented in our CI the GitHub Pull Request Builder Plugin.
 
+### Usage
+
 When a new pull request is opened in the project and the author of the pull request isn't whitelisted, builder will ask **`Can one of the core team members give me the the permission to test this?`**. One of the admins can comment 
 - **`ok to test`** to accept this pull request for testing
 - **`test this please`** for one time test run 
@@ -47,3 +49,12 @@ When a new pull request is opened in the project and the author of the pull requ
 
 For more details see https://github.com/jenkinsci/ghprb-plugin/blob/master/README.md .
 
+### Configuration
+
+_Note:_
+_The PR Builder Plugin can automatically manage the below mentioned webhooks. This however was found not working lately (not further investigated), therefore the configuration guide below describes the manual setup of webhooks._
+
+In order to integrate this plugin into the Github workflow of this repository the following steps need to be taken:
+* Generate a [webhook](https://github.com/cgeo/cgeo/settings/hooks) with the following settings:
+  - Payload URL: `https://ci.cgeo.org/ghprbhook/`
+  - Content type: `application/json`
