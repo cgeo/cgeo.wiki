@@ -69,11 +69,11 @@ In order to integrate these plugins into the Github workflow of this repository 
   - admin:repo_hook
   - repo
   - repo:status
-  Store the access token into the [credential manager of our CI](https://ci.cgeo.org/credentials/).
+Store the access token into the [credential manager of our CI](https://ci.cgeo.org/credentials/).
 
 ### Jenkins setup
 
-#### Github server
+#### Generic configuration
 
 Go to the [Jenkins configuration page](https://ci.cgeo.org/configure) and configure the following:
 
@@ -82,7 +82,20 @@ Go to the [Jenkins configuration page](https://ci.cgeo.org/configure) and config
   - API URL: `https://api.github.com`
   - Credentials: **C3** (see above)
 
+- Section "Github Pull Request Builder":
+  - Github Server API URL: `https://api.github.com`
+  - Shared secret: **C2** (see above)
+  - Credentials: **C3** (see above)
 
+### Job specific configuration
+
+On the individual continous integration jobs the following needs to be configured:
+
+- Section "Source Code Management"
+  - Choose GIT as SCM tool
+  - Repository URL: `git@github.com:cgeo/cgeo.git`
+  - Credentials: **C1** (see above)
+  - 
 
  
 
