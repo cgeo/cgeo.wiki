@@ -86,6 +86,7 @@ Go to the [Jenkins configuration page](https://ci.cgeo.org/configure) and config
   - Github Server API URL: `https://api.github.com`
   - Shared secret: **C2** (see above)
   - Credentials: **C3** (see above)
+  - Description: A unique name
 
 ### Job specific configuration
 
@@ -97,7 +98,8 @@ On the individual continous integration jobs the following needs to be configure
   - Credentials: **C1** (see above)
 - Section "Build Trigger"
   - Choose `GitHub hook trigger for GITScm polling` for commit builds
-  - Chosse `Github Pull Request Builder` for PR builds
+  - Choose `Github Pull Request Builder` for PR builds and select the amtching PR build plugin description (see above) to be used
+
 
 
  
