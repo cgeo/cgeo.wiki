@@ -57,12 +57,12 @@ _Note:_
 _The PR Builder Plugin and the commit builder can automatically manage the below mentioned webhooks. This however was found not working lately (not further investigated), therefore the configuration guide below describes the manual setup of webhooks._
 
 In order to integrate these plugins into the Github workflow of this repository the following steps need to be taken:
-* Generate a SSH key pair for our bot user `cgeo-ci-bot` and store the public key on the [SSH-key store](https://github.com/settings/keys) of this user on Github and store the private key in the [credential manager of our CI](https://ci.cgeo.org/credentials/) (further on refered to as **C1**) _(Using authorization is mandatory since 11/2021 to pull from Github using the Github API)_
-* Generate a [webhook](https://github.com/cgeo/cgeo/settings/hooks) on Github (further on refered to as **C2**) with the following settings:
+* **C1:** Generate a SSH key pair for our bot user `cgeo-ci-bot` and store the public key on the [SSH-key store](https://github.com/settings/keys) of this user on Github and store the private key in the [credential manager of our CI](https://ci.cgeo.org/credentials/) _(Using authorization is mandatory since 11/2021 to pull from Github using the Github API)_
+* **C2:** Generate a [webhook](https://github.com/cgeo/cgeo/settings/hooks) on Github with the following settings:
   - Payload URL: `https://ci.cgeo.org/ghprbhook/`
   - Content type: `application/json`
   - Secret: A self defined secret text to be stored on the CI side in a later step (Mandatory since 11/2021 on Github)
   - Event: Pull Requests
-* Generate an [access token](https://github.com/settings/tokens) (further on refered to as **C3**) if not already existing (preferable using our dedicated `cgeo-ci-bot` bot account, who has appropriate access levels to the repository) 
+* **C3:** Generate an [access token](https://github.com/settings/tokens) if not already existing (preferable using our dedicated `cgeo-ci-bot` bot account, who has appropriate access levels to the repository) 
 
 
