@@ -40,6 +40,10 @@ Jenkins can generally be restarted from the web page. This should not be done, a
 
 We implemented in our CI the GitHub Pull Request Builder Plugin.
 
-When a new pull request is opened in the project and the author of the pull request isn't whitelisted, builder will ask **`Can one of the admins verify this patch?`**. One of the admins can comment **`ok to test`** to accept this pull request for testing, **`test this please`** for one time test run and **`add to whitelist`** to add the author to the whitelist.
+When a new pull request is opened in the project and the author of the pull request isn't whitelisted, builder will ask **`Can one of the core team members give me the the permission to test this?`**. One of the admins can comment 
+- **`ok to test`** to accept this pull request for testing
+- **`test this please`** for one time test run 
+- **`add to whitelist`** to add the author to the whitelist
+
 For more details see https://github.com/jenkinsci/ghprb-plugin/blob/master/README.md .
 
