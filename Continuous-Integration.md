@@ -56,6 +56,8 @@ This section describes how to setup the integration between Github and our CI (a
 _Note:_
 _The PR Builder Plugin and the commit builder can automatically manage the below mentioned webhooks. This however was found not working lately (not further investigated), therefore the configuration guide below describes the manual setup of webhooks._
 
+### Credentials
+
 In order to integrate these plugins into the Github workflow of this repository the following steps need to be taken:
 * **C1:** Generate a SSH key pair for our bot user `cgeo-ci-bot` and store the public key on the [SSH-key store](https://github.com/settings/keys) of this user on Github and store the private key in the [credential manager of our CI](https://ci.cgeo.org/credentials/) _(Using authorization is mandatory since 11/2021 to pull from Github using the Github API)_
 * **C2:** Generate a [webhook](https://github.com/cgeo/cgeo/settings/hooks) on Github with the following settings:
@@ -63,6 +65,16 @@ In order to integrate these plugins into the Github workflow of this repository 
   - Content type: `application/json`
   - Secret: A self defined secret text to be stored on the CI side in a later step (Mandatory since 11/2021 on Github)
   - Event: Pull Requests
-* **C3:** Generate an [access token](https://github.com/settings/tokens) if not already existing (preferable using our dedicated `cgeo-ci-bot` bot account, who has appropriate access levels to the repository) 
+* **C3:** Generate an [access token](https://github.com/settings/tokens) if not already existing (preferable using our dedicated `cgeo-ci-bot` bot account, who has appropriate access levels to the repository). The access token needs to following permissions:
+  - admin:repo_hook
+  - repo
+  - repo:status
+
+### Job configuration:
+
+#### Github server
+
+
+ 
 
 
