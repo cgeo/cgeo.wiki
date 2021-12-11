@@ -92,10 +92,13 @@ Go to the [Jenkins configuration page](https://ci.cgeo.org/configure) and config
 On the individual continous integration jobs the following needs to be configured:
 
 - Section "Source Code Management"
-  - Choose GIT as SCM tool
+  - Choose `Git` as SCM tool
   - Repository URL: `git@github.com:cgeo/cgeo.git`
   - Credentials: **C1** (see above)
-  - 
+- Section "Build Trigger"
+  - Choose `GitHub hook trigger for GITScm polling` for commit builds
+  - Chosse `Github Pull Request Builder` for PR builds
+
 
  
 
