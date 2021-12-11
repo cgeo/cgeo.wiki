@@ -1,8 +1,12 @@
-## Fundamentals
+# Fundamentals
 
-The Continuous Integration (CI) will start a built for every Pull Request issued. Build is re-triggered whenever a change to such a PR is pushed.
+The Continuous Integration (CI) will start a build for every Pull Request issued. Build is re-triggered whenever a change to such a PR is pushed.
+Additionally the CI also starts a build for all pushed commits (either directly pushed by authorized team members or due to merging a PR).
 
-The last results can be seen [here](https://ci.cgeo.org/view/Continous%20Integration/).
+The result of such PR build runs will be visible within the individual PR ("checks" section) and in the [list of open PR](https://github.com/cgeo/cgeo/pulls) by an orange circle (build running), a green tick mark (build passed) or a red cross (build failed). Same applies for the commit builds on the [commit history list](https://github.com/cgeo/cgeo/commits/).
+
+Clicking on the related icons or links will directly ope the build result on our [CI server](https://ci.cgeo.org). The last results can be seen [here](https://ci.cgeo.org/view/Continous%20Integration/).
+
 Among defining the status of the Pull Request, each such build also produces a debug APK for install: `cgeo-debug.apk` (without key for google maps).
 Note that even a failed build may have an apk file.
 
