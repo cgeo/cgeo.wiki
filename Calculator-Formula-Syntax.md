@@ -78,9 +78,9 @@ Some more complex examples:
 
 # Concatenations
 
-If multiple expressions are concatenated directly after another with no separating operator, values are concatenated to a consecutive number. This only works if all expressions are positive integers.
+If multiple expressions are concatenated directly after another with no separating operator, values are concatenated to a consecutive expression. This expression evaluates to a number if it forms a valid numeric expression, otherwise it evaluates to a text value.
 
-Concatenatable expressions include integer digits, variables and expressions in parenthesis.
+Concatenatable expressions include e.g. integer digits, variables, expressions in parenthesis and the Overflow character (see next subsection).
 
 For example, the formula `AA(A+4)55$Test(3)` contains two variables `A` and `Test`. Assuming `A=9` and `Test=70`, it would evaluate to `991355703`.
 
