@@ -36,7 +36,7 @@ Operator | Meaning | Example
 `+` | plus operator | `2.3 + 4` evaluates to `6.3`
 `-` | minus operator. May also be used to negate a number | `2.3-4` evaluates to `-1.7`, `-(2.3-4)` evaluates to `1.7`
 `*` | multiply operator | `3*4` evaluates to `12`
-`/` | division operator, uses decimal division | `5/2` evaluates to `2.5`
+`/` or `:` | division operator, uses decimal division | `5/2` evaluates to `2.5`
 `%` | modulo operator, uses decimal modulo | `2.5%0.3` evaluates to `0.1`
 `^` | power operator | `3^3` evaluates to `27`
 `!` | factorial operator | `4!` evaluates to `24`
@@ -55,8 +55,8 @@ Function | Synonyms | Description | Parameter1 | Parameter 2 | Example
 `sin`/`cos`/`tan` |-| calculates sinus/cosinus/tangens of given parameter | numeric parameter in degree(!)| - | `sin(90)` evaluates to `1`
 `abs`|-| calculates absolute value | numeric parameter | - | `abs(-34)` evaluates to `34`
 `round`|-| rounds decimal values mathematically | value to round | - | `round(4.6)` evaluates to `5`
-`checksum`|`cs`| calculates checksum of given numeric value | positive integer | - | `checksum(345)` evaluates to `12`
-`ichecksum`|`ics`| calculates iterative checksum of given numeric value | positive integer | - | `ichecksum(345)` evaluates to `3`
+`checksum`|`cs`| calculates checksum of given numeric value. Calculates lettervalue if given paramter is of type text | positive integer or text | - | `checksum(345)` evaluates to `12`
+`ichecksum`|`ics`| calculates iterative checksum of given numeric value. Starts from lettervalue if given parameter is of type text | positive integer or text | - | `ichecksum(345)` evaluates to `3`
 `lettervalue`|`lv`| calculates lettervalue of given string value | string | - | `lettervalue('test')` evaluates to `64`
 `rot`|-| calculates rotated string of given string value | string | count to rotate by | `rot('abc'; 1)` evaluates to `'bcd'`
 `rot13`|-| calculates rotated-13 of given string value | string | - | `rot13('abc')` evaluates to `'nop'`
@@ -84,5 +84,13 @@ Concatenatable expressions include integer digits, variables and expressions in 
 
 For example, the formula `AA(A+4)55$Test(3)` contains two variables `A` and `Test`. Assuming `A=9` and `Test=70`, it would evaluate to `991355703`.
 
+# Overflow sign
 
+In concatenated expressions, the character _ can be used as an overflow sign. It is a placeholder for possible spillovers if numeric variables evaluate to a value with more than one digit, otherwise it is filled with 0. An example should make the usage clear:
+
+* The Formula `1A` with `A=2` will evaluate to `12`
+* The Formula `1_A` with `A=2` will evaluate to `102`
+* The Formula `1_A` with `A=23` will evaluate to `123`
+* The Formula `1__A` with `A=23` will evaluate to `1023`
+* The Formula `1__A` with `A=234` will evaluate to `1234`
 
