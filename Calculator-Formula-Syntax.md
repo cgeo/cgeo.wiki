@@ -84,9 +84,9 @@ Concatenatable expressions include integer digits, variables and expressions in 
 
 For example, the formula `AA(A+4)55$Test(3)` contains two variables `A` and `Test`. Assuming `A=9` and `Test=70`, it would evaluate to `991355703`.
 
-# Overflow sign
+# Overflow character `_`
 
-In concatenated expressions, the character _ can be used as an overflow sign. It is a placeholder for possible spillovers if numeric variables evaluate to a value with more than one digit, otherwise it is filled with 0. An example should make the usage clear:
+In concatenated expressions, the character `_` can be used as an overflow sign. It is a placeholder for possible spillovers if numeric variables evaluate to a value with more than one digit, otherwise it is filled with 0. An example should make the usage clear:
 
 * The Formula `1A` with `A=2` will evaluate to `12`
 * The Formula `1_A` with `A=2` will evaluate to `102`
