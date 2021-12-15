@@ -15,7 +15,7 @@ _Only relevant for combined legacy/normal releases: Be aware, that Github releas
 - [ ] Tag the release on Github in format `market_yyyymmdd` (can be combined with next step if done on Github UI)
 - [ ] Publish the release on Github including upload of ```cgeo-release.apk``` to Github (Select Draft a new release from [here](https://github.com/cgeo/cgeo/releases), enter tag name (see above), make sure to select branch `release`, C&P change log, attach APK file, release the version)
 - [ ] Publish release on F-Droid by runnning [this job](https://ci.cgeo.org/view/FDroid/job/Publish%20FDroid%20-%20RELEASE/) This required, that the release APK has been uploaded to Github in previous step
-- [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play
+- [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play (not just being processed, but being available for download - sometimes takes up to one day)
 - [ ] Post release info to Facebook 
 - [ ] Post release info to Twitter
 
@@ -26,7 +26,7 @@ _Only relevant for combined legacy/normal releases: Be aware, that Github releas
 - [ ] Build release on [CI server](https://ci.cgeo.org/job/cgeo%20release%20candidate/) (Download available after build from [here](https://download.cgeo.org/cgeo-RC.apk))
 - [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
 - [ ] Upload and publish ```cgeo-RC.apk``` to Google Play (Channel/Release type: open test) (Account required for the c:geo team Google Play account)
-- [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play
+- [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play (not just being processed, but being available for download - sometimes takes up to one day)
 
 ## Release checklist for staged release (currently only rarely used as we have beta states):
 
