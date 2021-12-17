@@ -82,6 +82,18 @@ logging.throwonerror=false
 logging.callerinfomaxdepth=10
 ```
   
+The following example would produce same fine-grained logging as above. Additionally it will write its own startup log into logfiles directory upon c:geo start. Very useful in support for users with startup problems (e.g. unable to get to Settings directory to extract a logfile):
+
+[log-properties.txt](https://github.com/cgeo/cgeo/files/7733681/log-properties.txt)
+```
+logging.minlevel=VERBOSE
+logging.mincallerinfolevel=VERBOSE
+logging.throwonerror=false
+logging.callerinfomaxdepth=10
+logging.logfile=support
+```
+
+
 # How to use logging in end user support
 
 If someone reports a problem (via support or github issue) and you want to analyze the problem further using log information you have the following options:
