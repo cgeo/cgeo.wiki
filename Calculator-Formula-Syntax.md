@@ -41,6 +41,28 @@ Operator | Meaning | Example
 `^` | power operator | `3^3` evaluates to `27`
 `!` | factorial operator | `4!` evaluates to `24`
 
+# Relational operators and the if-function
+
+Relational operators like `<` or `==` can be used to compare two values with each other. In general, such an operation will return the value 1 if the comparison yields true and the value 0 if it yields false. For example, the expression `3 < 4` will compute to the value `1`.
+
+Relational operators are expecially used in the `if` function. This function evaluates its first parameter. If this parameter is true (means: has a value > 0 or is a non-empty string) then it returns its second parameter. Else, and if it has a third parameter, the third parameter is returned.
+
+The if function accepts any number of parameters and interprets them in a `if-then-if-then-if-then-...-else` cascade. For example, if the function is given 5 parameters then:
+* if the first parameter is true, then the second is returned
+* else if the third parameter is true, then the fourth parameter is returned
+* else the fifth parameter is returned
+
+For examples `if(A==5;50;A==4;40;30)` will evaluate to `50` if `A=50`, to `40` if `A=4` and to `30` for any other value of `A`.
+
+Relational Operator | Meaning | Example
+---|---|---
+`==` | checks for equality | `2==2` evaluates to `1`
+`<>` | checks for inequality. | `3<>2` evaluates to `1`
+`<` | is less than | `3<4` evaluates to `1`
+`<=` | is less or equal than | `3<=3` evaluates to `1`
+`>` | is greater than | `5>4` evaluates to `1`
+`>=` | is greater or equal than | `5>=5` evaluates to `1`
+
 # Functions
 
 Functions all start with a letter, contain only letters and digits and have a directly attached parameter list in parenthesis. Multiple parameters are separated using `;`.
@@ -54,12 +76,15 @@ Function | Synonyms | Description | Parameter1 | Parameter 2 | Example
 `sqrt`|-|calculates square root of given parameter|numeric parameter|-|`sqrt(9)` evaluates to `3`
 `sin`/`cos`/`tan` |-| calculates sinus/cosinus/tangens of given parameter | numeric parameter in degree(!)| - | `sin(90)` evaluates to `1`
 `abs`|-| calculates absolute value | numeric parameter | - | `abs(-34)` evaluates to `34`
-`round`|-| rounds decimal values mathematically | value to round | - | `round(4.6)` evaluates to `5`
+`round`|-| rounds decimal values mathematically | value to round | optional: number of places to round to | `round(4.65)` evaluates to `5`, `round(4.65; 1)` evaluates to `4.7`
+`if`|-| evaluates conditions and returns conditional values | list of if-then-else-values. See previous section for details | - | `if(3<4;5;6)` evaluates to `5`
 `checksum`|`cs`| calculates checksum of given numeric value. Calculates lettervalue if given paramter is of type text | positive integer or text | - | `checksum(345)` evaluates to `12`
 `ichecksum`|`ics`| calculates iterative checksum of given numeric value. Starts from lettervalue if given parameter is of type text | positive integer or text | - | `ichecksum(345)` evaluates to `3`
-`lettervalue`|`lv`| calculates lettervalue of given string value | string | - | `lettervalue('test')` evaluates to `64`
+`lettervalue`|`lv`, `wordvalue`, `wv` | calculates lettervalue of given string value | string | - | `lettervalue('test')` evaluates to `64`
 `rot`|-| calculates rotated string of given string value | string | count to rotate by | `rot('abc'; 1)` evaluates to `'bcd'`
 `rot13`|-| calculates rotated-13 of given string value | string | - | `rot13('abc')` evaluates to `'nop'`
+`roman`|-| scans a given string value as a roman number and returns its decimal value | string | - | `roman('VI')` evaluates to `6`.|-|
+`vanity`|`vanitycode`, `vc`| returns the vanity code of a string | string | - | `vanity('cgeo')` evaluates to `2436`.
 
 # Variables
 
