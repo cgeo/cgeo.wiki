@@ -21,11 +21,11 @@ For introducing here are some valid example formulas:
 
 The formula syntax supports three types of values:
 
-Type | Description | Literal syntax | Example
+Type | Description | Literal syntax | Examples
 ---|---|---|---
-Decimal | Number with decimal places | use digits with decimal point | `3.14`
-Integer | Number without decimal places | use digits | `1234`
-String | Text | surround value with `'`, type `''` in literal to use `'` itself | `'test'`
+Decimal | Number with decimal places | use digits with decimal point or comma | `3.14`, `-3.14`, `3,14`
+Integer | Number without decimal places | use digits | `1234`, `-3`
+String | Text | surround value with `'` or `"`, type `''`/`""` in literal to use `'`/`"` itself | `'test'`, `"test"`, `"He said ""yes""!"`
 
 Typing is loose, in general formula evaluation will try to fit given values as best as possible.
 
