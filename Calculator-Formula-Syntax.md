@@ -13,7 +13,9 @@ For introducing here are some valid example formulas:
 * `rot13('abc')` will evaluate to `'nop'`
 * `A + A*2` with `A=3` will evaluate to `9`
 * `AA(A+1)` with `A=3` will evaluate to `334`
-* `$AA(A+1)` with `A=3` and `AA=24` will evaluate to `244`
+* `$hello + 1` with variable `hello=24` will evaluate to `25`
+* `$hello(A+1)` with `A=3` and `hello=24` will evaluate to `244`
+* `${hello}8A` with `A=3` and `hello=24` will evaluate to `2483`
 
 # Value types and literals
 
@@ -88,18 +90,24 @@ Function | Synonyms | Description | Parameter1 | Parameter 2 | Example
 
 # Variables
 
-Variables are used in a formula as placeholders for values. When a formula containing a variable is evaluated, it needs to be passed a value for each of the contained variables in order to be correctly evaluated.
+Variables are used in a formula as placeholders for values. When a formula containing a variable is evaluated, it needs to be passed a value for each of the contained variables in order to be correctly evaluated. 
 
-Variables in the formula should be prepended with `$`. For example, a variable named `Test` is referenced using expression `$Test`. The first char of a variable needs to be an alpha, remaining chars can be alpha or digits. Variable names are case sensitive. E.g. a variable `a` is different from a variable `A`.
-* Examples for legal variable declarations: `$Test`, `$T1`, `$t`, `$Tt123`
-* Examples for non-legal variable declarations: `$`, `$1a`, `$2`
+Variable names are case sensitive and have to start with an alpha. Remaining chars can be alpha or digits. Examples for legal variable names are: `Test`, `T1`, `t`, `Tt123`. Examples for non-legal variable names are: `1a`, `2`
 
-Special support is given for one-letter-variables: all single-letters not prepended with `$` are considered to be a variable, regardless of whether they are prepended with `$` or not. E.g. the expression `A + B` is considered to contain two variables `$A` and `$B`. This also works with concatenated single-letters e.g. `AA` is considered to contain one single-letter variable `A` which is present two times (with `A=2` the formula would evaluate to `22`)
+One-letter-variables can just be typed into the formula and will be evaluated along. For example, the formula `A + 2` is valid. If `A` has the value `5`, the formula will evaluate to `7`.
+
+If multiple chars are concatenated within a formula, they will be interpreted as individual one-letter-variables. For example, the formula `AA + 2` will be interpreted as variable `A` concatenated two times and adding `2` afterwards. If `A=4`, this formula will evaluate to `44 + 2 = 46`. See following section for more details wrt concatenation.
+
+Variable names longer than one char can be declared in Unix-Bash-Style by prepending their name with `$`. For example, a variable named `Test` is can be referenced using `$Test`. The formulua `$Test + 2` is valid. If value for variable `Test` is `4` the formula will evaluate to `6`. 
+
+In situations where variable name conflicts with following alphas/chars, the variable name can be enclosed in `{}` to differentiate it from following text. For example, the following expression will concatenate the value of variable `Test` with the value of variable `A`: `${Test}A`
  
 Some more complex examples:
 * The formula `A + $A * $Test - t` uses three variables named `A`, `Test` and `t`. The variable `A` is used in two places. Assuming `A=2`, `Test=3` and `t=1`, the formula would evaluate to `7`.
 * The formula `AA + b + $A1` uses three variables `A`, `b` and `A1`. Assuming `A=2`, `b=3` and `A1=4`, the formula would evaluate to `29` ( = 22 + 3 + 4)
 * The formula `AB(B+1)` uses two variables `A` and `B`. Assuming `A=2` and `B=3`, the formula would evaluate to `234` 
+* The formula `$AB(B)(B+1)` uses two variables `AB` and `B`. Assuming `AB=2` and `B=5`, the formula would evaluate to `256` 
+* Using `{}` syntax, the previous example could also be written like this: ${AB}B(B+1)
 
 # Concatenations
 
