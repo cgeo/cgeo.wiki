@@ -1,14 +1,14 @@
 There exist two kinds of releases: bugfix releases, with no new features, and plain releases, with new features, refactorings, etc.
 
 ## Maintaining the changelog between releases
-Changes which are done on the `release` branch (classic bugfixes) which is always merged into the `master` branch need to be documented in the `/main/res/raw/changelog_release.md` on the `release` branch only.
+As soon as a full release got released, all further changes on the `release` branch (classic bugfixes) (which is always merged into the `master` branch) need to be documented in the `/main/res/raw/changelog_bugfix.md` on the `release` branch only.
 
-Changes which are done on the `master` branch only (e.g. new features) need to be documented in the `changelog_master.md` on the `master` branch only.
+Changes which are done on the `master` branch only (e.g. new features) need to be documented in the `changelog_base.md` on the `master` branch only.
 
 Remark:
 
-Within the app we always display both files (`changelog_release.md` and `changelog_master.md`) as a complete changelog.
-As the `changelog_release.md` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
+Within the app we always display both files (`changelog_bugfix.md` and `changelog_base.md`) as a complete changelog.
+As the `changelog_bugfix.md` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
 
 1. A build from `release` branch will only contain changes done on the `release` branch.
 
@@ -18,63 +18,17 @@ The only exception from this way of documenting the changes is needed when a new
 
 ## Preparing for a feature release
 
-In fact, all releases are cut from the `release` branch. When we want to do a feature-full release, we first fast-forward the `release` branch to the head of the `master` branch. Note that since `release` is always merged back into `master`, we have a guarantee that merging `master` into `release` will result into a fast-forward operation.
+In fact, all releases are cut from the `release` branch. When we want to do a feature-full release, we apply the following steps:
+- empty `changelog_bugfix.md` on branch `master`
+- fast-forward `release` branch to the head of `master` branch:
+  (Note that since `release` is always merged back into `master`, we have a guarantee that merging `master` into `release` will result into a fast-forward operation.)
 
-```
-$ git checkout release
-$ git merge --ff-only origin/master
-```
-
-Additionally, after merging `master` into `release`, the content of `changelog_master.md` must be merged into `changelog_release.md` then reset (all this in the `release` branch).
-
-### Practical example
-
-Let's assume that we want to make a feature release. Before we start, we have:
-
-`changelog_release.md` contains in both branches:
-
-```
-Next bugfix release:
-  . Bugfix 1
-  . Bugfix 2
-
-Release 2013.06.05:
-  . Bugfix 3
-  . Bugfix 4
-
-```
-
-and `changelog_master.md` (which is empty on the `release` branch) contains, in `master`:
-
-```
-Next feature release:
-  . Feature a
-  . Feature b
-  . Bugfix 5
-```
-
-Then, after merging `master` into `release`, one would edit both files (manually) on the `release` branch so that they contain:
-
-`changelog_release.md`
-
-
-```
-Next feature release:
-  . Feature a
-  . Feature b
-  . Bugfix 1
-  . Bugfix 2
-  . Bugfix 5
-```
-
-and `changelog_master.md` will contain nothing. This is expected, as this file must always be empty in the `release` branch.
-
-Then later, those files will be copied back into `master` during the next merge from `release` to `master`. This corresponds to the reality: no change is present in `master` at this time, as we just did a feature release.
-
-
-Remark:
-As might be seen in the example  above the agreement is, that on a feature release the history of bugfix releases already published before is removed and just the unreleased bugfixes are kept in the list of changes. Unreleased changes are usually titled `Next xxx release`.
-So at the end this means, that the manual merging in this case is that every change listed under `Next feature release` in `changelog_master.md` needs to be added to the changes already listed under `Next bugfix release` in `changelog_release.md`.
+  ```
+  $ git checkout release
+  $ git merge --ff-only origin/master
+  ```
+- then insert the correct version number into `/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java` on branch `release` only (will be merged back to `master` later on)
+- no need for manually comparing changelog files any more, and titles like `next feature release` etc. are added automatically by c:geo - you only need the version number for a full release
 
 ## Release procedure
 
@@ -86,13 +40,18 @@ Before doing a release, we have to ensure that:
 
 Once those conditions are met, various steps need to be done:
 
-### Update translations, change log and version
+### Update translations, changelog and version
 
-1. The release notes (in `changelog_release.md`) must be updated by the Q&A team, from the output of `git shortlog --no-merges previoustag..release` where `previoustag` is the tag of the latest released version.
-1. [Optional] Import translations from crowdin using the scripts in the `crowdin` top-level directory. From the `main` directory, run `../crowdin/download release` and merge the `crowdin_translations` branch.
+1. The release notes must be updated by the Q&A team, from the output of `git shortlog --no-merges previoustag..release` where `previoustag` is the tag of the latest released version.
+   - for a full release, the changelog is stored in `/main/res/raw/changelog_base.md` on branch `release`
+   - for every following bugfix release, the changelog is stored in `/main/res/raw/changelog_bugfix.md` on branch `release` (and the `changelog_base.md` is kept unchanged)
+   - for a detailed info on changelog handling see our Wiki page on [Changelog handling](https://github.com/cgeo/cgeo/wiki/Changelog-handling)
+1. Update the version number
+   - for a full release, the version number is stored in `/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java` on branch `release`
+   - for every following bugfix release, the version number is stored in `/main/res/raw/changelog_bugfix.md` on branch `release` (and the version number of the feature release is is kept unchanged)
+1. [Optional] Import translations from crowdin using the scripts in the `crowdin` top-level directory. From the `main` directory, run `../crowdin/download release` and merge the `crowdin_translations` branch. - for a bugfix release this is a "must-have" step to get the version number into the translated versions of `changelog_bugfix.md`
 1. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
 1. Tag the code used for the release version with a name like `market_20130605`. This corresponds to release whose version name is `2013.06.05` and version code is `20130605`.
-1. Change the line `Next xxx release` in `changelog_release.xml` (after merging has done as described above) to the date of the release (e.g. 2013.06.05)
 
 ### Build and upload
 
