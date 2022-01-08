@@ -1,14 +1,13 @@
 The following is a checklist to be used during the release process.
-It is mainly summarizing what is described on the [Prepare a release](https://github.com/cgeo/cgeo/wiki/Prepare-a-release) page of our Wiki with some additional steps (e.g. posting to social media).
+It is mainly summarizing what is described on the [Prepare a release](https://github.com/cgeo/cgeo/wiki/Prepare-a-release) and [Changelog handling](https://github.com/cgeo/cgeo/wiki/Changelog-handling) pages of our Wiki with some additional steps (e.g. posting to social media).
 
 Maintaining this sequence should consider all dependencies (e.g. Publish on Github needed before publish to fdroid can be done).
 
 It can be used as a template to be inserted into a "Next release" issue on Github.
 
 ## Release checklist for full release:
-
-- [ ] Check/Insert correct version name as plain text in ```/main/res/raw/version_release.txt``` (Format `YYYY-MM-DD`)
 _Only relevant for combined legacy/normal releases: Be aware, that Github release tags always take the newest tagged commits as latest release, independently of its branch. So if you e.g. have to tag a release for legacy and normal release, make sure to change the changelog of the normal release as last step. If you only want to release a legacy version, you seem to have no solution to keep the normal release as "latest release" on Github_
+- [ ] Check/Insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java``` (Format `YYYY-MM-DD`)
 - [ ] Build release on [CI server](https://ci.cgeo.org/view/Release_Nightly/job/cgeo%20release/) (Download available after build from [here](https://download.cgeo.org/cgeo-release.apk))
 - [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
 - [ ] Upload and publish ```cgeo-release.apk``` to Google Play (Account required for the c:geo team Google Play account)
@@ -22,14 +21,14 @@ _Only relevant for combined legacy/normal releases: Be aware, that Github releas
 ## Release checklist for beta release:
 
 - [ ] Check/Import incoming Translations from Crowdin
-- [ ] Check/Insert correct version name as plain text in ```/main/res/raw/version_release.txt``` (using format `YYYY-MM-DD-RC`)
+- [ ] For an upcoming full release, check/insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java```  (using format `YYYY-MM-DD-RC`), for an upcoming bugfix release, check/insert correct version name in `/main/res/raw/changelog_bugfix.md` (using format `## YYYY-MM-DD-RC`, and wait for a Crowdin cycle to get the version name in the translated versions
 - [ ] Build release on [CI server](https://ci.cgeo.org/job/cgeo%20release%20candidate/) (Download available after build from [here](https://download.cgeo.org/cgeo-RC.apk))
 - [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
 - [ ] Upload and publish ```cgeo-RC.apk``` to Google Play (Channel/Release type: open test) (Account required for the c:geo team Google Play account)
 - [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play (not just being processed, but being available for download - sometimes takes up to one day)
 
 ## Release checklist for staged release (currently only rarely used as we have beta states):
-
+_(this checklist is slightly outdated, needs to updated if need occurs)_
 - [ ] Check/Import incoming Translations from Crowdin
 - [ ] Check/Insert correct version name as headline in ```changelog-release.xml```
 - [ ] Build release on CI server
