@@ -19,7 +19,7 @@ The only exception from this way of documenting the changes is needed when a new
 ## Preparing for a feature release
 
 In fact, all releases are cut from the `release` branch. When we want to do a feature-full release, we apply the following steps:
-- empty `changelog_bugfix.md` on branch `master`
+- empty `changelog_bugfix.md` on branch `master` (and insert a single newline (CRLF) to ensure Crowdin emptying translations on next delivery)
 - fast-forward `release` branch to the head of `master` branch:
   (Note that since `release` is always merged back into `master`, we have a guarantee that merging `master` into `release` will result into a fast-forward operation.)
 
@@ -29,6 +29,8 @@ In fact, all releases are cut from the `release` branch. When we want to do a fe
   ```
 - then insert the correct version number into `/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java` on branch `release` only (will be merged back to `master` later on)
 - no need for manually comparing changelog files any more, and titles like `next feature release` etc. are added automatically by c:geo - you only need the version number for a full release
+- Late changes before releasing have to be added to `changelog_master.md` on `release` to be included
+- As soon as the release is out `changelog_master.md` on `master` can be emptied to be ready for the next cycle
 
 ## Release procedure
 
