@@ -17,7 +17,7 @@ This page describes our changelog handling among releases and branches. It's par
 |---|---|---|---|
 |res/raw/changelog_base.md|contains all changes until a feature release is published|x|x|
 |res/raw/changelog_bugfix.md|contains all changes after a feature release|-|x|
-|src/.../utils/BranchDetectionHelper.java|contains a branch flag (master/release) and version name for feature release|x|x|
+|src/.../utils/BranchDetectionHelper.java|contains the version name for feature release|-|x|
 
 ## handling:
   Read the following table from left to right and interpret it as sort of a timeline for following stages:
@@ -33,6 +33,7 @@ This page describes our changelog handling among releases and branches. It's par
   |---|---|---|---|---|---|---|---|---|---|---|---|---|
   ||`master`||`release`|`master`|`release`|`master`|`release`|`master`|`release`|`master`|`release`|`master`|
   |changelog base|current development||(unchanged)|(unchanged)|(extended by further development on `release`)|(extended by further development on `master` + merged from `release`)|(extended by further development on `release`)|(merged from `release`, then emptied)|(unchanged)|(extended by further development on `master`)|(unchanged)|(extended by further development on `master`)|
-  |BranchDetectionHelper|master=1||master=0|master=1|(unchanged)|(unchanged)|(unchanged)|(unchanged)|(unchanged)|(unchanged)|(unchanged)|(unchanged)|
   |BranchDetectionHelper|name=(unchanged)||name=(empty)|(merged from `release`)|name=2021.x.y-RC|(merged from `release`)|name=2021.x.y|(merged from `release`))|(unchanged)|(unchanged)|(unchanged)|(unchanged)|
   |changelog bugfix|(empty)||(empty)|(empty)|(empty)|(empty)|(empty)|(empty)|(extended by further development on `release`)|(merged from `release`)|(extended by further development on `release` and preceded with a version number)|(merged from `release`)|
+
+  Notice: "Emptying a changelog" actually means "delete everything and insert an empty line after that" - this avoids a problem with Crowdin not updating/resetting translations for an empty changelog file.
