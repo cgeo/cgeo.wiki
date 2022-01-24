@@ -1,5 +1,5 @@
-Make sure to use Java 8 (JDK) for your IDE and build process. 
-Android Studio will download OpenJDK automatically during setup.
+Make sure to use JDK 11 for your IDE and build process. 
+Android Studio will integrate a OpenJDK 11 installation automatically during setup.
 
 Install git. Windows users may want to look here: https://gitforwindows.org/.
 
