@@ -30,7 +30,7 @@ In fact, all releases are cut from the `release` branch. When we want to do a fe
 - then insert the correct version number into `/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java` on branch `release` only (will be merged back to `master` later on)
 - no need for manually comparing changelog files any more, and titles like `next feature release` etc. are added automatically by c:geo - you only need the version number for a full release
 - Late changes before releasing have to be added to `changelog_master.md` on `release` to be included
-- As soon as the release is out `changelog_master.md` on `master` can be emptied to be ready for the next cycle
+- As soon as the release is out (meaning: the final release, not a RC) `changelog_master.md` on `master` can be emptied to be ready for the next cycle
 
 ## Release procedure
 
@@ -51,6 +51,7 @@ Once those conditions are met, various steps need to be done:
 1. Update the version number
    - for a full release, the version number is stored in `/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java` on branch `release`
    - for every following bugfix release, the version number is stored in `/main/res/raw/changelog_bugfix.md` on branch `release` (and the version number of the feature release is is kept unchanged)
+1. [Optional] If there have been recent changes in any of the involved changelog files: Wait for crowdin to catch up, as existing translations may have been invalidated by crowdin due to changes in their positions.
 1. [Optional] Import translations from crowdin using the scripts in the `crowdin` top-level directory. From the `main` directory, run `../crowdin/download release` and merge the `crowdin_translations` branch. - for a bugfix release this is a "must-have" step to get the version number into the translated versions of `changelog_bugfix.md`
 1. [optional] A RC build may be started and distributed to beta testers. Return to step 1 or 2 after this phase.
 1. Tag the code used for the release version with a name like `market_20130605`. This corresponds to release whose version name is `2013.06.05` and version code is `20130605`.
