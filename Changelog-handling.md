@@ -20,20 +20,46 @@ This page describes our changelog handling among releases and branches. It's par
 |src/.../utils/BranchDetectionHelper.java|contains the version name for feature release|-|x|
 
 ## handling:
-  Read the following table from left to right and interpret it as sort of a timeline for following stages:
-  - ongoing development on branch `master`
-  - gets branched to a new `release` branch
-  - both branches may have updates, and `release` will lead to a RC
-  - RC finally leads to a feature release
-  - there may be further development on both branches
-  - and those on `release` may lead to a bugfix release
-  - (the last two steps may be repeated)
+The following list is meant to be as checklists for different stages of development:
 
-  |file|current development||branching to `release`||RC on `release`||feature release||further changes||bugfix releases||
-  |---|---|---|---|---|---|---|---|---|---|---|---|---|
-  ||`master`||`release`|`master`|`release`|`master`|`release`|`master`|`release`|`master`|`release`|`master`|
-  |changelog base|current development||(unchanged)|(unchanged)|(extended by further development on `release`)|(extended by further development on `master` + merged from `release`)|(extended by further development on `release`)|(merged from `release`, then emptied)|(unchanged)|(extended by further development on `master`)|(unchanged)|(extended by further development on `master`)|
-  |BranchDetectionHelper|name=(unchanged)||name=(empty)|(merged from `release`)|name=2021.x.y-RC|(merged from `release`)|name=2021.x.y|(merged from `release`))|(unchanged)|(unchanged)|(unchanged)|(unchanged)|
-  |changelog bugfix|(empty)||(empty)|(empty)|(empty)|(empty)|(empty)|(empty)|(extended by further development on `release`)|(merged from `release`)|(extended by further development on `release` and preceded with a version number)|(merged from `release`)|
+### ongoing development on branch `master`
+- [ ] changes are documented in `changelog_base.md` on `master` 
 
-  Notice: "Emptying a changelog" actually means "delete everything and insert an empty line after that" - this avoids a problem with Crowdin not updating/resetting translations for an empty changelog file.
+### branching to `release`
+- [ ] branch `master` to `release`
+- [ ] empty version code in `BranchDetectionHelper.java` on `release`
+- [ ] empty `changelog_bugfix.md` on `release`, and insert one blank line (for CrowdIn to recognize the change)
+
+further changes:
+- [ ] document further changes on `release` in `changelog_base.md` on `release`
+- [ ] regularly merge `release` back into `master`
+- [ ] document further changes on `master` in `changelog_base.md` on `master`
+
+### create a RC on `release`
+- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy-RC`
+
+further changes:
+(same as above)
+
+### feature release from `release`
+- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy`
+- [ ] merge `release` to `master`
+- [ ] empty `changelog_base.md` on `master` except those changes which are on `master` only
+- [ ] follow rest of regular release procedure
+
+further changes:
+- [ ] document further changes on `release` in `changelog_bugfix.md` on `release`
+- [ ] regularly merge `release` back into `master`
+- [ ] document further changes on `master` in `changelog_base.md` on `master`
+
+### bugfix release from `release`
+- [ ] prepend `## 2022.xx.yy Bugfix Release` to `changelog_bugfix.md`
+- [ ] wait for CrowdIn to recognize the change and update translation files (no need to wait for actual translations); merge the updated files to `release`
+- [ ] follow rest of regular release procedure
+
+further changes:
+- [ ] document further changes on `release` in `changelog_bugfix.md` on `release` (above the most recent version info)
+- [ ] regularly merge `release` back into `master`
+- [ ] document further changes on `master` in `changelog_base.md` on `master`
+
+Notice: "Emptying a changelog" actually means "delete everything and insert at least one empty line after that" - this avoids a problem with Crowdin not updating/resetting translations for an empty changelog file.
