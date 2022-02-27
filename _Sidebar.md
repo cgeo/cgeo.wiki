@@ -2,7 +2,6 @@ Information
  * [[Android Version Matrix|Playstore-statistics]]
  * [[Filter Support of Connectors|"Search-by-Filter"-support-by-c:geo-Connectors]]
  * [[Supported geocaching platforms|Supported-geocaching-platforms]]
-*  [[Calculator Formula Syntax |Calculator-Formula-Syntax]]
 
 Development
  * [[Join the team|Join-the-team]]
