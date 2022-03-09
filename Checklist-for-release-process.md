@@ -6,14 +6,25 @@ Maintaining this sequence should consider all dependencies (e.g. Publish on Gith
 It can be used as a template to be inserted into a "Next release" issue on Github.
 
 ## Release checklist for full release:
+
 _Only relevant for combined legacy/normal releases: Be aware, that Github release tags always take the newest tagged commits as latest release, independently of its branch. So if you e.g. have to tag a release for legacy and normal release, make sure to change the changelog of the normal release as last step. If you only want to release a legacy version, you seem to have no solution to keep the normal release as "latest release" on Github_
-- [ ] Check/Insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java``` (Format `YYYY-MM-DD`)
+
+Specific for a feature release:
+- [ ] Check and merge open Crowdin translation pull requests for `release`
+- [ ] Check/Insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java``` (Format `YYYY.MM.DD`) on branch `release`. 
+
+Specific for for a bugfix releases:
+- [ ] Check/insert correct version name in `/main/res/raw/changelog_bugfix.md` (using format `## YYYY.MM.DD)`) on branch `release`.
+- [ ] Wait for a Crowdin cycle or trigger sync manually on [this Crowdin page](https://crowdin.com/project/cgeo/apps/system/github) to get a pull request from Crowdin with the version name in the translated files.
+- [ ] Merge the related Crowdin translation pull requests for branch `release`
+
+Common steps:
 - [ ] Build release on [CI server](https://ci.cgeo.org/view/Release_Nightly/job/cgeo%20release/) (Download available after build from [here](https://download.cgeo.org/cgeo-release.apk))
 - [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
 - [ ] Upload and publish ```cgeo-release.apk``` to Google Play (Account required for the c:geo team Google Play account)
 - [ ] Tag the release on Github in format `market_yyyymmdd` (can be combined with next step if done on Github UI)
 - [ ] Publish the release on Github including upload of ```cgeo-release.apk``` to Github (Select Draft a new release from [here](https://github.com/cgeo/cgeo/releases), enter tag name (see above), make sure to select branch `release`, C&P change log, attach APK file, release the version)
-- [ ] Publish release on F-Droid by runnning [this job](https://ci.cgeo.org/view/FDroid/job/Publish%20FDroid%20-%20RELEASE/) This required, that the release APK has been uploaded to Github in previous step
+- [ ] Publish release on F-Droid by running [this job](https://ci.cgeo.org/view/FDroid/job/Publish%20FDroid%20-%20RELEASE/) This requires, that the release APK has been uploaded to Github in previous step
 - [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play (not just being processed, but being available for download - sometimes takes up to one day)
 - [ ] Post release info to Facebook 
 - [ ] Post release info to Twitter
@@ -21,7 +32,9 @@ _Only relevant for combined legacy/normal releases: Be aware, that Github releas
 ## Release checklist for beta release:
 
 - [ ] Check/Import incoming Translations from Crowdin
-- [ ] For an upcoming full release, check/insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java```  (using format `YYYY-MM-DD-RC`), for an upcoming bugfix release, check/insert correct version name in `/main/res/raw/changelog_bugfix.md` (using format `## YYYY-MM-DD-RC`, and wait for a Crowdin cycle to get the version name in the translated versions
+- [ ] For an upcoming full release, check/insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java```  (using format `YYYY.MM.DD-RC`), for an beta bugfix release, check/insert correct version name in `/main/res/raw/changelog_bugfix.md` (using format `## YYYY.MM.DD-RC`.
+- [ ] For bugfix release: Wait for a Crowdin cycle or trigger sync manually on [this Crowdin page](https://crowdin.com/project/cgeo/apps/system/github) to get a pull request from Crowdin with the version name in the translated files.
+- [ ] For bugfix release: Merge the related Crowdin translation pull requests for branch `release`
 - [ ] Build release on [CI server](https://ci.cgeo.org/job/cgeo%20release%20candidate/) (Download available after build from [here](https://download.cgeo.org/cgeo-RC.apk))
 - [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
 - [ ] Upload and publish ```cgeo-RC.apk``` to Google Play (Channel/Release type: open test) (Account required for the c:geo team Google Play account)
