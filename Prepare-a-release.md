@@ -58,24 +58,24 @@ Once those conditions are met, various steps need to be done:
 
 ### Build and upload
 
-1. Start a [release build on Jenkins](http://ci.cgeo.org/job/cgeo%20release/). The `versionCode` and `versionName` will be set appropriately. The APK will be uploaded to our webserver automatically.
-1. Manually check the [release APK](https://bit.ly/36yyPbY), and in particular the upgrade path from the old to the new version.
+1. Start a [release build on Jenkins](https://ci.cgeo.org/job/cgeo%20release/). The `versionCode` and `versionName` will be set appropriately. The APK will be uploaded to our webserver automatically.
+1. Manually check the [release APK](https://download.cgeo.org/cgeo-release.apk), and in particular the upgrade path from the old to the new version.
 1. Upload the APK to the [Google Play developer console](https://play.google.com/apps/publish/?dev_acc=07275013794396182203#) and update the changes section, limited to 500 characters.
 1. Enable the APK in the Google Play developer console. This will push the update to our users. For releases with a lot of new functionality, you may want to use [staged rollouts](https://developer.android.com/distribute/googleplay/developer-console.html#staged-rollouts), e.g. to make the new release only available to 10% of the users on the first day, 25% on the second day and so on. This can reduce the pressure, if new issues occur with that release.
 
 ### Update status page and website
 
-1. When the new version seems to be available from the Google Play store (i.e. people can upgrade via Play Store), enable it on [the status page](http://status.cgeo.org/).
+1. When the new version seems to be available from the Google Play store (i.e. people can upgrade via Play Store), enable it on [the status page](https://status.cgeo.org/).
 
 ### Trigger Publish to F-Droid repository
 
 The mainline F-Droid repository, need to be triggered to publish the latest release.
 
-1. Start the [publishing job](http://ci.cgeo.org/view/Fdroid/job/Publish%20FDroid%20-%20RELEASE/) on CI.
+1. Start the [publishing job](https://ci.cgeo.org/view/Fdroid/job/Publish%20FDroid%20-%20RELEASE/) on CI.
 
 ### Update Github releases and milestones
 
-1. Create a new release on [https://github.com/cgeo/cgeo/releases](https://bit.ly/3wHGGyn). Use the tag from above and upload the new APK file. This is important as we use the link [https://github.com/cgeo/cgeo/releases/latest](https://bit.ly/3wHGGyn) in our app, and this automatically points to the latest uploaded APK.
+1. Create a new release on https://github.com/cgeo/cgeo/releases. Use the tag from above and upload the new APK file. This is important as we use the link https://github.com/cgeo/cgeo/releases/latest in our app, and this automatically points to the latest uploaded APK.
 
 ### Special for legacy release
 
