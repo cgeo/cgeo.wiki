@@ -17,6 +17,7 @@ Development
  * [[Translation|Translation-(L18N)]]
  * [[Release Preparation|Prepare-a-release]]
    * [[Checklist for releases|Checklist-for-release-process]]
+   * [[Changelog handling|https://github.com/cgeo/cgeo/wiki/Changelog-handling]]
  * [[Continuous Integration]]
  * [[c:geo notifications|Notification-system]]
  * [[Logging]]
