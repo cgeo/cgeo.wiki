@@ -33,6 +33,7 @@ Technical documentation
  * [[Screen densities]]
  * [[GPS low power mode|Low-power-mode]]
  * [[DB Schema|db-schema]]
+ * [[Map usages|Map-usages]]
  * [[Disk Usage Structure|Disk-usage-structure]]
    * [[Migration to Android 11|Disk-Usage-migration-towards-Android-11]]
 
