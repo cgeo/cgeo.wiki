@@ -2,6 +2,23 @@
 
 ## Active device installs
 
+## 28.05.2022
+
+Version | API | User | Percentage
+-- | -- | -- | --
+Android 12 | 31 | 221,421 | 30.5%
+Android 11 | 30 | 176,428 | 24.3%
+Android 10 | 29 | 149,704 | 20.6%
+Android 9 | 28 | 70,492 | 9.7%
+Android 8.x | 26/27 | 42568 | 5.9%
+Android 7.x | 24/25 | 21,732 | 3.0%
+Android 6 | 23 | 8,470 | 1.2%
+Android 5.1 | 22 | 2,976 | 0.4%
+Android 5.0 | 21 | 2,271 | 0.3%
+Android 4.x | 15-19 | 3.734 | 0.5%
+older | < 15 | 21 | 0.0%
+unknown | ? | 25,260 | 3.5%
+
 ## 29.12.2020
 
 Version | API | User | Percentage
@@ -23,7 +40,7 @@ Android 4.1 | 16 | 1.493 | 0,2%
 Android 4.0.3-4.0.4 | 15 | 99 | 0,0%
 older |   | 208 | 0,0%
 
-### 14.05.2020
+## 14.05.2020
 
 Version | Percentage | Devices 
 -- | -- | --
