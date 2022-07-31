@@ -28,7 +28,7 @@ The following list is meant to be as checklists for different stages of developm
 ### branching to `release`
 - [ ] branch `master` to `release`
 - [ ] empty version code in `BranchDetectionHelper.java` on `release`
-- [ ] empty `changelog_bugfix.md` on `release`, and insert one blank line (for CrowdIn to recognize the change)
+- [ ] empty `changelog_bugfix.md` on `release`, and insert a `##` line only (for CrowdIn to recognize the change)
 
 further changes:
 - [ ] document further changes on `release` in `changelog_base.md` on `release`
@@ -36,13 +36,13 @@ further changes:
 - [ ] document further changes on `master` in `changelog_base.md` on `master`
 
 ### create a RC on `release`
-- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy-RC`
+- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy-RC` (in variable `FEATURE_VERSION_NAME`)
 
 further changes:
 (same as above)
 
 ### feature release from `release`
-- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy`
+- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy` (in variable `FEATURE_VERSION_NAME`)
 - [ ] merge `release` to `master`
 - [ ] empty `changelog_base.md` on `master` except those changes which are on `master` only
 - [ ] follow rest of regular release procedure
@@ -53,13 +53,12 @@ further changes:
 - [ ] document further changes on `master` in `changelog_base.md` on `master`
 
 ### bugfix release from `release`
-- [ ] prepend `## 2022.xx.yy Bugfix Release` to `changelog_bugfix.md`
-- [ ] wait for CrowdIn to recognize the change and update translation files (no need to wait for actual translations); merge the updated files to `release`
+- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy` (in variable `BUGFIX_VERSION_NAME`)
 - [ ] follow rest of regular release procedure
 
 further changes:
-- [ ] document further changes on `release` in `changelog_bugfix.md` on `release` (above the most recent version info)
+- [ ] document further changes on `release` in `changelog_bugfix.md` on `release` (above the most recent version info), make sure to prepend a new line with `##` when inserting the first entry after a bugfix release
 - [ ] regularly merge `release` back into `master`
 - [ ] document further changes on `master` in `changelog_base.md` on `master`
 
-Notice: "Emptying a changelog" actually means "delete everything and insert at least one empty line after that" - this avoids a problem with Crowdin not updating/resetting translations for an empty changelog file.
+Notice: "Emptying a changelog" actually means "delete everything and insert a `##` line after that" - this avoids a problem with Crowdin not updating/resetting translations for an empty changelog file.
