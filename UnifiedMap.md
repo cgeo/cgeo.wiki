@@ -59,6 +59,83 @@ But you can help us in development, if you report your findings by creating a ne
 
 In that project you will also find all bugs already known, so probably take a look there first, if "your" error has been reported already, and add specific details to the existing issue, if applicable. Thanks.
 
+---
+
 ## Details
 
-(to be continued)
+(this includes features only, as an overview - bugs should be tracked via separate issues solely)
+
+### basics
+  - [x] support Google Maps & Google Satellite tile providers
+  - [x] support Mapsforge online bitmap tile providers (implement those currently existing for `NewMap`)
+  - [x] support Mapsforge offline vector map files tile providers
+  - [x] support combined Mapsforge provider
+  - [x] support proper switching from map type to map type for Mapsforge maps
+  - [x] Check Google Maps availability before adding GM sources
+  - [x] update map position to follow GPS ("follow me mode")
+  - [x] support language selection for Mapsforge maps
+  - [x] Mapsforge offline vector maps theme support
+  - [x] Google Maps theme support (for basic map)
+  - [x] support routing
+
+### position layer
+  - [x] show heading marker and accuracy circle at current position, following current GPS position
+  - [x] show position history
+  - [x] show individual route
+  - [x] show routes & tracks
+  - [x] enable routes/tracks bottom dialog
+  - [ ] enable map quick settings bottom dialog
+  - [x] show direction line
+  - [x] show distance infos, including supersized view
+  - [x] add navigation line
+
+### geoitem layer
+- [x] display geocaches
+- [ ] display waypoints _(prepared, but does not get triggered yet)_
+- [ ] take item count into account for displaying waypoints
+- [x] short tap on cache/waypoint opens popup
+- [x] long tap on cache/waypoint adds to/removes from individual route
+- [x] short/long tap on item cluster opens selection popup (even on GM)
+- [ ] long tap on free map space opens special context menu
+- [ ] reuse map markers on updates on items to be displayed
+
+### map rotation
+  - [x] enable map rotation for VTM
+  - [x] show button to reset heading to north in GM
+  - [x] respect "do not rotate" setting in VTM and GM
+  - [x] set rotation mode and adjust handlers
+  - [x] show bearing indicator in VTM + use as button to reset heading to north
+
+### integration
+  - [x] Enable/disable unified map by using a preference key, which adds a quick launch button if enabled
+  - [x] mapOptions => `UnifiedMapType`
+  - [ ] check lifecycle handling
+  - [ ] check screen rotation handling
+  - [x] switchable integration into `CacheDetailActivity`
+  - [x] switchable integration into `CacheListActivity`
+
+### other
+  - [x] buttons for zoom level +/-
+  - [x] remember current zoom levels when switching between tile providers
+  - [x] remember current position on map when switching between tile providers
+  - [x] enable map downloader
+  - [x] enable "missing routing data" check
+  - [x] add map change listener to track position/zoom changes
+  - [ ] enable all menu entries
+  - [ ] proximity notification
+  - [ ] enable check and download of missing routing tiles
+
+(and probably many more yet missing things... feel free to add to this list)
+
+---
+
+## Screenshots
+
+(in different stages of development and in no particular order)
+
+### Map rotation for OSM maps
+
+Example for a rotated bitmap Mapsforge map from openstreetmap.org. If you rotate a map created from an offline map file, labels will adjust automatically (e. g. city names always being horizontally).
+
+![image](https://user-images.githubusercontent.com/3754370/155898099-0553b2fc-d7fd-4148-9ac7-c0720c2ffa02.png)
+
