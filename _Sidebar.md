@@ -36,13 +36,15 @@ Technical documentation
  * [[Map usages|Map-usages]]
  * [[Disk Usage Structure|Disk-usage-structure]]
    * [[Migration to Android 11|Disk-Usage-migration-towards-Android-11]]
+ * [[Trackable parsing|tb-parsing]]
 
 Misc
  * [[Project roots and history]]
  * [[People who have worked on c:geo|People]]
- * Outdated:
-   * [[Request-For-Comments]]
-   * [[Things-To-Do-and-Future-Ideas]]
-   * [[Current-data-storage-usage]]
-   * [[Ideas-and-Migration-steps]]
-   * [[working with Eclipse|Eclipse---former-default-IDE,-now-no-longer-usable]]
+
+Outdated:
+ * [[Request-For-Comments]]
+ * [[Things-To-Do-and-Future-Ideas]]
+ * [[Current-data-storage-usage]]
+ * [[Ideas-and-Migration-steps]]
+ * [[working with Eclipse|Eclipse---former-default-IDE,-now-no-longer-usable]]
