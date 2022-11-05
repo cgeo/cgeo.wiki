@@ -32,7 +32,7 @@ Common steps:
 ## Release checklist for beta release:
 
 - [ ] Check/Import incoming Translations from Crowdin
-- [ ] For an upcoming full release, check/insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java```  (using format `YYYY.MM.DD-RC`), for an beta bugfix release, check/insert correct version name in `/main/res/raw/changelog_bugfix.md` (using format `## YYYY.MM.DD-RC`.
+- [ ] Check/insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java```  (using format `YYYY.MM.DD-RC`)
 - [ ] For bugfix release: Wait for a Crowdin cycle or trigger sync manually on [this Crowdin page](https://crowdin.com/project/cgeo/apps/system/github) to get a pull request from Crowdin with the version name in the translated files.
 - [ ] For bugfix release: Merge the related Crowdin translation pull requests for branch `release`
 - [ ] Build release on [CI server](https://ci.cgeo.org/job/cgeo%20release%20candidate/) (Download available after build from [here](https://download.cgeo.org/cgeo-RC.apk))
