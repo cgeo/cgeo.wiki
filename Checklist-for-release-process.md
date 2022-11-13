@@ -25,7 +25,7 @@ Common steps:
 - [ ] Tag the release on Github in format `market_yyyymmdd` (can be combined with next step if done on Github UI)
 - [ ] Publish the release on Github including upload of ```cgeo-release.apk``` to Github (Select Draft a new release from [here](https://github.com/cgeo/cgeo/releases), enter tag name (see above), make sure to select branch `release`, C&P change log, attach APK file, release the version)
 - [ ] Publish release on F-Droid by running [this job](https://ci.cgeo.org/view/FDroid/job/Publish%20FDroid%20-%20RELEASE/) This requires, that the release APK has been uploaded to Github in previous step
-- [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play (not just being processed, but being available for download - sometimes takes up to one day)
+- [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play (not just being processed, but being available for download - sometimes takes up to one day although Google reports availability earlier. You might want to check the [cgeo status page - deployment section](https://status.cgeo.org) to check online users for that new release to get an indication.)
 - [ ] Post release info to Facebook 
 - [ ] Post release info to Twitter
 
