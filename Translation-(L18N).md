@@ -35,6 +35,11 @@ As only proofread translations will be contained in the sync workflow from Crowd
 
 ## Sync Workflow
 
+For c:geo, Crowdin and GitHub are connected using Crowdin's GitHub Integration plugin. On c:geo side the configuration for this is stored in file `codacy.yml` in project root.
+* Configuration for this integration in Crowdin can be found here: https://crowdin.com/project/cgeo/apps/system/github
+* More about Crowding integration into Github: https://support.crowdin.com/github-integration/
+* More about Crowdin configuration file: https://developer.crowdin.com/configuration-file/ 
+ 
 For all automated actions described below, Crowdin is configured to use the Github user `cgeo-ci-bot`.
 
 ### New source files to Crowdin
@@ -44,7 +49,7 @@ The following applies for branches `master` and `release`.
 New strings added into the files `/main/res/values/strings.xml` and `/cgeo-contacts/res/values/string.xml` will automatically be fetched by Crowdin on each commit to the relevant branches of the cgeo/cgeo repository (a max. 10 minute delay might apply). 
 After being fetched by Crowdin the source strings will be visible in the project and available for translation without need of any manual action.
 
-The according configuration is stored in `config.yml` in the root directory of the `master` branch and can be changed in case of need to include more files and/or directories. Alternatively it is possible to use an GUI based configuration approach in the Crowdin project settings, which will then push a new `config.yml` to our repository.
+The according configuration is stored in `codacy.yml` in the root directory of the `master` branch and can be changed in case of need to include more files and/or directories. Alternatively it is possible to use an GUI based configuration approach in the Crowdin project settings, which will then push a new `codacy.yml` to our repository.
 
 Crowdin will automatically handle duplicated strings between the branches (which is the normal case as the strings on our branches are rather similar) such that duplicated strings will get the same translation (only need to be translated once by contributors on Crowdin) applied to both branches.
 
