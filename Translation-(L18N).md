@@ -121,3 +121,73 @@ Final steps:
 - Check that `l10n_master` branch, the commits and the pull request are created as soon as there are new (proofread) translations on Crowdin
 - After the integration setup has been completed `cgeo-ci-bot` has to be again converted to an outside collaborator to remove the admin privileges on Github.
 
+# Special tasks
+
+## How to move a file
+
+If a crowdin resource file (like strings.xml) is moved within the c:geo structure, crowdin does not understand this automatically. The file must be moved manually in crowdin as well. This is done as follows:
+
+* Perform the move within c:geo GitHub repository. As part of this move, change the path in configuration file `crowdin.yml` as well. Check in the move (e.g. by merging into `master`).
+* In Crowdin, synchronize c:geo project with repository here: https://crowdin.com/project/cgeo/apps/system/github 
+* -> now in Crowdin content tree you will find the moved resource two times: one time in the "old" place and one time in the "new" place
+* -> it is important to understand that Crowdin keeps all the translations already done still in the "old" file. The "new" file is a fresh resource file to crowdin without any existing translations yet.
+* In crowdin content tree (https://crowdin.com/project/cgeo/content/files) DELETE the newly created file (or move it to another place at first), then MOVE the original file in the "old" place to the "new" place. Moving files can be done via drag&drop in the Crowdin view.
+* -> now the "new" place has the "old" file associated, together with all existing translations for it
+* In crowdin, synchronize c:geo project again to see if everything worked out 
+* -> synchronization may create a Pull Request from crowdin within c:geo. Check what this Pull Request wants to change in c:geo in order to see if all translations are still intact
+* -> If translations seem to be not intact (e.g. Pull Request wants to delete things which are already translated), then check "Restoring translations on Crowdin"
+
+## Restoring translations
+
+For yet unknown reasons (please add suggestions if anything is known), Crowdin sometimes "looses" already translated things. This section provides a guide on how to restore translated content if this happened
+
+### Restore xml resources (e.g. strings.xml)
+
+You can restore xml resources (especially for strings.xml) from the translated files within c:geo GitHub via Mass Upload.
+Note that this does NOT work for md files like `changelog_xyz.md` (see next section for this).
+
+The Crowdin documentation of this process can be found here: https://support.crowdin.com/uploading-translations/#mass-translations-upload
+
+
+According to the Android structure, the "master" resource is stored in a directory called `values` whereas translations are stored in directories named `values-xy` where `xy` is the country code for the translation (e.g. `values-de` for german translation). If translation gets lost in crowdin, restore them as follows:
+
+* From your locally checked out code copy, create a ZIP file which contains the translated files including their directory structure. You can do this by copying all the values-xy directories to a new temporary folder location, then zipping it up. For strings.xml the ZIP-internal structure may look something like this:
+
+```
+main
+   src
+      main
+	     res
+		    values-de
+			   strings.xml
+			values-ell
+               strings.xml
+            ...
+```
+
+* In crowdin go to the c:geo project (https://crowdin.com/project/cgeo)
+* Select the `Upload` button and select the just created ZIP file for upload
+* -> Crowdin needs a while to upload and process the file. It will then show you a list for each contained strings.xml file in the zip and wants you to select the crowdin ressource file and the language to apply it to
+* Check for each line whether the correct crowdin ressource file is selected AND whether crowdin has correctly guessed the right language (usually crowdin does not understand that in is Indonesian and that zh is SImplified Chinese, select this manually)
+* Important: click on the "Settings" Zahnrad at the end of the list and check option `Approve added translations`
+* Click `Import`
+* --> the import starts. It takes surprisingly long don't worry
+* In crowdin, synchronize c:geo project again to see if everything worked out 
+* -> synchronization will create a Pull Request from crowdin within c:geo (or add to an existing one). Check what this Pull Request wants to change in c:geo in order to see if translations are intact
+	
+### Restore md files (e.g. changelog_xyz.md)
+
+md files like `changelog_xyz.md` can't be restored with mass upload. Instead, use `Pretranslation via TM`. This assumes that translations were done before and are still located in crowdin's TM memory (although they may be gone from the concrete resource file.
+
+* From crowdin c:geo project page (https://crowdin.com/project/cgeo), select `Pretranslate`, then select `via TM` in the menu.
+* In the opening window:
+  * Check `Target languages` (this selects all c:geo target languages at once)
+  * Under Files, expand the content tree and check the file you want to restore translations for (e.g. `release/main/res/raw/changelog_base.md`)
+  * As `minimum match ratio`, check `100%`
+  * Check `Apply for untranslated strings only` (in order not to accidentally overwrite existing translations)
+  * Check `Approve added translations` and select `All` in the DropDown
+  * Select `Pre-translate`
+* After this is done, synchronize c:geo project to see if everything worked out 
+* -> synchronization will create a Pull Request from crowdin within c:geo (or add to an existing one). Check what this Pull Request wants to change in c:geo in order to see if translations are intact
+  
+
