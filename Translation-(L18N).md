@@ -162,10 +162,10 @@ According to the Android structure, the "master" resource is stored in a directo
 main
    src
       main
-	     res
-		    values-de
-			   strings.xml
-			values-ell
+         res
+            values-de
+               strings.xml
+            values-ell
                strings.xml
             ...
 ```
