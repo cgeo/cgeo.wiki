@@ -15,7 +15,7 @@ As of October 2022, there has been quite some progress, despite the rather large
 
 Currently `UnifiedMap` supports following map types:
 - Google Maps vector maps: basic map, satellite map
-- Mapsforge online bitmap maps: OSM.org, OSM.de, Cyclosm, Mapy.cz
+- Mapsforge online bitmap maps: OSM.org, OSM.de, Cyclosm
 - Mapsforge offline vector maps
 - Mapsforge combined offline vector maps
 
