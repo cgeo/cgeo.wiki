@@ -11,7 +11,7 @@ One important technical change that comes with `UnifiedMap` is for OSM maps: c:g
 
 ## Overview
 
-As of October 2022, there has been quite some progress, despite the rather large task (and rather small amount of available time):
+As of January 2023, there has been quite some progress, despite the rather large task (and rather small amount of available time):
 
 Currently `UnifiedMap` supports following map types:
 - Google Maps vector maps: basic map, satellite map
@@ -66,28 +66,30 @@ In that project you will also find all bugs already known, so probably take a lo
 (this includes features only, as an overview - bugs should be tracked via separate issues solely)
 
 ### basics
-  - [x] support Google Maps & Google Satellite tile providers
-  - [x] support Mapsforge online bitmap tile providers (implement those currently existing for `NewMap`)
-  - [x] support Mapsforge offline vector map files tile providers
-  - [x] support combined Mapsforge provider
-  - [x] support proper switching from map type to map type for Mapsforge maps
-  - [x] Check Google Maps availability before adding GM sources
-  - [x] update map position to follow GPS ("follow me mode")
-  - [x] support language selection for Mapsforge maps
-  - [x] Mapsforge offline vector maps theme support
-  - [x] Google Maps theme support (for basic map)
-  - [x] support routing
+- [x] support Google Maps & Google Satellite tile providers
+- [x] support Mapsforge online bitmap tile providers (implement those currently existing for `NewMap`)
+- [x] support Mapsforge offline vector map files tile providers
+- [x] support combined Mapsforge provider
+- [x] support proper switching from map type to map type for Mapsforge maps
+- [x] Check Google Maps availability before adding GM sources
+- [x] update map position to follow GPS ("follow me mode")
+- [x] support language selection for Mapsforge maps
+- [x] Mapsforge offline vector maps theme support
+- [x] Google Maps theme support (for basic map)
+- [ ] VTM theme variants support (for offline maps) _(in progress)_
+- [x] support routing
+- [ ] support filtering _(in progress)_
+- [ ] enable map quick settings bottom dialog (requires filtering support)
 
 ### position layer
-  - [x] show heading marker and accuracy circle at current position, following current GPS position
-  - [x] show position history
-  - [x] show individual route
-  - [x] show routes & tracks
-  - [x] enable routes/tracks bottom dialog
-  - [ ] enable map quick settings bottom dialog
-  - [x] show direction line
-  - [x] show distance infos, including supersized view
-  - [x] add navigation line
+- [x] show heading marker and accuracy circle at current position, following current GPS position
+- [x] show position history
+- [x] show individual route
+- [x] show routes & tracks
+- [x] enable routes/tracks bottom dialog
+- [x] show direction line
+- [x] show distance infos, including supersized view
+- [x] add navigation line
 
 ### geoitem layer
 - [x] display geocaches
@@ -97,33 +99,35 @@ In that project you will also find all bugs already known, so probably take a lo
 - [x] long tap on cache/waypoint adds to/removes from individual route
 - [x] short/long tap on item cluster opens selection popup (even on GM)
 - [ ] long tap on free map space opens special context menu
-- [ ] reuse map markers on updates on items to be displayed
+- [ ] reuse map markers on updates on items to be displayed _(in progress)_
+- [ ] display distance circles (if enabled)
 
 ### map rotation
-  - [x] enable map rotation for VTM
-  - [x] show button to reset heading to north in GM
-  - [x] respect "do not rotate" setting in VTM and GM
-  - [x] set rotation mode and adjust handlers
-  - [x] show bearing indicator in VTM + use as button to reset heading to north
+- [x] enable map rotation for VTM
+- [x] show button to reset heading to north in GM
+- [x] respect "do not rotate" setting in VTM and GM
+- [x] set rotation mode and adjust handlers
+- [x] show bearing indicator in VTM + use as button to reset heading to north
 
 ### integration
-  - [x] Enable/disable unified map by using a preference key, which adds a quick launch button if enabled
-  - [x] mapOptions => `UnifiedMapType`
-  - [ ] check lifecycle handling
-  - [ ] check screen rotation handling
-  - [x] switchable integration into `CacheDetailActivity`
-  - [x] switchable integration into `CacheListActivity`
+- [x] Enable/disable unified map by using a preference key, which adds a quick launch button if enabled
+- [x] mapOptions => `UnifiedMapType`
+- [ ] check lifecycle handling
+- [ ] check screen rotation handling
+- [x] switchable integration into `CacheDetailActivity`
+- [x] switchable integration into `CacheListActivity`
 
 ### other
-  - [x] buttons for zoom level +/-
-  - [x] remember current zoom levels when switching between tile providers
-  - [x] remember current position on map when switching between tile providers
-  - [x] enable map downloader
-  - [x] enable "missing routing data" check
-  - [x] add map change listener to track position/zoom changes
-  - [ ] enable all menu entries
-  - [ ] proximity notification
-  - [ ] enable check and download of missing routing tiles
+- [x] buttons for zoom level +/-
+- [x] remember current zoom levels when switching between tile providers
+- [x] remember current position on map when switching between tile providers
+- [x] enable map downloader
+- [x] enable "missing routing data" check
+- [x] add map change listener to track position/zoom changes
+- [ ] enable all menu entries
+- [ ] proximity notification
+- [ ] enable check and download of missing routing tiles
+- [ ] automatic map updates after filtering, on movements etc.
 
 (and probably many more yet missing things... feel free to add to this list)
 
@@ -139,3 +143,14 @@ Example for a rotated bitmap Mapsforge map from openstreetmap.org. If you rotate
 
 ![image](https://user-images.githubusercontent.com/3754370/155898099-0553b2fc-d7fd-4148-9ac7-c0720c2ffa02.png)
 
+### VTM offline maps theme variants
+
+Supports selecting one of the built-in VTM theme variants:
+
+|OSMARENDER|DEFAULT|NEWTRON|
+|---|---|---|
+|![image](https://user-images.githubusercontent.com/3754370/215326692-97e575d5-83a0-43d5-8ad5-bbf4c3930953.png)|![image](https://user-images.githubusercontent.com/3754370/215326716-09219752-8453-4ab1-87ae-7e857980c9b9.png)|![image](https://user-images.githubusercontent.com/3754370/215326730-d78d21a7-b458-4657-8f16-9c336d371f69.png)|
+
+Although VTM uses a new DEFAULT theme, c:geo users are more accustomed to the OSMARENDER variant, so this is what c:geo will keep using as predefined theme variant.
+
+Switching a variant is done using theme options.
