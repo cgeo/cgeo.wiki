@@ -5,14 +5,7 @@ As soon as a full release got released, all further changes on the `release` bra
 
 Changes which are done on the `master` branch only (e.g. new features) need to be documented in the `changelog_base.md` on the `master` branch only.
 
-Remark:
-
-Within the app we always display both files (`changelog_bugfix.md` and `changelog_base.md`) as a complete changelog.
-As the `changelog_bugfix.md` itself is merged into the `master` branch each time a merge is done, the described way of working will result in:
-
-1. A build from `release` branch will only contain changes done on the `release` branch.
-
-2. A build from `master` branch (e.g. our nightly builds) will contain changes done on `release` branch as well as changes on `master` branch.
+For details see https://github.com/cgeo/cgeo/wiki/Changelog-handling
 
 The only exception from this way of documenting the changes is needed when a new feature release is prepared. This is described in the next chapter.
 
