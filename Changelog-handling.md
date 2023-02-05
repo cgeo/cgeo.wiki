@@ -29,14 +29,15 @@ The following list is meant to be as checklists for different stages of developm
 - [ ] branch `master` to `release`
 - [ ] empty version code in `BranchDetectionHelper.java` on `release`
 - [ ] empty `changelog_bugfix.md` on `release`, and insert a `##` line only (for CrowdIn to recognize the change)
+- [ ] empty `changelog_base.md` on `master` (every change in new release will be documented on `release` only - helps reducing merge conflicts)
 
 further changes:
 - [ ] document further changes on `release` in `changelog_base.md` on `release`
-- [ ] regularly merge `release` back into `master`
+- [ ] regularly merge `release` back into `master` - `changelog_base.md` will be excluded from this
 - [ ] document further changes on `master` in `changelog_base.md` on `master`
 
 ### create a RC on `release`
-- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy-RC` (in variable `FEATURE_VERSION_NAME`)
+- [ ] set version code in `BranchDetectionHelper.java` on `release` to `2023.xx.yy-RC` (in variable `FEATURE_VERSION_NAME`)
 
 further changes:
 (same as above)
@@ -44,7 +45,6 @@ further changes:
 ### feature release from `release`
 - [ ] set version code in `BranchDetectionHelper.java` on `release` to `2022.xx.yy` (in variable `FEATURE_VERSION_NAME`)
 - [ ] merge `release` to `master`
-- [ ] empty `changelog_base.md` on `master` except those changes which are on `master` only
 - [ ] follow rest of regular release procedure
 
 further changes:
