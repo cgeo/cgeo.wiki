@@ -11,10 +11,10 @@ _Only relevant for combined legacy/normal releases: Be aware, that Github releas
 
 Specific for a feature release:
 - [ ] Check and merge open Crowdin translation pull requests for `release`
-- [ ] Check/Insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java``` (Format `YYYY.MM.DD`) on branch `release`. 
+- [ ] Check/Insert correct version name in ```/main/src/main/java/cgeo/geocaching/utils/BranchDetectionHelper.java``` (format `YYYY.MM.DD`) on branch `release`. 
 
 Specific for for a bugfix releases:
-- [ ] Check/insert correct version name in `/main/res/raw/changelog_bugfix.md` (using format `## YYYY.MM.DD)`) on branch `release`.
+- [ ] Check/insert correct version name in `/main/src/main/java/cgeo/geocaching/utils/BranchDetectionHelper.java` (format `YYYY.MM.DD)`) on branch `release`.
 - [ ] Wait for a Crowdin cycle or trigger sync manually on [this Crowdin page](https://crowdin.com/project/cgeo/apps/system/github) to get a pull request from Crowdin with the version name in the translated files.
 - [ ] Merge the related Crowdin translation pull requests for branch `release`
 
