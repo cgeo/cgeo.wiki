@@ -63,3 +63,36 @@ In case of NoGo:
 - [ ] Stop publish on Google Play
 - [ ] Insert comment to release page on Github, that the release was stopped
 - [ ] Restart release process with fixed version
+
+## Copy & paste checklists for status tracking in GitHub issues
+
+### Feature or bugfix release
+```
+- [ ] Check/insert correct version name in `BranchDetectionHelper.java`
+- [ ] Wait for a Crowdin cycle or trigger sync manually
+- [ ] Merge the related Crowdin translation pull requests for branch `release`
+- [ ] Build release on CI server
+- [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
+- [ ] Upload and publish ```cgeo-release.apk``` to Google Play
+- [ ] Tag the release on Github in format `market_yyyymmdd`
+- [ ] Publish the release on Github including upload of ```cgeo-release.apk``` to Github
+- [ ] Publish release on F-Droid
+- [ ] Trigger notification to status.cgeo.org via CI server
+- [ ] Post release info to Facebook 
+- [ ] Post release info to Twitter
+```
+### Beta version
+```
+- [ ] Empty `changelog_bugfix.md` on branch `master`
+- [ ] Wait for a Crowdin cycle or trigger sync manually for branch `master`
+- [ ] Merge the related Crowdin translation pull requests for branch `master`
+- [ ] Delete outdated translations branch for `release`
+- [ ] Fast forward `release` branch to HEAD of `master`
+- [ ] Check/insert correct version name in `BranchDetectionHelper.java` on branch `release`
+- [ ] Build release on CI server
+- [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
+- [ ] Upload and publish ```cgeo-RC.apk``` to Google Play on beta channel
+- [ ] Trigger notification to status.cgeo.org via CI server
+- [ ] Post release info to Facebook 
+- [ ] Post release info to Twitter
+```
