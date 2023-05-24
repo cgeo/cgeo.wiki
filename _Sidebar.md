@@ -24,7 +24,7 @@ Development
 
 Usage
  * [[Creating offline maps|How-to-create-your-own-offline-maps]]
- * [[Send a debug log to the develoeprs|Send-log-to-developers]]
+ * [[Send a debug log to the developers|Send-log-to-developers]]
  * [['New Map' feature description]]
  * [[Presenting a demo]]
 
