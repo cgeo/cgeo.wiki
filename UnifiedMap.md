@@ -38,6 +38,31 @@ Functions already supported:
 Map installation works parallel to current `CGeoMap` / `NewMap`.
 Source is located in `unifiedmap` folder and subfolders and is mostly independent source-wise from the two older map implementations.
 
+## Architectural design decisions
+Unified map is still in an early development state and can be considered as our playground when it comes to trying new components and code design patterns. It not only tries to unify mapsforge/VTM and GMap implementation but also design it in a way to be understandable, maintainable and easily extendable.
+
+Ideas (which might get discarded again if they'll not work out):
+- Decouple data and UI
+    - In our old codebase, frontend and backend are tightly coupled together. This can make refactoring and maintaining hard. Therefore, UI code and business logic should be separated cleanly.
+- Observer pattern?
+    - Up to now, our code can be clasified as Call-and-Response Pattern. Means we are explicitly triggering an UI update as soon as the data set changes. If data gets accessed 
+
+MVVM (Model-View-ViewModel) is an architectural pattern commonly used in software development, especially in graphical user interface (GUI) applications. It aims to separate the user interface (View) from the underlying data and business logic (Model) while providing a bridge between them through the ViewModel.
+
+Here's a brief explanation of the three components in MVVM:
+
+1. Model: The Model represents the data and the business logic of the application. It encapsulates the data structures, entities, and operations related to the application's functionality. The Model is independent of the user interface and does not have direct knowledge of the View or the ViewModel.
+
+2. View: The View is responsible for displaying the user interface to the user. It captures the visual elements, layout, and interactions that allow users to interact with the application. In MVVM, the View is kept as simple as possible and should have minimal logic, ideally focusing only on the presentation of data and forwarding user input to the ViewModel.
+
+3. ViewModel: The ViewModel acts as a mediator between the View and the Model. It exposes data and commands that the View needs for display and user interaction, typically in the form of properties and methods. The ViewModel retrieves data from the Model, processes it, and prepares it for presentation in a format suitable for the View. It also handles user input, validates input data, and invokes appropriate operations on the Model.
+
+The key idea behind MVVM is the use of data binding, which establishes a connection between the View and the ViewModel. Changes in the ViewModel are automatically reflected in the View, and user interactions in the View are seamlessly propagated to the ViewModel for processing.
+
+MVVM promotes separation of concerns, testability, and reusability. It allows for independent development and testing of the UI and business logic components, making the codebase more maintainable and scalable.
+
+
+
 ## How to use and test `UnifiedMap`?
 
 `UnifiedMap` is already available "under the hood" in our nightlies and even our release versions since a couple of months. To make is visible, you have to set one or two preference keys manually, though:
