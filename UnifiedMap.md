@@ -39,7 +39,7 @@ Map installation works parallel to current `CGeoMap` / `NewMap`.
 Source is located in `unifiedmap` folder and subfolders and is mostly independent source-wise from the two older map implementations.
 
 ## Architectural design decisions
-Unified map is still in an early development state and can be considered as our playground when it comes to trying new components and code design patterns. It not only tries to unify mapsforge/VTM and GMap implementation but also design it in a way to be understandable, maintainable and easily extendable.
+Unified map is still in an early development state and can be considered as our playground when it comes to trying new components and code design patterns. It not only tries to unify mapsforge/VTM and GMap implementation but should also be seen as a challenge to say goodbye to our worst mistakes and to design it to be understandable, maintainable and easily extendable.
 
 Ideas (which might get discarded again if they'll not work out):
 - Using "fragments"
