@@ -1,6 +1,27 @@
 # Statistics exported from Google Play
 
 ## Active device installs
+(recent 30 days, reported by Play Store stats)
+
+## 01.09.2023
+
+Version | API | User | Percentage | Total
+-- | -- | --:| --:| --:|
+Android 13 | 33 | 371712 | 49,9% | 49,9%
+Android 12L | 32 | 3294 | 0,4% | 50,3%
+Android 12 | 31 | 112789 | 15,1% | 65,5%
+Android 11 | 30 | 78965 | 10,6% | 76,1%
+Android 10 | 29 | 95203 | 12,8% | 88,8%
+Android 9 | 28 | 38606 | 5,2% | 94,0%
+Android 8.1 | 27 | 7317 | 1,0% | 95,0%
+Android 8.0 | 26 | 15358 | 2,1% | 97,0%
+Android 7.1 | 25 | 3712 | 0,5% | 97,5%
+Android 7.0 | 24 | 8070 | 1,1% | 98,6%
+Android 6.0 | 23 | 4184 | 0,6% | 99,2%
+Android 5.1 | 22 | 1631 | 0,2% | 99,4%
+Android 5.0 | 21 | 1243 | 0,2% | 99,6%
+other |   | 3152 | 0,4% |  
+
 
 ## 23.12.2022
 
