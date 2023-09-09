@@ -12,6 +12,7 @@ The following table lists the online search capabilities of the different cachin
  | Distance       | yes, boxed only                               | yes, boxed and circular                   | yes, boxed and circular |                    
  | Difficulty     | yes                                           | yes                                       | -                       |                    
  | Terrain        | yes                                           | yes                                       | -                       |                       
+ | D/T Combined   | yes                                           | -                                         | -                       |    
  | Favorites      | only minimum, only absolutes                  | only minimum                              | -                       |    
  | Status         | Own, Found, Disabled                          | Own, Found, Disabled, Archived            | -                       |   
  | Owner          | Exact User Id                                 | Exact user Id                             | yes                     |   
