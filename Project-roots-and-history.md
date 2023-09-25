@@ -12,8 +12,10 @@ The APK for a very early version of c:geo (1.42 from December 2010) can be downl
 Some other links commenting early versions of c:geo:
 * Publishing of version 0.50.2 was e.g. announced here on 2010-05-13: https://www.nodch.de/cgeo-android-geocaching-testversion-mit-offline-support/1845/ (German)
 * Early mention of c:geo (2010-09-15): http://forums.thoughtsmedia.com/showthread.php?t=100192 
+* Early "how to" for c:geo (2012-12-03): https://www.svetandroida.cz/geocaching-na-androidu-1-dil-registrace-aplikace-cgeo-a-nastaveni/
 * Interview with c:geo developer @samueltardieu (2013-05-27): https://geocaching-tof.fr/2013/05/27/cgeo-interview/ (French)
 * Opensource announcement of cgeo by its original developer https://web.archive.org/web/20110629093854/http://post.carnero.cc/cgeo
+* Interview with the original author (2025-04-15): https://www.svetandroida.cz/rozhovor-s-radovanem-paskou-autorem-aplikace-cgeo/
 
 Here are some screenshots from one of the very first versions of c:geo:
 
