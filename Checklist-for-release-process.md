@@ -27,7 +27,7 @@ Common steps:
 - [ ] Publish release on F-Droid by running [this job](https://ci.cgeo.org/view/FDroid/job/Publish%20FDroid%20-%20RELEASE/) This requires, that the release APK has been uploaded to Github in previous step
 - [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play (not just being processed, but being available for download - sometimes takes up to one day although Google reports availability earlier. You might want to check the [cgeo status page - deployment section](https://status.cgeo.org) to check online users for that new release to get an indication.)
 - [ ] Post release info to Facebook 
-- [ ] Post release info to Twitter
+- [ ] Post release info to Twitter/X
 
 ## Release checklist for beta release:
 
@@ -57,7 +57,7 @@ In case of Go:
 - [ ] Publish release on F-Droid 
 - [ ] Trigger notification to status.cgeo.org via CI server a few hours after increasing the publish percentage
 - [ ] Post release info to Facebook 
-- [ ] Post release info to Twitter 
+- [ ] Post release info to Twitter/X
 
 In case of NoGo:
 - [ ] Stop publish on Google Play
@@ -79,7 +79,7 @@ In case of NoGo:
 - [ ] Publish release on F-Droid
 - [ ] Trigger notification to status.cgeo.org via CI server
 - [ ] Post release info to Facebook 
-- [ ] Post release info to Twitter
+- [ ] Post release info to Twitter/X
 ```
 ### Beta version
 ```
@@ -94,5 +94,5 @@ In case of NoGo:
 - [ ] Upload and publish ```cgeo-RC.apk``` to Google Play on beta channel
 - [ ] Trigger notification to status.cgeo.org via CI server
 - [ ] Post release info to Facebook 
-- [ ] Post release info to Twitter
+- [ ] Post release info to Twitter/X
 ```
