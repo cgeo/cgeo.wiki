@@ -16,7 +16,7 @@ The following table lists the online search capabilities of the different cachin
  | Favorites      | only minimum, only absolutes                                  | only minimum                              | -                       |    
  | Status         | Own, Found, Disabled                                          | Own, Found, Disabled, Archived            | -                       |   
  | Owner          | Exact User Id                                                 | Exact user Id                             | yes                     |   
- | Found by       | Exact User Id, foundBy + notFoundBy, multiple entries at once | Exact user Id, both positive and negation | -                       |   
+ | Found by       | Exact User Id, foundBy + notFoundBy, multiple entries at once | Exact user Id, foundBy + notFoundBy       | -                       |   
  | Placement date | yes                                                           | no                                        | -                       |   
  | Attributes     | yes, but premium only                                         | no                                        | -                       |   
  | Find Count     | no                                                            | yes, min and max                          | -                       |   
