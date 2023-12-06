@@ -11,11 +11,11 @@ One important technical change that comes with `UnifiedMap` is for OSM maps: c:g
 
 ## Overview
 
-As of January 2023, there has been quite some progress, despite the rather large task (and rather small amount of available time):
+As of December 2023, there has been quite some progress, despite the rather large task (and rather small amount of available time). `UnifiedMap` is closing in on beta state...
 
 Currently `UnifiedMap` supports following map types:
-- Google Maps vector maps: basic map, satellite map
-- Mapsforge online bitmap maps: OSM.org, OSM.de, Cyclosm
+- Google Maps vector maps: basic map, satellite map, terrain map
+- Mapsforge online bitmap maps: OSM.org, OSM.de, Cyclosm, OpenTopoMap
 - Mapsforge offline vector maps
 - Mapsforge combined offline vector maps
 
@@ -37,6 +37,42 @@ Functions already supported:
 
 Map installation works parallel to current `CGeoMap` / `NewMap`.
 Source is located in `unifiedmap` folder and subfolders and is mostly independent source-wise from the two older map implementations.
+
+
+## How to use and test `UnifiedMap`?
+
+`UnifiedMap` is already available "under the hood" in our nightlies and even our release versions since a couple of months. To make is visible, you have to set one or two preference keys manually, though:
+
+- If you just want to have a button on c:geo home screen, by which you can start `UnifiedMap`, but keep everything else "as is" for now:
+  - go to settings - system - view settings
+  - activate edit mode ("pencil icon" top-right)
+  - tap the "plus" symbol
+  - enter `showUnifiedMap` with preference type `boolean` and value `true` (you may need to scroll a bit within the dialog window)
+- If you want to have an automatic integration (eg.: start `UnifiedMap` when displaying caches on the map, coming from a list or search result):
+  - same as above, but use `useUnifiedMap` as preference name
+- Both settings can be combined.
+
+
+## New features in UnifiedMap
+
+Besides lot of internal technical improvements, there are some cool new features as well:
+- Map rotation for OpenStreetMap based maps (online and offline)
+- Fractional scaling for OpenStreetMap based maps
+- Cluster popup for Google Maps
+- Hide map sources you don't need
+- Elevation chart for routes and tracks (tap on route)
+- Long tap context menu for routes and tracks
+
+
+## I found a bug?
+
+Well, `UnifiedMap` is closing in on beta state, but it still has a couple of smaller bugs, some features are missing yet, some may do not fully work as expected, and some may be truly buggy.
+
+But you can help us in development, if you report your findings by creating a new issue here on GitHub. Ideally prefix the issue's name with "UnifiedMap:" so it's easier for us to recognize that you are referring to the new map implementation. We will then also attach the colorized label "Map: Unified" and put the issue into our [project for UnifiedMap](https://github.com/cgeo/cgeo/projects/25).
+
+In that project you will also find all bugs already known, so probably take a look there first, if "your" error has been reported already, and add specific details to the existing issue, if applicable. Thanks.
+
+---
 
 ## Architectural design decisions
 Unified map is still in an early development state and can be considered as our playground when it comes to trying new components and code design patterns. It not only tries to unify mapsforge/VTM and GMap implementation but should also be seen as a challenge to say goodbye to our worst mistakes and to design it to be understandable, maintainable and easily extendable.
@@ -65,29 +101,6 @@ These ideas can be summarized by the MVVM pattern:
 >
 > MVVM promotes separation of concerns, testability, and reusability. It allows for independent development and testing of the UI and business logic components, making the codebase more maintainable and scalable.
 
-
-
-## How to use and test `UnifiedMap`?
-
-`UnifiedMap` is already available "under the hood" in our nightlies and even our release versions since a couple of months. To make is visible, you have to set one or two preference keys manually, though:
-
-- If you just want to have a button on c:geo home screen, by which you can start `UnifiedMap`, but keep everything else "as is" for now:
-  - go to settings - system - view settings
-  - activate edit mode ("pencil icon" top-right)
-  - tap the "plus" symbol
-  - enter `showUnifiedMap` with preference type `boolean` and value `true` (you may need to scroll a bit within the dialog window)
-- If you want to have an automatic integration (eg.: start `UnifiedMap` when displaying caches on the map, coming from a list or search result):
-  - same as above, but use `useUnifiedMap` as preference name
-- Both settings can be combined.
-
-## I found a bug?
-
-Well, `UnifiedMap` hasn't even reached alpha stage quality for now, at least in parts, so it is to be expected that many features are still missing, some do not work as expected, and some may be truly buggy.
-
-But you can help us in development, if you report your findings by creating a new issue here on GitHub. Ideally prefix the issue's name with "UnifiedMap:" so it's easier for us to recognize that you are referring to the new map implementation. We will then also attach the colorized label "Map: Unified" and put the issue into our [project for UnifiedMap](https://github.com/cgeo/cgeo/projects/25).
-
-In that project you will also find all bugs already known, so probably take a look there first, if "your" error has been reported already, and add specific details to the existing issue, if applicable. Thanks.
-
 ---
 
 ## Details
@@ -95,20 +108,21 @@ In that project you will also find all bugs already known, so probably take a lo
 (this includes features only, as an overview - bugs should be tracked via separate issues solely)
 
 ### basics
-- [x] support Google Maps & Google Satellite tile providers
-- [x] support Mapsforge online bitmap tile providers (implement those currently existing for `NewMap`)
+- [x] support Google Maps, Google Satellite & Google Terrain tile providers
+- [x] support Mapsforge online bitmap tile providers (implemented those currently existing for `NewMap`)
 - [x] support Mapsforge offline vector map files tile providers
 - [x] support combined Mapsforge provider
 - [x] support proper switching from map type to map type for Mapsforge maps
+- [x] support proper switching between Google Map types and Mapsforge maps
 - [x] Check Google Maps availability before adding GM sources
 - [x] update map position to follow GPS ("follow me mode")
 - [x] support language selection for Mapsforge maps
 - [x] Mapsforge offline vector maps theme support
 - [x] Google Maps theme support (for basic map)
-- [ ] VTM theme variants support (for offline maps) _(in progress)_
+- [x] VTM theme variants support (for offline maps, default theme)
 - [x] support routing
-- [ ] support filtering _(in progress)_
-- [ ] enable map quick settings bottom dialog (requires filtering support)
+- [x] support filtering
+- [x] enable map quick settings bottom dialog
 
 ### position layer
 - [x] show heading marker and accuracy circle at current position, following current GPS position
@@ -122,29 +136,31 @@ In that project you will also find all bugs already known, so probably take a lo
 
 ### geoitem layer
 - [x] display geocaches
-- [ ] display waypoints _(prepared, but does not get triggered yet)_
-- [ ] take item count into account for displaying waypoints
+- [x] display waypoints
+- [x] take item count into account for displaying waypoints
 - [x] short tap on cache/waypoint opens popup
 - [x] long tap on cache/waypoint adds to/removes from individual route
 - [x] short/long tap on item cluster opens selection popup (even on GM)
-- [ ] long tap on free map space opens special context menu
-- [ ] reuse map markers on updates on items to be displayed _(in progress)_
+- [x] long tap on free map space opens special context menu
+- [x] reuse map markers on updates on items to be displayed
 - [ ] display distance circles (if enabled)
 
 ### map rotation
-- [x] enable map rotation for VTM
-- [x] show button to reset heading to north in GM
+- [x] enable manual map rotation for VTM
+- [x] show button to reset heading to north in GM + VTM
 - [x] respect "do not rotate" setting in VTM and GM
 - [x] set rotation mode and adjust handlers
 - [x] show bearing indicator in VTM + use as button to reset heading to north
+- [ ] enable auto map rotation
 
 ### integration
 - [x] Enable/disable unified map by using a preference key, which adds a quick launch button if enabled
 - [x] mapOptions => `UnifiedMapType`
-- [ ] check lifecycle handling
-- [ ] check screen rotation handling
+- [x] check lifecycle handling
+- [x] check screen rotation handling
 - [x] switchable integration into `CacheDetailActivity`
 - [x] switchable integration into `CacheListActivity`
+- [x] switchable integration into `SearchActivity`
 
 ### other
 - [x] buttons for zoom level +/-
@@ -154,11 +170,13 @@ In that project you will also find all bugs already known, so probably take a lo
 - [x] enable "missing routing data" check
 - [x] add map change listener to track position/zoom changes
 - [ ] enable all menu entries
-- [ ] proximity notification
-- [ ] enable check and download of missing routing tiles
-- [ ] automatic map updates after filtering, on movements etc.
+- [x] proximity notification
+- [x] enable check and download of missing routing tiles
+- [x] automatic map updates after filtering, on movements etc.
 
 (and probably many more yet missing things... feel free to add to this list)
+
+For more info on included or yet missing feature see our [project for UnifiedMap on GitHub](https://github.com/cgeo/cgeo/projects/25)
 
 ---
 
