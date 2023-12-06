@@ -8,9 +8,9 @@ In contrast to today's implementation plan is to explicitly define the desired b
 |---|---|---|---|---|
 |default map|UMTT_PlainMap|start via bottom navigation|no additional data given|display map with last coords and last zoom level|
 |cache map|UMTT_TargetGeocode|start from cache popup/detail page via navigate => map (set cache/waypoint as target)|geocode|set cache coords as center, set cache as target|
-|address map||start from address search via map icon|coords|set coords as center, use last zoom level|
-|cache list map||start from cache list via map icon|set of geocodes (TBD: or just list id?)|adjust zoom level to display all caches in given list|
-|waypoint map||start from waypoint list via navigation icon (set waypoint as target)|geocode|set waypoint coords as center, use last zoom level|
+|address map|UMTT_TargetCoords|start from address search via map icon|coords|set coords as center, use last zoom level|
+|cache list map|UMTT_TargetSearchResult|start from cache list via map icon|set of geocodes (TBD: or just list id?)|adjust zoom level to display all caches in given list|
+|waypoint map|UMTT_TargetGeocode|start from waypoint list via navigation icon (set waypoint as target)|geocode|set waypoint coords as center, use last zoom level|
 
 (to be continued)
 
