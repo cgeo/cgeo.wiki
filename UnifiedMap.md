@@ -12,6 +12,7 @@ UnifiedMap basically offers (nearly) all the features our old map implementation
 - Hide map sources you don't need
 - Elevation chart for routes and tracks (tap on route)
 - Switch between lists directly from map (or by long-tapping on map icon)
+- "driving mode" for OpenStreetMap based maps (enable "follow me" and "map auto rotation" to see more of what lays ahead of you)
 
 UnifiedMap has reached beta state by now, thus we decided to make it our default map for all nightly users, and make it available to all of our users easily.
 
