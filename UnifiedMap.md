@@ -16,9 +16,16 @@ UnifiedMap basically offers (nearly) all the features our old map implementation
 
 UnifiedMap has reached beta state by now, thus we decided to make it our default map for all nightly users, and make it available to all of our users easily.
 
-Everything should work, but there still may be (and will be) some bugs. In case of need you may switch between old and new map implementations (see settings - map sources), but we would really like you to try the new one. Please report any bugs you find on support ([support@cgeo.org](mailto:support@cgeo.org)) or [c:geo on GitHub](https://github.com/cgeo/cgeo/issues). Every feedback is welcome!
+Everything should work (see next section, "known issues"), but there still may be (and will be) some bugs. In case of need you may switch between old and new map implementations (see settings - map sources), but we would really like you to try the new one. Please report any bugs you find on support ([support@cgeo.org](mailto:support@cgeo.org)) or [c:geo on GitHub](https://github.com/cgeo/cgeo/issues). Every feedback is welcome!
 
 If you are interested in some background for this project and/or some technical details, please continue reading, otherwise you can just start using the new UnifiedMap.
+
+### Known issues
+
+There are a couple of issues, either bugs we already know of, or some missing features we would like to implement at a later time.
+One issue is actually keeping us from setting UnifiedMap as the new default map currently, which is issue [#15100](https://github.com/cgeo/cgeo/issues/15100). We are working hard on it, but don't have a solution for it yet.
+
+For further details, have a look at the [project for UnifiedMap](https://github.com/cgeo/cgeo/projects/25).
 
 ---
 
