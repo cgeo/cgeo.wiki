@@ -96,3 +96,16 @@ In case of NoGo:
 - [ ] Post release info to Facebook 
 - [ ] Post release info to Twitter/X
 ```
+
+### Updated beta version
+```
+- [ ] Wait for a Crowdin cycle or trigger sync manually
+- [ ] Merge the related Crowdin translation pull requests for branch `release`
+- [ ] Check/insert correct version name in `BranchDetectionHelper.java` on branch `release`
+- [ ] Build release on CI server
+- [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
+- [ ] Upload and publish ```cgeo-RC.apk``` to Google Play on beta channel
+- [ ] Trigger notification to status.cgeo.org via CI server
+- [ ] Post release info to Facebook 
+- [ ] Post release info to Twitter/X
+```
