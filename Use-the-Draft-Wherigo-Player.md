@@ -7,7 +7,7 @@ This describes how you may use the draft implementation of a Wherigo Player insi
 * After enabling you may access the wherigo player as follows:
    * Quick Launch Button: Go to `Settings` -> `Appearance` -> `Quick Launch Buttons`. Drag & Drop the Entry `Wherigo` into the `Active Element` section. After this you can access the player by using the new quick launch button on your main screen.
    * Custom Menu Item: Go to `Settings` -> `Appearance` -> `Custom Menu Item`, choose `Wherigo` in the list of provided items. After this you can access the player by using the new rightmost navigation button `Wherigo`.
-* Optional: you may add a second `boolean` setting `feature_wherigo` to enable/disable wherigo debug mode    
+* Optional: you may add a second `boolean` setting `feature_wherigo_debug` to enable/disable wherigo debug mode    
 
 ## Download a Wherigo Game
 
