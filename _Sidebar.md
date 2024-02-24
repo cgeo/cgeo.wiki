@@ -42,6 +42,7 @@ Technical documentation
 Misc
  * [[Project roots and history]]
  * [[People who have worked on c:geo|People]]
+ * [[Use the Draft Wherigo-Player]]
 
 Outdated:
  * [[Request-For-Comments]]
