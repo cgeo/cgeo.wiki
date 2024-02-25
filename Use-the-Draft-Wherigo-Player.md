@@ -15,7 +15,7 @@ Player does not yet support download of cartridges. For now you have to do this 
 * Navigate to https://wherigo.com/
 * Log in with your gc.com account
 * Search the wherigo you want to play and open its detail page
-* Use the Download button to download the cartridge. Use the `Garmin Colorado` version (usually the selected default). The downloaded file should end in `.gwc`
+* Use the Download button to download the cartridge. Use the `Pocket PC Device` version (usually the selected default). The downloaded file should end in `.gwc`
 * Place this file on your Android device in the subfolder `wherigo` under your default c:geo folder (this folder should have been created after you enabled c:geo for wherigo, probably after a c:geo restart)
 
 ## Start a Wherigo Game
