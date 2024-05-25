@@ -23,9 +23,9 @@ If you are interested in some background for this project and/or some technical 
 ### Known issues
 
 There are a couple of issues, either bugs we already know of, or some missing features we would like to implement at a later time.
-One issue is actually keeping us from setting UnifiedMap as the new default map currently, which is issue [#15100](https://github.com/cgeo/cgeo/issues/15100). We are working hard on it, but don't have a solution for it yet.
+One issue is actually keeping us from setting UnifiedMap as the new default map currently, which is issue [#15460](https://github.com/cgeo/cgeo/issues/15460). We are working hard on it, but don't have a solution for it yet.
 
-For further details, have a look at the [project for UnifiedMap](https://github.com/cgeo/cgeo/projects/25).
+For further details, have a look at the [project for UnifiedMap](https://github.com/orgs/cgeo/projects/2).
 
 ---
 
