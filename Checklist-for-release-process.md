@@ -9,6 +9,14 @@ It can be used as a template to be inserted into a "Next release" issue on Githu
 
 _Only relevant for combined legacy/normal releases: Be aware, that Github release tags always take the newest tagged commits as latest release, independently of its branch. So if you e.g. have to tag a release for legacy and normal release, make sure to change the changelog of the normal release as last step. If you only want to release a legacy version, you seem to have no solution to keep the normal release as "latest release" on Github_
 
+When preparing a fresh `release` branch:
+- [ ] Check if there are unpublished bugfix descriptions in `changelog_bugfix.md` on branch `release` - if so, copy them to `changelog_base.md` on branch `master`
+- [ ] Fast forward `release` to head of `master`
+  ```
+  $ git checkout release
+  $ git merge --ff-only origin/master
+  ```
+
 Specific for a feature release:
 - [ ] Check and merge open Crowdin translation pull requests for `release`
 - [ ] Check/Insert correct version name in ```/main/src/main/java/cgeo/geocaching/utils/BranchDetectionHelper.java``` (format `YYYY.MM.DD`) on branch `release`. 
@@ -84,6 +92,7 @@ In case of NoGo:
 ### Beta version
 ```
 - [ ] Empty `changelog_bugfix.md` on branch `master`
+- [ ] Copy unpublished bugfix descriptions on `release` to `changelog_base.md` on `master`
 - [ ] Wait for a Crowdin cycle or trigger sync manually for branch `master`
 - [ ] Merge the related Crowdin translation pull requests for branch `master`
 - [ ] Delete outdated translations branch for `release`
