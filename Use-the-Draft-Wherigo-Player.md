@@ -12,6 +12,7 @@ This describes how you may use the draft implementation of a Wherigo Player insi
 ## General appearance
 
 When you access the Wherigo Activity it looks like this:
+
 ![text](https://github.com/user-attachments/assets/e199a2a3-8220-4d96-87a5-c27809239800)
 
 Buttons from left to right mean:
