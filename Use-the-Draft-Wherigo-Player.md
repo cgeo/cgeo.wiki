@@ -12,7 +12,7 @@ This describes how you may use the draft implementation of a Wherigo Player insi
 ## General appearance
 
 When you access the Wherigo Activity it looks like this:
-[[https://github.com/user-attachments/assets/e199a2a3-8220-4d96-87a5-c27809239800|alt=octoc
+![text](https://github.com/user-attachments/assets/e199a2a3-8220-4d96-87a5-c27809239800)
 
 Buttons from left to right mean:
 * Open a cartridge already on your device.
@@ -23,7 +23,7 @@ Buttons from left to right mean:
 
 When a game is running, the screen may look something like this:
 
-[[https://github.com/user-attachments/assets/1062e34e-2a19-41e4-a8a6-585cf8346b11|alt=octoc
+![text](https://github.com/user-attachments/assets/1062e34e-2a19-41e4-a8a6-585cf8346b11)
 
 ## Download a Wherigo Game
 
@@ -31,7 +31,7 @@ Either use the manual download described below or download directly from a cache
 
 Go to cache detail page displaying a Wherigo and click on this button:
 
-[[https://github.com/user-attachments/assets/03918999-f5a3-4676-9895-04239df10ddd|alt=octoc
+![text](https://github.com/user-attachments/assets/03918999-f5a3-4676-9895-04239df10ddd)
 
 This should bring you to the Wherigo Activity and initiate the download for you
 
@@ -43,11 +43,11 @@ To start a game:
 * Click the Open action icon (leftmost button)
 * c:geo will list all available cartridge files in folder wherigo. Select one.
 
-[[https://github.com/user-attachments/assets/8338c081-c2d0-4f9e-9348-1dffcaf0d049|alt=octoc
+![text](https://github.com/user-attachments/assets/8338c081-c2d0-4f9e-9348-1dffcaf0d049)
 
 * Detail page for Cartridge will open with option to start new game or Load Game. Click either one
 
-[[https://github.com/user-attachments/assets/26d58780-2062-4083-a511-bb70ad5030d0|alt=octoc
+![text](https://github.com/user-attachments/assets/26d58780-2062-4083-a511-bb70ad5030d0)
 
 --> Game starts
 
@@ -55,11 +55,11 @@ To start a game:
 
 After starting a Wherigo Game the wherigo player activity will show available Tasks, locations and such. You can click on them to interact. E.g clicking on a zone gives you:
 
-[[https://github.com/user-attachments/assets/b4333421-2a65-4422-abe9-acf690dd0ff7|alt=octoc
+![text](https://github.com/user-attachments/assets/b4333421-2a65-4422-abe9-acf690dd0ff7)
 
 Clicking on "display on map" will display the zone on the map:
 
-[[https://github.com/user-attachments/assets/e9d4e000-15fc-4676-9c24-1767e8010b7c|alt=octoc
+![text](https://github.com/user-attachments/assets/e9d4e000-15fc-4676-9c24-1767e8010b7c)
 
 Use the wherigo player activity `save` icon to save a game. You will be asked to select a name for it. This will become part of the savefile name.
 Wherigo player also does autosaving in a file called autosave
