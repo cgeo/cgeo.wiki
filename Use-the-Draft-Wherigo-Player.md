@@ -16,7 +16,7 @@ When you access the Wherigo Activity it looks like this:
 ![text](https://github.com/user-attachments/assets/e199a2a3-8220-4d96-87a5-c27809239800)
 
 Buttons from left to right mean:
-* Open a cartridge already on your device.
+* Get a list of cartridge already on your device.
 * Save current game status (only active if game is running)
 * End game (only active when game is running)
 * Manually download a cartridge given a cguid
@@ -34,7 +34,7 @@ Go to cache detail page displaying a Wherigo and click on this button:
 
 ![text](https://github.com/user-attachments/assets/03918999-f5a3-4676-9895-04239df10ddd)
 
-This should bring you to the Wherigo Activity and initiate the download for you
+This will bring you to the Wherigo Activity and initiate the download for you
 
 
 ## Start a Wherigo Game
