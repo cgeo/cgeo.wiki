@@ -38,20 +38,20 @@ When a game is running, the screen may look something like this:
 
 ![text](https://github.com/user-attachments/assets/1062e34e-2a19-41e4-a8a6-585cf8346b11)
 
-## Download a Wherigo Game
+## Download a Wherigo Cartridge and start a game
 
-Either use the manual download described below or download directly from a cache detail page.
+Either use the manual download button on main page of wherigo player, or start directly from a Wherigo cache detail page.
 
 Go to cache detail page displaying a Wherigo and click on this button:
 
 ![text](https://github.com/user-attachments/assets/03918999-f5a3-4676-9895-04239df10ddd)
 
-This will bring you to the Wherigo Activity and initiate the download for you
+This will bring you to the Wherigo Activity, initiate the download for you (if necessary) and leads you to a game start (if you want).
 
 
-## Start a Wherigo Game
+## Start a Wherigo Game previously downloaded
 
-To start a game:
+To start a game previously downloaded:
 * Go to the Wherigo Player in c:geo using either Quick Launch BUtton or Custom Menu Item
 * Click the Open action icon (leftmost button)
 * c:geo will list all available cartridge files in folder wherigo. Select one.
