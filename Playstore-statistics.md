@@ -3,6 +3,27 @@
 ## Active device installs
 (recent 30 days, reported by Play Store stats)
 
+## 16.02.2025
+
+Version | API | User | Percentage | Total
+-- | -- | --:| --:| --:|
+Android 15  | 35 |  76,579 | 11.98% |  11.98%
+Android 14  | 34 | 296,621 | 46.42% |  58.40%
+Android 13  | 33 | 100,014 | 15.65% |  74.05%
+Android 12L | 32 |   1,512 |  0.24% |  74.29%
+Android 12  | 31 |  54,459 |  8.52% |  82.81%
+Android 11  | 30 |  34,848 |  5.45% |  88.26%
+Android 10  | 29 |  42,692 |  6.68% |  94.94%
+Android 9   | 28 |  15,043 |  2.35% |  97.30%
+Android 8.1 | 27 |   3,427 |  0.54% |  97.83%
+Android 8.0 | 26 |   5,468 |  0.86% |  98.69%
+Android 7.1 | 25 |   1,634 |  0.26% |  98.94%
+Android 7.0 | 24 |   3,294 |  0.52% |  99.46%
+Android 6.0 | 23 |   1,488 |  0.23% |  99.69%
+Android 5.1 | 22 |     657 |  0.10% |  99.79%
+Android 5.0 | 21 |     527 |  0.08% |  99.88%
+other       |    |     784 |  0.12% | 100.00%
+
 ## 01.09.2023
 
 Version | API | User | Percentage | Total
