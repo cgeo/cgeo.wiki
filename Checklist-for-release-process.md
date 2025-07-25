@@ -23,6 +23,7 @@ Specific for a feature release:
 
 Specific for for a bugfix releases:
 - [ ] Check/insert correct version name in `/main/src/main/java/cgeo/geocaching/utils/BranchDetectionHelper.java` (format `YYYY.MM.DD)`) on branch `release`.
+- [ ] If this is not the first bugfix release of the cycle, make sure there is a new section in `changelog_bugfix.md` above the exiting containing the changes for this particular bugfix release.
 - [ ] Wait for a Crowdin cycle or trigger sync manually on [this Crowdin page](https://crowdin.com/project/cgeo/apps/system/github) to get a pull request from Crowdin with the version name in the translated files.
 - [ ] Merge the related Crowdin translation pull requests for branch `release`
 
