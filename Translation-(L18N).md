@@ -196,3 +196,9 @@ md files like `changelog_xyz.md` can't be restored with mass upload. Instead, us
 * -> synchronization will create a Pull Request from crowdin within c:geo (or add to an existing one). Check what this Pull Request wants to change in c:geo in order to see if translations are intact
   
 
+# Problem handling FAQ
+
+## Pull Requests suddenly show merge conflicts
+
+This might happen after larger operations (e.g. merging branches `release` to `master` or vice versa) and is "caused" by the fact, that even if you close a PR and do a Crowdin sync afterwards, the underlying branches `l10n_release` and `l10n_master` are still kept.
+Deleting those branches will in 99% of cases solve conflicts in pull requests on next sync from Crowdin (Crowdin will automatically recreate the branches from `HEAD` of the respective base branch).
