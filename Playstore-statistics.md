@@ -1,3 +1,10 @@
+# SDK version history for c:geo
+
+<img width="776" height="477" alt="image" src="https://github.com/user-attachments/assets/f1c22de0-c134-4060-b989-e251042cb7ad" />
+
+**min SDK** = minimum API level c:geo can be installed on<br />
+**target SDK** = API level c:geo adheres to
+
 # Statistics exported from Google Play
 
 ## Active device installs
