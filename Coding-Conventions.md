@@ -34,6 +34,8 @@ Static imports will go under the non static imports within the blocks.
 
 However, a file should not be modified solely for the purpose of fixing imports order.
 
+In Android Studio you can sort the imports using "Code - Optimize imports" or activate the setting "Settings - Tools - Actions on save - Optimize imports". The correct order is defined in .editorconfig.
+
 # Automated Code Quality Checks
 
 ## Lint
