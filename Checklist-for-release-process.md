@@ -28,11 +28,11 @@ Specific for for a bugfix releases:
 - [ ] Merge the related Crowdin translation pull requests for branch `release`
 
 Common steps:
-- [ ] Build release on [CI server](https://ci.cgeo.org/view/Release_Nightly/job/cgeo%20release/) (Download available after build from [here](https://download.cgeo.org/cgeo-release.apk))
+- [ ] Build release on [CI server](https://ci.cgeo.org/view/Release_Nightly/job/cgeo%20release/) (Downloads available after build for [regular release](https://download.cgeo.org/cgeo-release.apk) and ["foss" release](https://download.cgeo.org/cgeo-foss-release.apk))
 - [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
 - [ ] Upload and publish ```cgeo-release.apk``` to Google Play (Account required for the c:geo team Google Play account)
 - [ ] Tag the release on Github in format `market_yyyymmdd` (can be combined with next step if done on Github UI)
-- [ ] Publish the release on Github including upload of ```cgeo-release.apk``` to Github (Select Draft a new release from [here](https://github.com/cgeo/cgeo/releases), enter tag name (see above), make sure to select branch `release`, C&P change log, attach APK file, release the version)
+- [ ] Publish the release on Github including upload of ```cgeo-release.apk```  and ```cgeo-foss-release.apk``` to Github (Select Draft a new release from [here](https://github.com/cgeo/cgeo/releases), enter tag name (see above), make sure to select branch `release`, C&P change log, attach APK files, release the version)
 - [ ] Publish release on F-Droid by running [this job](https://ci.cgeo.org/view/FDroid/job/Publish%20FDroid%20-%20RELEASE/) This requires, that the release APK has been uploaded to Github in previous step
 - [ ] Trigger notification to status.cgeo.org via [CI server](https://ci.cgeo.org/view/Notification%20system/job/Create%20release%20notification/) once the release is available on Google Play (not just being processed, but being available for download - sometimes takes up to one day although Google reports availability earlier. You might want to check the [cgeo status page - deployment section](https://status.cgeo.org) to check online users for that new release to get an indication.)
 - [ ] Post release info to Facebook 
@@ -82,7 +82,7 @@ In case of NoGo:
 - [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
 - [ ] Upload and publish ```cgeo-release.apk``` to Google Play
 - [ ] Tag the release on Github in format `market_yyyymmdd`
-- [ ] Publish the release on Github including upload of ```cgeo-release.apk``` to Github
+- [ ] Publish the release on Github including upload of ```cgeo-release.apk``` and ```cgeo-foss-release.apk``` to Github
 - [ ] Publish release on F-Droid
 - [ ] Trigger notification to status.cgeo.org via CI server
 - [ ] Post release info to Facebook 
