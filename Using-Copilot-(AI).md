@@ -1,4 +1,4 @@
-For usage of GitHub Copilot there are good guides by GitHub itself eg https://docs.github.com/en/copilot/get-started/quickstart. Basically, you need to have the right license with GitHub and then can start in GitHub GUI or in the IDE of your choice (with github Copilot integration) right away. For c:geo you usually need to work in your own c:geo fork though.
+For usage of GitHub Copilot there are good guides by GitHub itself eg https://docs.github.com/en/copilot/get-started/quickstart. Basically, you need to have the right license with GitHub and then can start in GitHub GUI, in the IDE of your choice (with github Copilot integration), or with copilot cli, right away. For c:geo you usually need to work in your own c:geo fork though.
 
 There's no c:geo-specific guide for Copilot (to my knowledge). But I guess c:geo's handling of Copilot can be summarized like this:
 c:geo is prepared for Copilot usage, but each contributor remains responsible for everything created in his/her name (with or without Copilot or other tools).
