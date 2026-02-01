@@ -21,6 +21,7 @@ Development
  * [[Continuous Integration]]
  * [[c:geo notifications|Notification-system]]
  * [[Logging]]
+ * [[Using Copilot (AI)|Using-Copilot-(AI)]]
 
 Usage
  * [[Creating offline maps|How-to-create-your-own-offline-maps]]
