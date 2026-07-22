@@ -20,7 +20,7 @@ In fact, all releases are cut from the `release` branch. When we want to do a fe
   $ git checkout release
   $ git merge --ff-only origin/master
   ```
-- then insert the correct version number for the feature release into `/main/src/main/java/cgeo/geocaching/utils/BranchDetectionHelper.java` on branch `release` only (will be merged back to `master` later on) and also make sure to empty the list of bugfix releases (if present) in that file
+- then insert the correct version number for the feature release (or the respective beta release upfront of an upcoming feature release) into `/main/src/main/java/cgeo/geocaching/utils/BranchDetectionHelper.java` on branch `release` only (will be merged back to `master` later on), also make sure to empty the list of bugfix releases (if present) in that file
 - no need for manually comparing changelog files any more, and titles like `next feature release` etc. are added automatically by c:geo - you only need the version number for a full release
 - Late changes before releasing have to be added to `changelog_master.md` on `release` to be included
 - As soon as the release is out (meaning: the final release, not a RC) `changelog_master.md` on `master` can be emptied to be ready for the next cycle
