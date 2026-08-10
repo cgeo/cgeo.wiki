@@ -71,10 +71,17 @@ In case of NoGo:
 - [ ] Insert comment to release page on Github, that the release was stopped
 - [ ] Restart release process with fixed version
 
+## Releasing a bugfix release while being in a beta phase
+
+- Make sure you know our [version code scheme](https://github.com/orgs/cgeo/discussions/113)
+- Prepare and release beta update first, manually adjusting version code
+- Prepare and release bugfix release second, using default version code
+
 ## Copy & paste checklists for status tracking in GitHub issues
 
 ### Feature or bugfix release
 ```
+- [ ] In case of bugfix release during beta phase: Release beta update first, adjusting version code manually
 - [ ] Check/insert correct version name in `BranchDetectionHelper.java`
 - [ ] Wait for a Crowdin cycle or trigger sync manually
 - [ ] Merge the related Crowdin translation pull requests for branch `release`
