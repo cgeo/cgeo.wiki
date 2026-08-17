@@ -39,6 +39,8 @@ Technical documentation
    * [[Migration to Android 11|Disk-Usage-migration-towards-Android-11]]
  * [[Trackable parsing|Trackable-parsing]]
  * [[UnifiedMap]]
+ * APK information
+   * [[Internal app version code (Android)|Internal-app-version-code-(Android)]]
 
 Misc
  * [[Project roots and history]]
