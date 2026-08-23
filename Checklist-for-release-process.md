@@ -43,6 +43,7 @@ Common steps:
 - [ ] Check/insert correct version name in ```/main/src/cgeo/geocaching/utils/BranchDetectionHelper.java```  (using format `YYYY.MM.DD-RC`)
 - [ ] For bugfix release: Wait for a Crowdin cycle or trigger sync manually on [this Crowdin page](https://crowdin.com/project/cgeo/apps/system/github) to get a pull request from Crowdin with the version name in the translated files.
 - [ ] For bugfix release: Merge the related Crowdin translation pull requests for branch `release`
+- [ ] Clear (first beta) or update (follow-up betas) `changelog_betaupdate.md`
 - [ ] Build release on [CI server](https://ci.cgeo.org/job/cgeo%20release%20candidate/) (Download available after build from [here](https://download.cgeo.org/cgeo-RC.apk))
 - [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
 - [ ] Upload and publish ```cgeo-RC.apk``` to Google Play (Channel/Release type: open test) (Account required for the c:geo team Google Play account)
@@ -103,6 +104,7 @@ In case of NoGo:
 - [ ] Delete outdated translations branch for `release`
 - [ ] Fast forward `release` branch to HEAD of `master`
 - [ ] Check/insert correct version name in `BranchDetectionHelper.java` on branch `release`
+- [ ] Clear contents of `changelog_betaupdate.md`
 - [ ] Build release on CI server
 - [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
 - [ ] Upload and publish ```cgeo-RC.apk``` to Google Play on beta channel
@@ -115,6 +117,7 @@ In case of NoGo:
 - [ ] Wait for a Crowdin cycle or trigger sync manually
 - [ ] Merge the related Crowdin translation pull requests for branch `release`
 - [ ] Check/insert correct version name in `BranchDetectionHelper.java` on branch `release`
+- [ ] Update `changelog_betaupdate.md`
 - [ ] Build release on CI server
 - [ ] Perform smoke test with resulting ```cgeo-RC.apk``` before continuing
 - [ ] Upload and publish ```cgeo-RC.apk``` to Google Play on beta channel
