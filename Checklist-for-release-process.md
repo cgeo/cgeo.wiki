@@ -31,6 +31,7 @@ Common steps:
 - [ ] Build release on [CI server](https://ci.cgeo.org/view/Release_Nightly/job/cgeo%20release/) (Downloads available after build for [regular release](https://download.cgeo.org/cgeo-release.apk) and ["foss" release](https://download.cgeo.org/cgeo-foss-release.apk))
 - [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
 - [ ] Upload and publish ```cgeo-release.apk``` to Google Play (Account required for the c:geo team Google Play account)
+- [ ] Create fastlane info files for F-Droid, using the version code used for the release as filename
 - [ ] Tag the release on Github in format `market_yyyymmdd` (can be combined with next step if done on Github UI)
 - [ ] Publish the release on Github including upload of ```cgeo-release.apk```  and ```cgeo-foss-release.apk``` to Github (Select Draft a new release from [here](https://github.com/cgeo/cgeo/releases), enter tag name (see above), make sure to select branch `release`, C&P change log, attach APK files, release the version)
 - [ ] Publish release on F-Droid by running [this job](https://ci.cgeo.org/view/FDroid/job/Publish%20FDroid%20-%20RELEASE/) This requires, that the release APK has been uploaded to Github in previous step
@@ -89,6 +90,7 @@ In case of NoGo:
 - [ ] Build release on CI server
 - [ ] Perform smoke test with resulting ```cgeo-release.apk``` before continuing
 - [ ] Upload and publish ```cgeo-release.apk``` to Google Play
+- [ ] Create fastlane info files for F-Droid, using the version code used for the release as filename
 - [ ] Tag the release on Github in format `market_yyyymmdd`
 - [ ] Publish the release on Github including upload of ```cgeo-release.apk``` and ```cgeo-foss-release.apk``` to Github
 - [ ] Publish release on F-Droid
